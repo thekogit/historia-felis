@@ -888,18 +888,6 @@
     "introduction": "Rodolphe Salis opened the Chat Noir cabaret in 1881, and its weekly journal needed pictures. Steinlen supplied wordless cat comic strips, painted the Apotheosis of the Cats for the cabaret, and in 1896 drew the black cat on the poster for the troupe's tour."
   },
   {
-    "id": "mov-wain-victorian",
-    "name": "Louis Wain & the Victorian Cat Fancy",
-    "level": "movement",
-    "parent_id": "era-19th-century",
-    "start_year": 1884,
-    "end_year": 1899,
-    "color": "#405772",
-    "color_name": "Indigo Ink",
-    "title_artwork_id": "louis-wain-louis-wain-illustrated-london-news-1896-p-7-",
-    "introduction": "Louis Wain began by drawing real cats at real shows, reporting from the Crystal Palace and Brighton for the illustrated press, and only gradually stood them on their hind legs. By the late 1890s his cats threw bachelor parties and paraded in Hyde Park, and Britain could not get enough of them."
-  },
-  {
     "id": "mov-symbolism-art-nouveau",
     "name": "Art Nouveau Posters, Prints & Medals",
     "level": "movement",
@@ -985,15 +973,15 @@
   },
   {
     "id": "mov-wain-edwardian",
-    "name": "Louis Wain's Edwardian Cats",
+    "name": "Louis Wain's Victorian & Edwardian Cats",
     "level": "movement",
     "parent_id": "era-early-20th-century",
-    "start_year": 1900,
+    "start_year": 1884,
     "end_year": 1925,
     "color": "#c0504a",
     "color_name": "Postcard Crimson",
     "title_artwork_id": "louis-wain-mr-louis-wain-gets-the-election-fever-1900",
-    "introduction": "In the 1900s Louis Wain was the best-known cat artist in Britain: his upright, grinning cats filled annuals, magazines and Raphael Tuck postcards, went to the theatre, crashed motorcars and held Christmas balls in Catville. Poor contracts and a spell in New York left him broke all the same."
+    "introduction": "Louis Wain began by drawing real cats at real shows, reporting from the Crystal Palace and Brighton for the illustrated press, and only gradually stood them on their hind legs. By the late 1890s his cats threw bachelor parties and paraded in Hyde Park, and Britain could not get enough of them. In the 1900s he was the best-known cat artist in Britain: his upright, grinning cats filled annuals, magazines and Raphael Tuck postcards, went to the theatre, crashed motorcars and held Christmas balls in Catville. Poor contracts and a spell in New York left him broke all the same."
   },
   {
     "id": "mov-british-print-revival",
