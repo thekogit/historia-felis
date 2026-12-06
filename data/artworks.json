@@ -25652,5 +25652,55 @@
       "https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AIndia%2C%20Bilaspur%20School%2C%2018th%20century%20-%20Ragini%20Patamanjari%20-%201990.39%20-%20Cleveland%20Museum%20of%20Art.tif&prop=imageinfo&iiprop=url|size|mime|extmetadata&format=json"
     ],
     "visually_checked": false
+  },
+  {
+    "id": "mnw-cat-mummy-roman-period",
+    "title": "Cat Mummy",
+    "title_eng": "Cat Mummy",
+    "title_original": "Mumia kota",
+    "artist": "Unknown Egyptian",
+    "artist_dates": null,
+    "culture": "Roman Egypt",
+    "year": 183,
+    "year_sort": 183,
+    "date_display": "Roman Period, 30 BCE – 395 CE",
+    "era_id": "era-ancient-egypt",
+    "movement_id": "mov-egypt-animal-cult",
+    "submovement": "Roman-Period Cat Mummy",
+    "medium": "Mummified cat wrapped in linen bandages",
+    "dimensions": "H. 27.3 cm; W. 6.5 cm; D. 6 cm",
+    "collection": "Muzeum Narodowe w Warszawie, Warsaw, Poland (on deposit from the Musée du Louvre, N 2678 D)",
+    "inv_number": "143329 MNW",
+    "role": "main subject",
+    "featured": false,
+    "license": "Public Domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_status": "public-domain",
+    "image_credit": "Muzeum Narodowe w Warszawie (public domain)",
+    "image_url": "https://cyfrowe-cdn.mnw.art.pl/upload/multimedia/78/05/7805a05f7823b899f2287b497d7e0e57.jpg",
+    "thumb_url": "https://cyfrowe-cdn.mnw.art.pl/upload/cache/multimedia_detail/78/05/7805a05f7823b899f2287b497d7e0e57.jpg",
+    "large_url": "https://cyfrowe-cdn.mnw.art.pl/upload/multimedia/78/05/7805a05f7823b899f2287b497d7e0e57.jpg",
+    "source_url": "https://cyfrowe.mnw.art.pl/pl/katalog/490070",
+    "tags": [
+      "cat",
+      "mummy",
+      "egypt",
+      "roman period",
+      "bastet",
+      "linen"
+    ],
+    "description": "A cat mummy wrapped in linen bandages arranged as three meanders in cream and brown, with the nose modelled and the eyes and ears cut from cloth. An X-ray of the mummy showed a complete cat skeleton inside.",
+    "context": "Muzeum Narodowe w Warszawie: Mumia kota, 30 BCE-395 CE (Roman period), 27.3 x 6.5 x 6 cm, inv. 143329 MNW. The mummy is owned by the Louvre (owner number N 2678 D) and is displayed in the National Museum in Warsaw. The Louvre mini-site gives H. 27, W. 6, D. 8 cm for N 2678, close to but not identical with MNW's figures. The elaborate bandage meanders are characteristic of the Roman Period, and the museum cites Bernhard 1960 (Muzeum Narodowe w Warszawie. Sztuka starożytna z Muzeum Luwru, p. 39 no. 77), Lipińska/Koziński 1977 and Sulikowska-Bełczowska 2020.",
+    "feline_symbolism": "The cat was the animal of Bastet; cat mummies served both as votive offerings to the goddess and as beloved pets buried with their owners.",
+    "inventory_id": "143329 MNW",
+    "type": "Mummy",
+    "location": "Muzeum Narodowe w Warszawie, Warsaw",
+    "additional_images": [],
+    "prose_reviewed": true,
+    "text_sources": [
+      "https://cyfrowe-api.mnw.art.pl/api/object/490070",
+      "https://mini-site.louvre.fr/portesduciel/EN/01expo/notice040107.php"
+    ],
+    "visually_checked": false
   }
 ]
