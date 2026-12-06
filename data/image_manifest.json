@@ -16365,5 +16365,148 @@
     "lq": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoIAAYAA4BaJQBOgB6R9PcgAAD+ijyocYWTeKOxYG09L8pgcUQHxr0j4VmqdPcX0OTXWTvEAAA=",
     "hash": "1f1f1d3b33171f1d",
     "hash2": "1f1f1d3b33171f1d"
+  },
+  "https://openaccess-cdn.clevelandart.org/1998.42.7/1998.42.7_print.jpg": {
+    "base": "assets/img/1ad9a5f17754fcdc",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 2119,
+    "h": 3400,
+    "lq": "data:image/webp;base64,UklGRiwAAABXRUJQVlA4ICAAAABQAQCdASoFAAgAA4BaJQBOgCgAAP7t9WSLhOW/Y9rgAA==",
+    "hash": "a282b2b2a2b20286",
+    "hash2": "264216362a22420e"
+  },
+  "https://images.metmuseum.org/CRDImages/ep/original/DP-23423-001.jpg": {
+    "base": "assets/img/360b1671b328d171",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 2755,
+    "h": 4000,
+    "lq": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAABwAQCdASoGAAgAA4BaJZQCdAFAAAD+8a0DNB7gDkdilh1NNh+zwhxP62AAAA==",
+    "hash": "95ac85214b0b094c",
+    "hash2": "94ac85614b0b094c"
+  },
+  "https://openaccess-cdn.clevelandart.org/1982.179.14/1982.179.14_print.jpg": {
+    "base": "assets/img/1693a53b4706df72",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 3400,
+    "h": 2766,
+    "lq": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAACwAQCdASoIAAYAA4BaJYwCdADbGlAwAP6Uz9qCt5FGyHDI0r/5u1FkhxLPkYXxsQAAAA==",
+    "hash": "fca4b6b0d486f6d2",
+    "hash2": "fca4b6b0d486f6d2"
+  },
+  "https://openaccess-cdn.clevelandart.org/1982.179.16/1982.179.16_print.jpg": {
+    "base": "assets/img/33992b788febb62d",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 3400,
+    "h": 2756,
+    "lq": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADwAQCdASoIAAYAA4BaJZQCdAEegSFUDaAA/WpSgQuuuSC23EpJ2o3pI55FP2qG2ZMAAA==",
+    "hash": "aebe96b6a6b28e8e",
+    "hash2": "aebe96b6a6b28e8e"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/8/8e/Cat_MET_45.4.6_EGDP014408.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": {
+    "base": "assets/img/d77d553f62a09ef0",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 1500,
+    "h": 2000,
+    "lq": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAACwAQCdASoGAAgAA4BaJZwCdAD0eqnsAPsdxJddVlyI4t2ZPKeDOEQ7SRU4AA==",
+    "hash": "1f3332323232f00c",
+    "hash2": "1f3332323232f00c"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/2/2b/Cat_amulet_MET_LC-15_43_23_EGDP026475.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": {
+    "base": "assets/img/e302fb59c45e0441",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 3840,
+    "h": 3072,
+    "lq": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADwAQCdASoIAAYAA4BaJZwAAveHhuPIdAAA/s4HrjFNKZFgtk3z5XlaCW5XgGK9P8AAAA==",
+    "hash": "132d0d0d3232731e",
+    "hash2": "0d4d1b3332725004"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/d/d4/Mrs._Edward_Loyd_%28C._Louisa_Foster%29_MET_DP216802.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": {
+    "base": "assets/img/d769dde9632e72c2",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 2904,
+    "h": 3342,
+    "lq": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACQAQCdASoHAAgAA4BaJZwAAudZsSAAzjNlUTLW2F+y5t5RDXtm5+MndhxfW917o3MhjA7xqtGN3pDW/HQBYAAA",
+    "hash": "32ce9296869adac2",
+    "hash2": "b6ce12060e1a9a82"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/7/7a/Cat_MET_LC-17_194_2225_EGDP031557.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": {
+    "base": "assets/img/f1811cc9fefe74a5",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 2667,
+    "h": 4000,
+    "lq": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAACwAQCdASoFAAgAA4BaJZwAAucMkIoAAP71o8SDEEA3Z72PxU8uAJ1ovgAAAA==",
+    "hash": "0a314d4c12b2b7ff",
+    "hash2": "0c4c0c12b3b3ffff"
+  },
+  "https://openaccess-cdn.clevelandart.org/1990.39/1990.39_print.jpg": {
+    "base": "assets/img/d5f58822234c78c7",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 2156,
+    "h": 3400,
+    "lq": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAABwAQCdASoFAAgAA4BaJYgCdAGgAAD+0kWMBUoEYhC+vmoOMjbcxX05V2KTiApFGGOalbQAAAA=",
+    "hash": "931e360c14868a5e",
+    "hash2": "931e360c14868a5e"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/3/3f/Cat_head_MET_04.2.589_EGDP014431.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": {
+    "base": "assets/img/5dfbc350373761fe",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 1500,
+    "h": 2000,
+    "lq": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAACQAQCdASoGAAgAA4BaJZQCdADZgLAA/r5uygCY+dHJlhsyH5YrnaB0q5Z/aH3mEbagAA==",
+    "hash": "0142686060e0c003",
+    "hash2": "0142686060e0c003"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/5/5d/Cat_MET_10.130.1332_EGDP022200.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": {
+    "base": "assets/img/267d08d992b10c3b",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 2667,
+    "h": 4000,
+    "lq": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAADQAQCdASoFAAgAA4BaJZQC7AEO4YFgAAD+7u7qPQzZNwoMVSy/uUA8WXUAAA==",
+    "hash": "5e371f072268f403",
+    "hash2": "171f272229e84601"
   }
 }
