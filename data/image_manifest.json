@@ -17437,5 +17437,743 @@
     "lq": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAACwAQCdASoGAAgAA4BaJQBOgB6GBMxQAP6PjzMqKq3eLM6VTqyxIxw5aKxLfWFAhozsneIAAAA=",
     "hash": "8a8c98bca488e8b2",
     "hash2": "8a9c98acac88e8b2"
+  },
+  "https://openaccess-cdn.clevelandart.org/1979.82/1979.82_print.jpg": {
+    "base": "assets/img/abfdb3ac87b85c7d",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 3400,
+    "h": 2808,
+    "lq": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoIAAcAA4BaJQBOgB58I4TQAAD+9XrA5aSf9Q2KqOtPZWW9dMyorx0GYAAAAA==",
+    "hash": "08000050504c0c1a",
+    "hash2": "08000050504c0c1a"
+  },
+  "https://openaccess-cdn.clevelandart.org/1979.82/1979.82_alt1_print.jpg": {
+    "base": "assets/img/0163b2a1d21357bd",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 3400,
+    "h": 2933,
+    "lq": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoIAAcAA4BaJZwCw7EO/e6MAAD+5rZRRv7PXgPnpaJxqcFYi/qfXtm5URRmJAAA",
+    "hash": "be9282b0888a9abe",
+    "hash2": "be9282a28a9a9aae"
+  },
+  "https://openaccess-cdn.clevelandart.org/1979.82/1979.82_alt0_print.jpg": {
+    "base": "assets/img/949cde967f0fefc4",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 3400,
+    "h": 2820,
+    "lq": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoIAAcAA4BaJYgCdAEemKMDDAAA/qsmmRXHrj9xGyQSWRJGlEPKI72pLpc1yVeryuAAAA==",
+    "hash": "59c484cceccccc5d",
+    "hash2": "59c484cceccccc5d"
+  },
+  "https://openaccess-cdn.clevelandart.org/1979.82/1979.82_alt2_print.jpg": {
+    "base": "assets/img/16eb46fefca2c01d",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 3400,
+    "h": 2778,
+    "lq": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADQAQCdASoIAAcAA4BaJYwCdADz22jpAAD+9pOJmpHRjf5DPzWOsZrrGcAehwAA",
+    "hash": "808080d0d04c8d19",
+    "hash2": "808080d0d04c8d19"
+  },
+  "https://openaccess-cdn.clevelandart.org/1962.279.114.a/1962.279.114.a_print.jpg": {
+    "base": "assets/img/b2d7f2ba59d57559",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 2260,
+    "h": 3400,
+    "lq": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAACwAQCdASoFAAgAA4BaJQBOgCHXYJAAAP7DH/zfzh4OMKIUL9kVervIAAA=",
+    "hash": "4a0c12460a8a9ebc",
+    "hash2": "4a0c12460a8a9ebc"
+  },
+  "https://openaccess-cdn.clevelandart.org/1962.279.114.a/1962.279.114.a_alt0_print.jpg": {
+    "base": "assets/img/b626c63feb831564",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 2284,
+    "h": 3400,
+    "lq": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAACwAQCdASoFAAgAA4BaJYgCdAEOuwSAAP7edYNivySwGtRykuXKvTXMAAA=",
+    "hash": "4a0c12460a8a9ebc",
+    "hash2": "4a0c12460a8a9ebc"
+  },
+  "https://images.metmuseum.org/CRDImages/dp/original/DP837163.jpg": {
+    "base": "assets/img/59dddab609b7809e",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 3139,
+    "h": 1920,
+    "lq": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAACwAQCdASoIAAUAA4BaJQBOgCFlJtMAAP3vjVHpX8+3bDYwx0o+m0brSILRlAAA",
+    "hash": "8aaababaaaba888a",
+    "hash2": "8aaababaaaaa889a"
+  },
+  "https://images.metmuseum.org/CRDImages/dp/original/DP825472.jpg": {
+    "base": "assets/img/78cb9777e53c0985",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 2634,
+    "h": 3540,
+    "lq": "data:image/webp;base64,UklGRjIAAABXRUJQVlA4ICYAAABQAQCdASoGAAgAA4BaJQBOgCgAAP7uLCPcixiiue5aKRRV6u8gAA==",
+    "hash": "4da4b49c8cb4d41d",
+    "hash2": "8da4a49c8eb6d415"
+  },
+  "https://images.metmuseum.org/CRDImages/as/original/DP153539.jpg": {
+    "base": "assets/img/509dec5e0aff95fa",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 1883,
+    "h": 1861,
+    "lq": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAACwAQCdASoIAAgAA4BaJQBOgCHfwF2AAPZybn8bcVHCF2gRXtGgUsQsQdu0akulyF2y0UaAAAA=",
+    "hash": "aea2a282a2b29282",
+    "hash2": "aaa28282a2b29282"
+  },
+  "https://images.metmuseum.org/CRDImages/dp/original/DP887527.jpg": {
+    "base": "assets/img/9f97523722bf3947",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 2352,
+    "h": 3537,
+    "lq": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAACQAQCdASoFAAgAA4BaJZwAAppaGEAA/vAW7HfXpzZ3ukqBOlAxbcUAAAA=",
+    "hash": "01056179794b2503",
+    "hash2": "01056159f9d92503"
+  },
+  "https://images.metmuseum.org/CRDImages/ao/original/LC-28_64_3_TMSb.jpg": {
+    "base": "assets/img/3c958c02af26b755",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 3528,
+    "h": 3116,
+    "lq": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAACQAQCdASoIAAcAA4BaJZgCdADZRCAA/Wiat5+G3DKKaHl4ywyXUD87YsySDaZ4hxyyOgGAAAA=",
+    "hash": "d49ebaaaaef87e1c",
+    "hash2": "d4bebaaaaaf87a1c"
+  },
+  "https://images.metmuseum.org/CRDImages/dp/original/DP860374.jpg": {
+    "base": "assets/img/122fb2d8c7d851d1",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 3790,
+    "h": 1971,
+    "lq": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADQAQCdASoIAAQAA4BaJYwCdAEWTWTIAAD+13AuVaYDhLtqOUI3sfIwz9gUAAAA",
+    "hash": "71e8cc96a2aed4d2",
+    "hash2": "71e8cc96a2aed4d2"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/a/ac/Feline_Incense_Vessel_MET_vs1978_412_100.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": {
+    "base": "assets/img/94ea2ba5cb4d802f",
+    "widths": [
+      480,
+      960,
+      1316
+    ],
+    "w": 1316,
+    "h": 1441,
+    "lq": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACwAQCdASoHAAgAA4BaJaQAAp1aO8MAAPjlgi8wiy5No2ChxOY6Bsk4lqksBsHRw4QfuHW0MDCGmAAA",
+    "hash": "23a694b6d3d3d0f0",
+    "hash2": "23a694b6d3d3d0f0"
+  },
+  "https://images.metmuseum.org/CRDImages/es/original/205232.jpg": {
+    "base": "assets/img/96f7324e455b5c9f",
+    "widths": [
+      480,
+      680
+    ],
+    "w": 680,
+    "h": 568,
+    "lq": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACQAQCdASoIAAcAA4BaJaQAApo6B2AA/mTT1/YOsTOPQJR33peQaJJfQDhqMgAAAAA=",
+    "hash": "64272b891b1aa0e1",
+    "hash2": "26238b191b1aa0e1"
+  },
+  "https://images.metmuseum.org/CRDImages/as/original/DP139529.jpg": {
+    "base": "assets/img/bdef59576f1e507d",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 3467,
+    "h": 3826,
+    "lq": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoHAAgAA4BaJYwCdADbIVKOwAD+4M6kXPQ3/te7VtpA9F826NuO7A6gXvu7sq70DAAAAA==",
+    "hash": "79f93cd8d2b0be5e",
+    "hash2": "79f93cd8d2b0be5e"
+  },
+  "https://images.metmuseum.org/CRDImages/as/original/DP135881.jpg": {
+    "base": "assets/img/8b22dd4280b92e65",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 3717,
+    "h": 4000,
+    "lq": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAADQAQCdASoHAAgAA4BaJQBOgB6WSp4gAAD+9RiczoGvIdmT94PjK12D8AAAAA==",
+    "hash": "57562572d2e5615f",
+    "hash2": "57562572d2e5615f"
+  },
+  "https://images.metmuseum.org/CRDImages/as/original/DP144629.jpg": {
+    "base": "assets/img/cf025179a96e09cf",
+    "widths": [
+      394
+    ],
+    "w": 394,
+    "h": 1962,
+    "lq": "data:image/webp;base64,UklGRjQAAABXRUJQVlA4ICgAAACwAQCdASoCAAgAA4BaJQBOgCHXYJAAAP7IphRgX73LRWBK0mkSAAAA",
+    "hash": "8eaa98c8a2ca86d6",
+    "hash2": "8eaa98c8a2ca86d6"
+  },
+  "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi94czU1bWczMzhfcGM0LTAyLTAzLTA1Xy1fMDIxLnRpZi5yZWNvbnN0cnVjdGVkLnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLS1NnYjM3NjQiLCJudW0iOiIifV0=/KKSgb3764.jpg": {
+    "base": "assets/img/4c1324f1745e6c01",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 3225,
+    "h": 1888,
+    "lq": "data:image/webp;base64,UklGRi4AAABXRUJQVlA4ICIAAABQAQCdASoIAAUAA4BaJQBOgCgAAP7xfRTFCS6cL9E3ZVAA",
+    "hash": "333373313181090d",
+    "hash2": "333373317121090c"
+  },
+  "https://images.metmuseum.org/CRDImages/as/original/DP123659.jpg": {
+    "base": "assets/img/18502b10a7bbba57",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 2503,
+    "h": 3852,
+    "lq": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADQAQCdASoFAAgAA4BaJYgCdAEO4dEEgAD+yUTxQdOimlgstgAF7loq/+x7XAAA",
+    "hash": "8c8c9ecceee6a0b2",
+    "hash2": "8c8c9ecceee6a0b2"
+  },
+  "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9mZjM2NTY3NGNfcGM0LTA0LTAxLTA1XzAyNy50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS0tTODQwMiIsIm51bSI6IiJ9XQ==/KKS8402.jpg": {
+    "base": "assets/img/941cd34303f07e0e",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 3341,
+    "h": 3299,
+    "lq": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAACwAQCdASoIAAgAA4BaJQBOgB5wSL5wAP7oRSU5Q7dw8xa1lr/j0zU8UPTu8E6TP8kAAA==",
+    "hash": "b436363b3736b484",
+    "hash2": "6476362b6774247c"
+  },
+  "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9zZjI2ODg3MzhfS0tTZ2IxMzA5OF9jcm9wLnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLS1NnYjEzMDk4IiwibnVtIjoiIn1d/KKSgb13098.jpg": {
+    "base": "assets/img/74a2c5ab57517370",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 2219,
+    "h": 2882,
+    "lq": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACwAQCdASoGAAgAA4BaJZQCdADdF1LAAPQMfFzFvgMI7F8uuIaj7X9RWKHz4dpMAAA=",
+    "hash": "bc988a9a9c8c86c6",
+    "hash2": "b8980a9a9e8d8486"
+  },
+  "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi93ZDM3NXo0OTNfS0tTMTAzMTkudGlmLnJlY29uc3RydWN0ZWQudGlmLmpwMi9mdWxsL2Z1bGwvMC9uYXRpdmUuanBnIiwicHVibGljX2RvbWFpbiI6dHJ1ZSwib2JqZWN0X251bWJlciI6IktLUzEwMzE5IiwibnVtIjoiIn1d/KKS10319.jpg": {
+    "base": "assets/img/d5927884dea041bf",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 2886,
+    "h": 4027,
+    "lq": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAADwAQCdASoGAAgAA4BaJZQCdAD0mOn07AAA/vKMXTukvvdPR6cT1yRi0vAAAA==",
+    "hash": "717971616179e970",
+    "hash2": "7179716961796971"
+  },
+  "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi8zZjQ2MjY2MDhfa2tzZ2I1ODExLnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLS1NnYjU4MTEiLCJudW0iOiIifV0=/KKSgb5811.jpg": {
+    "base": "assets/img/f55a60ee6be8c2a4",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 3544,
+    "h": 2789,
+    "lq": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAACQAQCdASoIAAYAA4BaJaQAApxXsVAA+5PZKjUymIkJ7h43R3Za6wFfFr80AAAA",
+    "hash": "908888ae9eddad88",
+    "hash2": "1088882e1e5cbd88"
+  },
+  "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9tcDQ4c2c3Mm1fa2tzZ2IxMDYyNS50aWYucmVjb25zdHJ1Y3RlZC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS0tTZ2IxMDYyNSIsIm51bSI6IiJ9XQ==/KKSgb10625.jpg": {
+    "base": "assets/img/a77e159669b4bf74",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 4883,
+    "h": 3664,
+    "lq": "data:image/webp;base64,UklGRioAAABXRUJQVlA4IB4AAABwAQCdASoIAAYAA4BaJZQCdAGIQAD+6irPe0q4gAA=",
+    "hash": "070e9491c98a8a0b",
+    "hash2": "0505919189ca8f01"
+  },
+  "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9jMjQ3ZHcyMHRfa2tzZ2I2NTE0LnRpZi5yZWNvbnN0cnVjdGVkLnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLS1NnYjY1MTQiLCJudW0iOiIifV0=/KKSgb6514.jpg": {
+    "base": "assets/img/54e7c7db039e647e",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 4981,
+    "h": 2253,
+    "lq": "data:image/webp;base64,UklGRioAAABXRUJQVlA4IB4AAAAwAQCdASoIAAQAA4BaJZQAA3AA/vR1kqt3qkOAAAA=",
+    "hash": "0727baa8c8e8ca56",
+    "hash2": "1727f9a9cce8ca4f"
+  },
+  "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi90bTcwbXg1NTJfa2tzMTMxMDMtMTUudGlmLnJlY29uc3RydWN0ZWQudGlmLmpwMi9mdWxsL2Z1bGwvMC9uYXRpdmUuanBnIiwicHVibGljX2RvbWFpbiI6dHJ1ZSwib2JqZWN0X251bWJlciI6IktLUzEzMTAzLzE1IiwibnVtIjoiIn1d/KKS13103/15.jpg": {
+    "base": "assets/img/efd5a634eb0c6c8b",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 5737,
+    "h": 4356,
+    "lq": "data:image/webp;base64,UklGRjQAAABXRUJQVlA4ICgAAABwAQCdASoIAAYAA4BaJYwCdAFAAAD+77Xt23AZ1jTHNAl1eogx6/AA",
+    "hash": "3394cccc93220206",
+    "hash2": "2394cc8e93230703"
+  },
+  "https://iiif.wellcomecollection.org/image/L0029502/full/full/0/default.jpg": {
+    "base": "assets/img/51ad80b1516e024f",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 3766,
+    "h": 2974,
+    "lq": "data:image/webp;base64,UklGRjQAAABXRUJQVlA4ICgAAACwAQCdASoIAAYAA4BaJZwAAurQj4nIAP7JzIDjMIY6F5UndYIRIEAA",
+    "hash": "1713170f4951cf37",
+    "hash2": "1713170f4951cf37"
+  },
+  "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi94dzQybmIzNjRfa2tzODMxOC0xNy50aWYucmVjb25zdHJ1Y3RlZC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS0tTODMxOC8xNyIsIm51bSI6IiJ9XQ==/KKS8318/17.jpg": {
+    "base": "assets/img/387018bc5eacd40b",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 5466,
+    "h": 4571,
+    "lq": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAACwAQCdASoIAAcAA4BaJZQCdAELFEAAAP7WGTo/CXl7cZIOlidrPUaxzIFIVmFKZZ7AAA==",
+    "hash": "06334dcce4e4c48f",
+    "hash2": "07334dc4e4e4c4cb"
+  },
+  "https://iiif.wellcomecollection.org/image/V0020501/full/full/0/default.jpg": {
+    "base": "assets/img/d57b42bdac9cc0c4",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 2282,
+    "h": 3246,
+    "lq": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoGAAgAA4BaJYwAAvyCVUu4AAD+8ZOLo4AViWeThaxP03dokUz48fgavaMJOv207/GIAA==",
+    "hash": "a28ea6809c9e96ba",
+    "hash2": "a28ea6809c9e96ba"
+  },
+  "https://iiif.wellcomecollection.org/image/V0011064/full/full/0/default.jpg": {
+    "base": "assets/img/4cbe8967ca209d76",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 3284,
+    "h": 2376,
+    "lq": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAACwAQCdASoIAAYAA4BaJQBOgB5th3oAANzHYQDKQbsM7fB9ZMqz9FpI4BaS6XNclNuVwAAA",
+    "hash": "d6decc9c9cd9b99d",
+    "hash2": "d6decc9c9cd9b99d"
+  },
+  "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi8xODMxY24zNHBfa2tzMjUwMmUudGlmLnJlY29uc3RydWN0ZWQudGlmLmpwMi9mdWxsL2Z1bGwvMC9uYXRpdmUuanBnIiwicHVibGljX2RvbWFpbiI6dHJ1ZSwib2JqZWN0X251bWJlciI6IktLUzI1MDJlIiwibnVtIjoiIn1d/KKS2502e.jpg": {
+    "base": "assets/img/418c1d36d806d0d8",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 3449,
+    "h": 5292,
+    "lq": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAACwAQCdASoFAAgAA4BaJYwCdAEOqORYAP6aH7ObdY1XRh+ClZEOHQiiMNARfEAA",
+    "hash": "828a8296928ae272",
+    "hash2": "81898294928aea66"
+  },
+  "https://iiif.wellcomecollection.org/image/V0038883/full/full/0/default.jpg": {
+    "base": "assets/img/604fbe8c44d29369",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 2208,
+    "h": 3262,
+    "lq": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAACQAQCdASoFAAgAA4BaJQBOgB5u9xAA/uRKM3WJEnKurPVeZVfjxR2JV3KM7g+LQextAAAA",
+    "hash": "9a9ae6a6a666a280",
+    "hash2": "9a9ae6a6a666a280"
+  },
+  "https://iiif.wellcomecollection.org/image/V0016628/full/full/0/default.jpg": {
+    "base": "assets/img/dd9c16c59242359b",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 3680,
+    "h": 2053,
+    "lq": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACQAQCdASoIAAQAA4BaJQBOgBugdBAA/rO3QN5MHdWwcOl8rHYcbKAg+LlCbsDAAAA=",
+    "hash": "71f0e8c4c4868641",
+    "hash2": "71f0e8c4c4868641"
+  },
+  "https://iiif.wellcomecollection.org/image/V0021294/full/full/0/default.jpg": {
+    "base": "assets/img/301eae7020371a45",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 2150,
+    "h": 3292,
+    "lq": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADQAQCdASoFAAgAA4BaJZQCdAD0lZg8AAD+2B86w+dTp+/59zGK+X5jcGhAcEwAAAA=",
+    "hash": "1632797179796055",
+    "hash2": "1632797179796055"
+  },
+  "https://iiif.wellcomecollection.org/image/V0010981/full/full/0/default.jpg": {
+    "base": "assets/img/1cd8847b47425203",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 2508,
+    "h": 3417,
+    "lq": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoGAAgAA4BaJQBOgB6XOhehAAD2uY2dpBALUWChUFwfkZk4tSQvMn6XWFIAAA==",
+    "hash": "5b0f5b4b43470559",
+    "hash2": "5b0f5b4b43470559"
+  },
+  "https://iiif.wellcomecollection.org/image/V0039786/full/full/0/default.jpg": {
+    "base": "assets/img/e8ced1a46605fd70",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 2159,
+    "h": 3246,
+    "lq": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADQAQCdASoFAAgAA4BaJZQC7AD0RxV9XAD+3ZLIzA1yjd+fx/D6aYxU480V7uQGgAA=",
+    "hash": "84a481c66eb8be41",
+    "hash2": "84a481c66eb8be41"
+  },
+  "https://iiif.wellcomecollection.org/image/V0025841/full/full/0/default.jpg": {
+    "base": "assets/img/687af0349cda2027",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 2374,
+    "h": 2963,
+    "lq": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADQAQCdASoGAAgAA4BaJZQCdADcO3k4gADOO0rjsRVo1K2W5lwMJ1EqNYy8ahPObFYqJjOkqAA=",
+    "hash": "fcfcf8d8c8bcf4c0",
+    "hash2": "fcfcf8d8c8bcf4c0"
+  },
+  "https://iiif.wellcomecollection.org/image/V0023023/full/full/0/default.jpg": {
+    "base": "assets/img/95f5bd161acf4ca1",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 2300,
+    "h": 3069,
+    "lq": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAACwAQCdASoGAAgAA4BaJZwAAllgIRcAAPhENgPFbtwKf4zRhVh4n2pDaWYAAA==",
+    "hash": "cad3e14c19c8cce9",
+    "hash2": "cad3e14c19c8cce9"
+  },
+  "https://iiif.wellcomecollection.org/image/V0049202/full/full/0/default.jpg": {
+    "base": "assets/img/41e28cfa6a4fd0ed",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 2988,
+    "h": 2367,
+    "lq": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACwAQCdASoIAAYAA4BaJZwAAi2ZR3fAAP7RVD9bxparGPNB1hsNVqzfKbU+lYm8AAA=",
+    "hash": "b08cacb4b8baa221",
+    "hash2": "b08cacb4b8baa221"
+  },
+  "https://iiif.wellcomecollection.org/image/V0020953/full/full/0/default.jpg": {
+    "base": "assets/img/faee62f392d577c5",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 3072,
+    "h": 2456,
+    "lq": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoIAAYAA4BaJQBOgCPgc1pOZ0AA/rgypLsoDM8HVLQAJFq77R3EjT6UU6ZZu90ZoDMAAA==",
+    "hash": "1dcde9f9e0e9cf3f",
+    "hash2": "1dcde9f9e0e9cf3f"
+  },
+  "https://iiif.wellcomecollection.org/image/V0021087/full/full/0/default.jpg": {
+    "base": "assets/img/579e131755319943",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 2480,
+    "h": 2830,
+    "lq": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoHAAgAA4BaJZwAAueMQfPdgAD9eC5vWTzoIDFy7w3lTNTvEpILOkgaKcKSPwAA",
+    "hash": "e896daceaada9897",
+    "hash2": "e896daceaada9897"
+  },
+  "https://iiif.wellcomecollection.org/image/V0021522/full/full/0/default.jpg": {
+    "base": "assets/img/edd7378e28edd94a",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 2244,
+    "h": 3244,
+    "lq": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAACwAQCdASoGAAgAA4BaJZwAAp2tY58AAP7WGTo3bzp6UNHncTAq+oYuQAA=",
+    "hash": "713161d186c6d439",
+    "hash2": "713161d186c6d439"
+  },
+  "https://iiif.wellcomecollection.org/image/V0047334/full/full/0/default.jpg": {
+    "base": "assets/img/9271e5bdf7d82070",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 3967,
+    "h": 1992,
+    "lq": "data:image/webp;base64,UklGRjIAAABXRUJQVlA4ICYAAACwAQCdASoIAAQAA4BaJZQCdAEOjhCAAP46vP24hDRm44jSKyAAAA==",
+    "hash": "654957550595594d",
+    "hash2": "e54b56d5a595d949"
+  },
+  "https://iiif.wellcomecollection.org/image/V0021002/full/full/0/default.jpg": {
+    "base": "assets/img/7e341dab1dff6e4b",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 3203,
+    "h": 2588,
+    "lq": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADQAQCdASoIAAYAA4BaJZwAAqsqFS8y0AD+o3Jr8pXu7VFLq4irh6XwmOD0arQtHOVIK5kAAAA=",
+    "hash": "dc86e3739b362c4d",
+    "hash2": "9ca6e373bb3634ad"
+  },
+  "https://iiif.wellcomecollection.org/image/V0011900/full/full/0/default.jpg": {
+    "base": "assets/img/94cfb5fafbed854f",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 3116,
+    "h": 2456,
+    "lq": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADQAQCdASoIAAYAA4BaJYwCdADbIUfvAAD+3Nv8nPPcgrqvFo4StyQ0XGqvfksoAAA=",
+    "hash": "8985451315051e19",
+    "hash2": "8985451315051e19"
+  },
+  "https://iiif.wellcomecollection.org/image/V0041627/full/full/0/default.jpg": {
+    "base": "assets/img/cdff936ce0ad84dd",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 2152,
+    "h": 3317,
+    "lq": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAACwAQCdASoFAAgAA4BaJZwCdADzVCAAAM2haVLWwfNe4O5XOu46aSK7QAA=",
+    "hash": "8a88ac8e86b28e8e",
+    "hash2": "8a88ac8e86b28e8e"
+  },
+  "https://iiif.wellcomecollection.org/image/V0039205/full/full/0/default.jpg": {
+    "base": "assets/img/e764c6b29dafd236",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 2241,
+    "h": 3007,
+    "lq": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAABwAQCdASoGAAgAA4BaJZwAAuZggAD+8VIvGgGHTl8jJrTg4uE0TcrZ7YjEVA2PuZAAAA==",
+    "hash": "b0b0b2a281838aaa",
+    "hash2": "b0b0b2a281838aaa"
+  },
+  "https://iiif.wellcomecollection.org/image/V0007393/full/full/0/default.jpg": {
+    "base": "assets/img/ee44e0c983db46f2",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 2326,
+    "h": 3014,
+    "lq": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAQCdASoGAAgAA4BaJZQCdAEWO1pCMoAA8CVyozdhKwZR6oeS8fiopB/sl+aA3Go2gAAA",
+    "hash": "eebe8ecaeeac92a2",
+    "hash2": "eebe8ecaeeac92a2"
+  },
+  "https://iiif.wellcomecollection.org/image/V0019831/full/full/0/default.jpg": {
+    "base": "assets/img/3257e2c1b93e6ac0",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 2273,
+    "h": 3426,
+    "lq": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACwAQCdASoFAAgAA4BaJZwAAuadcLtAAP5+VjFwmsjcycT1rBineiycOp9c3qkOAAA=",
+    "hash": "e6cec8888e96b23a",
+    "hash2": "e6cec8888e96b23a"
+  },
+  "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi83dzYyZmQ0NHFfa2tzNTYwNC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS0tTNTYwNCIsIm51bSI6IiJ9XQ==/KKS5604.jpg": {
+    "base": "assets/img/cedcae0bafe934b5",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 2843,
+    "h": 2794,
+    "lq": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoIAAgAA4BaJYwCdAEUn3Tm9gAA/P4Rhbkk5vmEoX1EpZXPGEjbvY8QJUOjqrlVQjXehWVUEAA=",
+    "hash": "9cf8d29eaa949c8a",
+    "hash2": "9cf8c29ebeb49e92"
+  },
+  "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi93aDI0NnY3MGtfa2tzNDQyNC50aWYucmVjb25zdHJ1Y3RlZC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS0tTNDQyNCIsIm51bSI6IiJ9XQ==/KKS4424.jpg": {
+    "base": "assets/img/f20bed9e1e70579b",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 4701,
+    "h": 3373,
+    "lq": "data:image/webp;base64,UklGRjQAAABXRUJQVlA4ICgAAABwAQCdASoIAAYAA4BaJZQCdAFAAAD+7jbyoxFOzpQ3reBTu7nLUAAA",
+    "hash": "0303497171691303",
+    "hash2": "0169717161110303"
+  },
+  "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi8xbjc5aDU4MmRfcGM0LTMwLTA4LTA0XzAzMS50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS0tTZ2IxNjU5IHZlcnNvIiwibnVtIjoiIn1d/KKSgb1659 verso.jpg": {
+    "base": "assets/img/3bf616d7a81c6eda",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 3600,
+    "h": 3342,
+    "lq": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAADQAQCdASoIAAcAA4BaJZQCw7EU+U7+QAD+88SPINbi5Y7ShYf3ur+SAAA=",
+    "hash": "7ebee1e4e4c2a202",
+    "hash2": "7abea1e6e6e492a2"
+  },
+  "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi80dDY0Z3E4N2tfcGM0LTE5LTA1LTA1Xy1fMDIzLnRpZi5yZWNvbnN0cnVjdGVkLnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLS1M2OTE5IiwibnVtIjoiIn1d/KKS6919.jpg": {
+    "base": "assets/img/b33d86225f4e7f72",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 2531,
+    "h": 2517,
+    "lq": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADQAQCdASoIAAgAA4BaJYwCdAEPDyThAAD+9h3yOjp2gksEyiRDzApB8WatoAAA",
+    "hash": "069aa69ce2e6a602",
+    "hash2": "069aa69ce2e6a602"
+  },
+  "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9wMjY3NnozNWJfa2tzZ2IxMDYyMC50aWYucmVjb25zdHJ1Y3RlZC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS0tTZ2IxMDYyMCIsIm51bSI6IiJ9XQ==/KKSgb10620.jpg": {
+    "base": "assets/img/14fb866c63ccba0f",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 4504,
+    "h": 3836,
+    "lq": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAABwAQCdASoIAAcAA4BaJZQCdAFAAAD+7stO1eflv+3whcoxyvPI7BoMDdgAAA==",
+    "hash": "030f71e0ccc40303",
+    "hash2": "030771e0c4c40307"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/1/1f/The_Golden_Age%2C_by_Joachim_Wtewael%2C_MET_DP145413%2C_edited.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": {
+    "base": "assets/img/371c049f31580aa3",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 3713,
+    "h": 2784,
+    "lq": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoIAAYAA4BaJYgCdH8AE4cOJlgA/t2A+q0/WS008XAL9CSm5sUMWfqL1EpNT/huPgAAAA==",
+    "hash": "ed0c9c9c0d153113",
+    "hash2": "ed0c9c9c0d153113"
+  },
+  "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi94ZDA3Z3cxN3BfcGM0LTE5LTA1LTA1Xy1fMDM0LnRpZi5yZWNvbnN0cnVjdGVkLnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLS1MxNDgxMiIsIm51bSI6IiJ9XQ==/KKS14812.jpg": {
+    "base": "assets/img/433ab4bad0ae8304",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 3411,
+    "h": 3018,
+    "lq": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAACwAQCdASoIAAcAA4BaJQBOgCHdrl7gAP7wi1iwXbg/+UtnkAjuDGZmM3ZLzRa5VMlJj0UPOnAAAA==",
+    "hash": "1ec0d0c8ccc82702",
+    "hash2": "0fc0d0c8ccc82703"
+  },
+  "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9wcjc2Zjc3MDRfa2tzZ2IxOTgwMi50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS0tTZ2IxOTgwMiIsIm51bSI6IiJ9XQ==/KKSgb19802.jpg": {
+    "base": "assets/img/b1676f406d49087e",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 5438,
+    "h": 4578,
+    "lq": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADwAQCdASoIAAcAA4BaJYwCdAD0unOn48AA/rNrGBpDBUFoZsSBaO4ND0jB+n7+QjQ2Lp9PgAA=",
+    "hash": "84929296a2d2d8e0",
+    "hash2": "a4a69294a2d298e0"
   }
 }
