@@ -21828,9 +21828,9 @@
       },
       "taxonomy": {
         "era_id": "era-19th-century",
-        "movement_id": "mov-romanticism-realism",
+        "movement_id": "mov-victorian-decorative",
         "submovement": "French Second Empire Historicism & Champlevé Enamel",
-        "reason": "Dated c. 1862 (Second Empire); CMA describes revival of ancient Egyptian/Greek and medieval Islamic styles with champlevé enamel; no more specific movement id fits."
+        "reason": "Decorative-arts object of c. 1862 (Second Empire); mov-victorian-decorative covers Barbedienne champleve bronze. Audit agent's earlier mov-romanticism-realism proposal was incorrect for a decorative object."
       },
       "rights": {
         "artwork_status": "public-domain",
