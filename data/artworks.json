@@ -15404,7 +15404,7 @@
     ]
   },
   {
-    "id": "cat-and-flowers-2026",
+    "id": "tanaka-yasushi-cat-and-flowers-1925",
     "type": "Drawing & Watercolor",
     "title": "Cat and Flowers (Neko to Hana)",
     "title_eng": "Cat and Flowers",
@@ -15419,11 +15419,11 @@
     "movement_id": "mov-ecole-de-paris",
     "submovement": "École de Paris Japanese Expatriate Modernism",
     "medium": "Pastel on paper",
-    "dimensions": "47.0 × 35.0 cm (h × w)",
+    "dimensions": "47 × 35 cm",
     "collection": "The Museum of Modern Art, Saitama (MOMAS)",
     "location": "Museum of Modern Art, Saitama (MOMAS)",
-    "inv_number": "MOMAS 1982-0047",
-    "inventory_id": "MOMAS 1982-0047",
+    "inv_number": "D-0388",
+    "inventory_id": "D-0388",
     "role": "main subject",
     "license": "Public Domain",
     "featured": false,
@@ -15431,7 +15431,7 @@
     "thumb_url": "https://lh3.googleusercontent.com/ci/AL18g_TmqJfWR1HFiVh43-PcHPf-pZsoO38tVIWSq4wbo2LuHNkOCuF8pYiI1_JLZiePTwgrtPgG6Dg",
     "large_url": "https://lh3.googleusercontent.com/ci/AL18g_TmqJfWR1HFiVh43-PcHPf-pZsoO38tVIWSq4wbo2LuHNkOCuF8pYiI1_JLZiePTwgrtPgG6Dg",
     "additional_images": [],
-    "source_url": "https://artsandculture.google.com/asset/cat-and-flowers/PgFPi_0EWRI67g",
+    "source_url": "https://artplatform.go.jp/collections/W1039086",
     "tags": [
       "cat",
       "flowers",
@@ -15457,7 +15457,10 @@
     "rights_status": "unverified",
     "visually_checked": true,
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "image_credit": "Tanaka Yasushi · The Museum of Modern Art, Saitama (MOMAS) · Public Domain"
+    "image_credit": "Tanaka Yasushi · The Museum of Modern Art, Saitama (MOMAS) · Public Domain",
+    "former_ids": [
+      "cat-and-flowers-2026"
+    ]
   },
   {
     "id": "tadeusz-makowski-children-with-cat-1927",
