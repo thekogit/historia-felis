@@ -4176,7 +4176,7 @@
     "visually_checked": true
   },
   {
-    "id": "david-teniers-the-younger-cats-reading-1655",
+    "id": "abraham-teniers-barbershop-with-monkeys-and-cats-1655",
     "title": "Barbershop with Monkeys and Cats (Barbierstube mit Affen und Katzen)",
     "title_original": "Barbierstube mit Affen und Katzen",
     "artist": "Abraham Teniers",
@@ -4224,7 +4224,10 @@
     "rights_status": "public-domain",
     "image_credit": "Coryn Boel after David Teniers the Younger · This file was donated to Wikimedia Commons as part of a project by the National Gallery of Art . Please see the Gallery's Open Access Policy .",
     "additional_images": [],
-    "visually_checked": true
+    "visually_checked": true,
+    "former_ids": [
+      "david-teniers-the-younger-cats-reading-1655"
+    ]
   },
   {
     "id": "nicolaes-maes-the-idle-servant-cat-1655",
@@ -4830,7 +4833,7 @@
     "year_sort": 1750
   },
   {
-    "id": "chardin-cat-with-plucked-heron-1730",
+    "id": "jean-baptiste-simeon-chardin-still-life-with-cat-and-fish-1728",
     "title": "Still Life with Cat and Fish",
     "title_original": "Nature morte au chat et aux poissons",
     "artist": "Jean-Baptiste-Siméon Chardin",
@@ -4875,7 +4878,10 @@
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "rights_status": "public-domain",
     "image_credit": "Jean-Baptiste-Siméon Chardin · https://www.museothyssen.org/en/collection/artists/chardin-jean-baptiste-simeon/still-life-cat-and-fish",
-    "visually_checked": true
+    "visually_checked": true,
+    "former_ids": [
+      "chardin-cat-with-plucked-heron-1730"
+    ]
   },
   {
     "id": "chardin-the-ray-cat-1728",
@@ -6702,7 +6708,7 @@
     "visually_checked": true
   },
   {
-    "id": "theodore-gericault-cat-eating-fish-1818",
+    "id": "theodore-gericault-le-chat-mort-1820",
     "title": "Le Chat mort (Study of a Dead Cat)",
     "title_original": "Le Chat mort",
     "artist": "Théodore Géricault",
@@ -6747,7 +6753,10 @@
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "rights_status": "public-domain",
     "image_credit": "Théodore Géricault · http://cartelen.louvre.fr/cartelen/visite?srv=rs_display_res&critere=G%C9RICAULT&operator=AND&nbToDisplay=20&langue=fr&x=31&y=9",
-    "visually_checked": true
+    "visually_checked": true,
+    "former_ids": [
+      "theodore-gericault-cat-eating-fish-1818"
+    ]
   },
   {
     "id": "gottfried-mind-the-cat-raphael-domestic-cat-and-kitten-",
@@ -7376,7 +7385,7 @@
     "visually_checked": true
   },
   {
-    "id": "edward-hicks-peaceable-kingdom-1834",
+    "id": "edward-hicks-the-peaceable-kingdom-1846",
     "title": "The Peaceable Kingdom",
     "title_original": "",
     "artist": "Edward Hicks",
@@ -7424,7 +7433,10 @@
     "rights_status": "public-domain",
     "image_credit": "Edward Hicks · tAHzgNBfxNbfkw at Google Cultural Institute maximum zoom level",
     "visually_checked": true,
-    "year_sort": 1846
+    "year_sort": 1846,
+    "former_ids": [
+      "edward-hicks-peaceable-kingdom-1834"
+    ]
   },
   {
     "id": "embroidered-carpet-38-157",
@@ -8375,7 +8387,7 @@
     "visually_checked": true
   },
   {
-    "id": "henriette-ronner-knip-spelende-katjes-1860",
+    "id": "henriette-ronner-knip-kittens-playing-1890",
     "title": "Kittens Playing (Spelende katjes)",
     "title_original": "Spelende katjes",
     "artist": "Henriëtte Ronner-Knip",
@@ -8419,7 +8431,10 @@
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "rights_status": "public-domain",
     "image_credit": "Henriëtte Ronner-Knip · Museum Boijmans Van Beuningen",
-    "visually_checked": true
+    "visually_checked": true,
+    "former_ids": [
+      "henriette-ronner-knip-spelende-katjes-1860"
+    ]
   },
   {
     "id": "edouard-manet-cat-curled-up-sleeping-1861",
@@ -9500,7 +9515,7 @@
     "visually_checked": true
   },
   {
-    "id": "nicolae-grigorescu-the-cat-1880",
+    "id": "nicolae-grigorescu-the-cat-1864",
     "title": "The Cat (Pisica)",
     "title_original": "Pisica",
     "artist": "Nicolae Grigorescu",
@@ -9546,7 +9561,10 @@
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "rights_status": "public-domain",
     "image_credit": "Nicolae Grigorescu · Grigorescu - Album comemorativ la 100 de ani de decesul lui artistului, editat de Muzeul Național de Artă al României cu ocazia expoziției retrospective „Grigorescu pictor al naturii” desfășurată la Galeria de Artă Româ",
-    "visually_checked": true
+    "visually_checked": true,
+    "former_ids": [
+      "nicolae-grigorescu-the-cat-1880"
+    ]
   },
   {
     "id": "xugu-cat-and-butterfly-qing-19thc",
@@ -10758,7 +10776,7 @@
     "visually_checked": true
   },
   {
-    "id": "charles-van-den-eycken-budding-artists-1890",
+    "id": "charles-van-den-eycken-budding-artists-1907",
     "title": "Budding Artists",
     "title_original": "Artistes en herbe",
     "artist": "Charles van den Eycken (Charles Duchêne)",
@@ -10803,10 +10821,13 @@
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "rights_status": "public-domain",
     "image_credit": "Charles van den Eycken · https://www.bonhams.com/auctions/25444/lot/19",
-    "visually_checked": true
+    "visually_checked": true,
+    "former_ids": [
+      "charles-van-den-eycken-budding-artists-1890"
+    ]
   },
   {
-    "id": "odilon-redon-black-cat-mystic-lithograph-1890",
+    "id": "odilon-redon-view-of-a-roof-with-a-cat-1890",
     "title": "View of a Roof with a Cat (Vue d'un toit avec un chat)",
     "title_original": "Vue d'un toit avec un chat",
     "artist": "Odilon Redon",
@@ -10850,7 +10871,10 @@
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "rights_status": "public-domain",
     "image_credit": "Odilon Redon · https://arts-graphiques.louvre.fr/",
-    "visually_checked": true
+    "visually_checked": true,
+    "former_ids": [
+      "odilon-redon-black-cat-mystic-lithograph-1890"
+    ]
   },
   {
     "id": "vincent-van-gogh-the-garden-of-daubigny-cat-1890",
@@ -11598,7 +11622,7 @@
     "visually_checked": true
   },
   {
-    "id": "charles-van-den-eycken-curiosity-cats-and-snail-1898",
+    "id": "charles-van-den-eycken-the-busybody-1911",
     "title": "The Busybody",
     "title_original": "De moeial",
     "artist": "Charles van den Eycken",
@@ -11644,7 +11668,10 @@
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "rights_status": "public-domain",
     "image_credit": "Charles van den Eycken · https://kmska.be/nl/meesterwerk/de-moeial",
-    "visually_checked": true
+    "visually_checked": true,
+    "former_ids": [
+      "charles-van-den-eycken-curiosity-cats-and-snail-1898"
+    ]
   },
   {
     "id": "carl-larsson-carl-larsson-brita-a-cat-and-a-sandwich-18",
@@ -14649,7 +14676,7 @@
     "visually_checked": true
   },
   {
-    "id": "pierre-bonnard-le-chat-graphite-1920",
+    "id": "pierre-bonnard-woman-with-a-cat-1912",
     "title": "Woman with a Cat (La Femme au chat)",
     "title_original": "La Femme au chat",
     "artist": "Pierre Bonnard",
@@ -14695,7 +14722,10 @@
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "rights_status": "public-domain",
     "image_credit": "Pierre Bonnard · Musée d'Orsay (via Wikimedia Commons)",
-    "visually_checked": true
+    "visually_checked": true,
+    "former_ids": [
+      "pierre-bonnard-le-chat-graphite-1920"
+    ]
   },
   {
     "id": "franz-marc-marc-vier-spielende-katzen-1913-2384-1913",
@@ -14745,7 +14775,7 @@
     "visually_checked": true
   },
   {
-    "id": "franz-marc-zwei-katzen-1913",
+    "id": "franz-marc-two-cats-1909",
     "title": "Two Cats (Zwei Katzen)",
     "title_original": "Zwei Katzen",
     "artist": "Franz Marc",
@@ -14789,7 +14819,10 @@
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "rights_status": "public-domain",
     "image_credit": "Franz Marc · Copied from an art book",
-    "visually_checked": true
+    "visually_checked": true,
+    "former_ids": [
+      "franz-marc-zwei-katzen-1913"
+    ]
   },
   {
     "id": "th-ophile-alexandre-steinlen-deux-chats-au-repos-estamp-2",
@@ -15166,7 +15199,7 @@
     "visually_checked": true
   },
   {
-    "id": "ex-349-amedeo-modigliani-seat-portrait-studies-montparnasse-sketche",
+    "id": "fernand-leger-woman-with-a-cat-1921",
     "title": "Woman with a Cat (Femme avec un chat)",
     "title_original": "Femme avec un chat",
     "artist": "Fernand Léger",
@@ -15212,7 +15245,10 @@
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "rights_status": "public-domain",
     "image_credit": "Fernand Léger · Metropolitan Museum of Art",
-    "visually_checked": true
+    "visually_checked": true,
+    "former_ids": [
+      "ex-349-amedeo-modigliani-seat-portrait-studies-montparnasse-sketche"
+    ]
   },
   {
     "id": "ernst-ludwig-kirchner-reclining-nude-with-cat-1924",
@@ -15314,7 +15350,7 @@
     "visually_checked": true
   },
   {
-    "id": "ex-390-fran-ois-pompon-le-chat-polished-bronze-stone-sculpture-1920",
+    "id": "francois-pompon-panther-1925",
     "title": "Panther (Panthère)",
     "title_original": "Panthère",
     "artist": "François Pompon",
@@ -15356,7 +15392,10 @@
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "rights_status": "public-domain",
     "image_credit": "François Pompon · photo by Pymouss",
-    "visually_checked": true
+    "visually_checked": true,
+    "former_ids": [
+      "ex-390-fran-ois-pompon-le-chat-polished-bronze-stone-sculpture-1920"
+    ]
   },
   {
     "id": "cat-and-flowers-2026",
@@ -20822,7 +20861,7 @@
     "prose_reviewed": true,
     "visually_checked": true,
     "collection": "Rijksmuseum, Amsterdam",
-    "id": "jan-van-somer-rommelpot-player-with-cat-1680",
+    "id": "jan-van-somer-rommelpot-player-with-a-cat-1678",
     "title": "Rommelpot Player with a Cat",
     "title_eng": "Rommelpot Player with a Cat",
     "artist": "Jan van Somer, after Adriaen Brouwer",
@@ -20840,6 +20879,9 @@
     "text_sources": [
       "https://www.rijksmuseum.nl/en/collection/RP-P-1891-A-16297",
       "https://id.rijksmuseum.nl/200135188"
+    ],
+    "former_ids": [
+      "jan-van-somer-rommelpot-player-with-cat-1680"
     ]
   },
   {

@@ -1825,6 +1825,11 @@ try { (function() {
         }
 
         const route = getRoute();
+        if (route.page === 'work' && formerIdMap.has(route.param)) {
+          route.param = formerIdMap.get(route.param);
+          route.raw = `#/work/${route.param}`;
+          history.replaceState(null, '', route.raw);
+        }
         updateNavActive(route.page);
 
         if (activeLoupeInstance) {
