@@ -2590,7 +2590,7 @@
     "image_credit": "Master of the Rochester Bestiary · British Library, London · Public Domain"
   },
   {
-    "id": "macclesfield-psalter-cat-catching-mouse-1330",
+    "id": "harley-bestiary-cat-musio-and-mice-1235",
     "title": "The Harley Bestiary: The Cat (Musio) and Mice (Harley MS 4751, fol. 30v)",
     "title_original": "",
     "artist": "Unknown English illuminator",
@@ -2635,7 +2635,10 @@
     "rights_status": "unverified",
     "visually_checked": true,
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "image_credit": "Master of the Harley Bestiary · British Library, London ·"
+    "image_credit": "Master of the Harley Bestiary · British Library, London ·",
+    "former_ids": [
+      "macclesfield-psalter-cat-catching-mouse-1330"
+    ]
   },
   {
     "id": "luttrell-psalter-cat-licking-behind-1330",
@@ -8036,7 +8039,7 @@
     "visually_checked": true
   },
   {
-    "id": "ex-204-inaba-shin-emon-kaigyokusai-masatsugu-carved-boxwood-ivory-n",
+    "id": "met-netsuke-of-cat-10-211-40",
     "title": "Netsuke of Cat",
     "title_original": "",
     "artist": "Unknown Japanese netsuke carver",
@@ -8078,7 +8081,10 @@
     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "rights_status": "public-domain",
     "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
-    "visually_checked": true
+    "visually_checked": true,
+    "former_ids": [
+      "ex-204-inaba-shin-emon-kaigyokusai-masatsugu-carved-boxwood-ivory-n"
+    ]
   },
   {
     "id": "cat-quilt-2020-69",

@@ -9885,7 +9885,7 @@
       "image record (Commons)"
     ]
   },
-  "ex-204-inaba-shin-emon-kaigyokusai-masatsugu-carved-boxwood-ivory-n": {
+  "met-netsuke-of-cat-10-211-40": {
     "sig": "b54859ce",
     "status": "problem",
     "checkedAt": "2026-11-02T17:02:25.710Z",
@@ -11581,7 +11581,7 @@
     "issues": [
       {
         "level": "error",
-        "text": "Same image as “Harley Bestiary: Cat Pouncing on Mice (Harley MS 4751, fol. 30v)” (macclesfield-psalter-cat-catching-mouse-1330)"
+        "text": "Same image as “Harley Bestiary: Cat Pouncing on Mice (Harley MS 4751, fol. 30v)” (harley-bestiary-cat-musio-and-mice-1235)"
       },
       {
         "level": "info",
@@ -13012,7 +13012,7 @@
       "source link (Cleveland Museum of Art)"
     ]
   },
-  "macclesfield-psalter-cat-catching-mouse-1330": {
+  "harley-bestiary-cat-musio-and-mice-1235": {
     "sig": "81d5b466",
     "status": "unverified",
     "checkedAt": "2026-11-07T12:48:34.703Z",
