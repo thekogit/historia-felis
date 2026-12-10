@@ -18175,5 +18175,96 @@
     "lq": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADwAQCdASoIAAcAA4BaJYwCdAD0unOn48AA/rNrGBpDBUFoZsSBaO4ND0jB+n7+QjQ2Lp9PgAA=",
     "hash": "84929296a2d2d8e0",
     "hash2": "a4a69294a2d298e0"
+  },
+  "https://iiif.micr.io/zpbFV/full/max/0/default.jpg": {
+    "base": "assets/img/e7b45fd3d241a53a",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 4632,
+    "h": 5377,
+    "lq": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADQAQCdASoHAAgAA4BaJYwCdAED+7KNAAD+8zTfKJQMzx2Zd2bGHnaRCCE3YGAA",
+    "hash": "638383a326c2cec4",
+    "hash2": "638383a326c2cec4"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/7/7e/Pieter_Brueghel_the_Elder_-_The_Dutch_Proverbs_-_Google_Art_Project.jpg": {
+    "base": "assets/img/ab0d6f2813625be1",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 3840,
+    "h": 2719,
+    "lq": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACwAQCdASoIAAYAA4BaJZgCdADyfvaAAP7b0Z9DGh/YqKJuu1ZAWD0fJ7GHHo4q8nVR5HomuRhezrRxeAAAAA==",
+    "hash": "4cd2e2e91147c851",
+    "hash2": "4cd2e2e91147c851"
+  },
+  "https://iiif.micr.io/AAQjA/full/max/0/default.jpg": {
+    "base": "assets/img/3fb77b3908a43c9e",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 2388,
+    "h": 1524,
+    "lq": "data:image/webp;base64,UklGRjAAAABXRUJQVlA4ICQAAABwAQCdASoIAAUAA4BaJZQCdAF1AAD+8JNd5GIX89n18ziAAAA=",
+    "hash": "8ee1d8d83859594d",
+    "hash2": "8ee1d8d83859594d"
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/NDL888725_%E5%90%BE%E8%BC%A9%E3%83%8F%E7%8C%AB%E3%83%87%E3%82%A2%E3%83%AB_%E4%B8%8A_part1.pdf/page1-3840px-NDL888725_%E5%90%BE%E8%BC%A9%E3%83%8F%E7%8C%AB%E3%83%87%E3%82%A2%E3%83%AB_%E4%B8%8A_part1.pdf.jpg": {
+    "base": "assets/img/16ba46da63d6a775",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 3840,
+    "h": 2672,
+    "lq": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAACwAQCdASoIAAYAA4BaJaQAAlxX19QAAP7KL7s/ptB3/paJSoCodOSJaWcwbBXPj0zhoAAA",
+    "hash": "f4f8d8d8d8d8b8b8",
+    "hash2": "f05858d8d8d81838"
+  },
+  "https://archive.org/download/sim_illustrated-london-news_1896-10-24_109_3001/page/n16_w2048.jpg": {
+    "base": "assets/img/0d7ecbbf80b82b1b",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 2116,
+    "h": 3032,
+    "lq": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAACQAQCdASoGAAgAA4BaJaQAAplgOAAA/o+x4jwUzIMFiFvOd8uuB3fFBRLhRblL5TuAAAAA",
+    "hash": "35e4c49d99144941",
+    "hash2": "35e4849d991c4961"
+  },
+  "https://images.metmuseum.org/CRDImages/dp/original/DP-21168-001.jpg": {
+    "base": "assets/img/bae2840405112ac2",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 2304,
+    "h": 3627,
+    "lq": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAAAQAgCdASoFAAgAA4BaJZQC7AEUpVsO7+gAAP7jxbeecuNmr0WF9CtvT5hTDySwnuwAAA==",
+    "hash": "8e8e8e8886939393",
+    "hash2": "8e8e8e8886939393"
+  },
+  "https://iiif.micr.io/fzmxv/full/4000,/0/default.jpg": {
+    "base": "assets/img/b82e09314a546a99",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 5676,
+    "h": 4096,
+    "lq": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADQAQCdASoIAAYAA4BaJYwCdAD0rg+QoAD+6zVZrLnHdI9GYBMLdzg1epl6/tlbGPcSW8cAAAA=",
+    "hash": "1f63e0d085ac9c95",
+    "hash2": "1f63e0d085ac9c95"
   }
 }

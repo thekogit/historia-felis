@@ -3380,7 +3380,7 @@
     "role": "secondary element",
     "featured": false,
     "license": "Public Domain",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Pieter_Brueghel_the_Elder_-_The_Dutch_Proverbs_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Pieter_Brueghel_the_Elder_-_The_Dutch_Proverbs_-_Google_Art_Project.jpg",
     "source_url": "https://search.smb.museum/object/obj-867614",
     "tags": [
       "pieter bruegel",
@@ -3393,8 +3393,8 @@
     "description": "Leaning over a striped tabby that lies flat against the bricks of a low wall at the left of the village, a man in full armour ties a bell round its neck: to bell the cat, the plan every mouse agrees with and none will carry out. Armour, it turns out, is what it takes. Around him a whole Flemish village has gone mad, acting out roughly 126 proverbs at once. People bang their heads against walls, fill in the well after the calf has drowned, and a woman in red drapes a blue cloak over her husband. Bruegel paints it all briskly and matter-of-factly, so the cat's predicament gets no more fuss than anyone else's foolishness.",
     "context": "Around 126 proverbs and idioms have been identified in this panel, and more keep being proposed. Bruegel painted it in Antwerp in 1559 on oak, 117 x 163 cm, and it hangs in the Gemäldegalerie, Berlin. Its older title, The Blue Cloak or The Folly of the World, comes from the centre, where a wife hangs a blue cloak on her husband, which means she is cuckolding him. Oil on oak, it hangs in Berlin as Die niederländischen Sprichwörter (The Dutch Proverbs), and the proverb count is still not settled.",
     "inventory_id": "Nº 0047",
-    "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Pieter_Brueghel_the_Elder_-_The_Dutch_Proverbs_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "large_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Pieter_Brueghel_the_Elder_-_The_Dutch_Proverbs_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Pieter_Brueghel_the_Elder_-_The_Dutch_Proverbs_-_Google_Art_Project.jpg",
+    "large_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Pieter_Brueghel_the_Elder_-_The_Dutch_Proverbs_-_Google_Art_Project.jpg",
     "title_eng": "Netherlandish Proverbs (To Bell the Cat)",
     "type": "Painting",
     "dimensions": "117.2 × 163.8 cm",
@@ -4616,7 +4616,7 @@
     "role": "main subject",
     "featured": false,
     "license": "Public Domain",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Jan_Steen_-_Children_with_a_Cat_20171205.jpg",
+    "image_url": "https://iiif.micr.io/zpbFV/full/max/0/default.jpg",
     "source_url": "https://www.rijksmuseum.nl/en/collection/object/Children-Teaching-a-Cat-to-Dance-Known-as-The-Dancing-Lesson--40acc398a86a306d05d286fa947cffcc",
     "tags": [
       "jan van kessel",
@@ -4630,8 +4630,8 @@
     "description": "The household cat, mostly white, dangles by its forepaws from the hands of a grinning boy in a red hat, made to step to the tune. A gang of children has decided it should learn to dance. A girl in a blue skirt plays the shawm, the loud, reedy ancestor of the oboe, and a spotted dog leaps up at the cat. A man looks down on the whole business from a small window above, and a lute hangs on the wall at right. Steen keeps the scale domestic, on a panel 68.5 by 59 centimetres, and the cat, unwilling dancer, is the only one not laughing.",
     "context": "A mischievous prank: that is how the Rijksmuseum sums up the scene, which is fair. Steen (1625/26–1679), the great comic narrator of Dutch genre, painted this panel sometime between 1660 and 1679 and signed it 'JSteen'. The picture came to the museum in 1880 with the bequest of Jonkheer J.S.H. van de Poll of Amsterdam. Fun detail: the museum's own Dutch and English texts do not quite agree, since the Dutch description also has a dog barking at the scene, while the English says nothing about it.",
     "inventory_id": "SK-A-718",
-    "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Jan_Steen_-_Children_with_a_Cat_20171205.jpg",
-    "large_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Jan_Steen_-_Children_with_a_Cat_20171205.jpg",
+    "thumb_url": "https://iiif.micr.io/zpbFV/full/max/0/default.jpg",
+    "large_url": "https://iiif.micr.io/zpbFV/full/max/0/default.jpg",
     "title_eng": "Children Teaching a Cat to Dance, Known as 'The Dancing Lesson'",
     "type": "Painting",
     "year_sort": 1665,
@@ -4644,7 +4644,7 @@
     ],
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "rights_status": "public-domain",
-    "image_credit": "Jane023 · Own work",
+    "image_credit": "Rijksmuseum, Amsterdam (public domain)",
     "visually_checked": true
   },
   {
@@ -11036,8 +11036,8 @@
     "inv_number": "2021.16.15",
     "role": "main subject",
     "featured": false,
-    "license": "Public Domain",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Aubrey_Beardsley_-_Edgar_Poe_2.jpg",
+    "license": "CC0",
+    "image_url": "https://images.metmuseum.org/CRDImages/dp/original/DP-21168-001.jpg",
     "source_url": "https://www.metmuseum.org/art/collection/search/753519",
     "tags": [
       "aubrey beardsley",
@@ -11050,8 +11050,8 @@
     "description": "The black cat of Poe's story sits planted on top of the corpse's head, claws spread over the hair, one eye shut and the other a white slit glaring straight out. Beardsley gives it the full treatment: pure black ink against blank paper, a habit he took partly from Japanese woodcuts. The cat merges with the black ground, picked out only by a thin white contour and a speckled white blaze on its chest. Below, the dead woman's face is all white paper, eyes closed, earrings still on. The creature will not stay hidden.",
     "context": "Walled up with his victim, Poe's black cat ends the story sitting on the corpse's head and shrieking, which is exactly the moment Beardsley draws. The Met catalogues the drawing as pen, brush and India ink over graphite on a sheet of 25.4 × 16.2 cm, titled for an edition of Poe's Tales of Mystery and Imagination published in Chicago in 1895–96, and it came to the museum as a gift in 2020. Beardsley was art editor of The Yellow Book in 1894–95, the same years as his Poe set. Fun fact: the scan shown here has a ruled frame line round the edge, a sign that it reproduces a printed plate rather than the drawing itself.",
     "inventory_id": "2021.16.15",
-    "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Aubrey_Beardsley_-_Edgar_Poe_2.jpg",
-    "large_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Aubrey_Beardsley_-_Edgar_Poe_2.jpg",
+    "thumb_url": "https://images.metmuseum.org/CRDImages/dp/original/DP-21168-001.jpg",
+    "large_url": "https://images.metmuseum.org/CRDImages/dp/original/DP-21168-001.jpg",
     "title_eng": "The Black Cat: The Cat on the Corpse",
     "type": "Drawing & Watercolor",
     "dimensions": "25.4 × 16.2 cm (sheet)",
@@ -11064,9 +11064,9 @@
       "https://en.wikipedia.org/wiki/Aubrey_Beardsley",
       "https://commons.wikimedia.org/wiki/File:Aubrey_Beardsley_-_Edgar_Poe_2.jpg"
     ],
-    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "rights_status": "public-domain",
-    "image_credit": "Aubrey Beardsley (1872 - 1898) · Aubrey Beardsley",
+    "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
     "visually_checked": true,
     "year_sort": 1894
   },
@@ -11488,7 +11488,7 @@
     "role": "main subject",
     "featured": false,
     "license": "Public Domain",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Louis_Wain_Illustrated_London_News_1896_p.7.jpg",
+    "image_url": "https://archive.org/download/sim_illustrated-london-news_1896-10-24_109_3001/page/n16_w2048.jpg",
     "source_url": "https://archive.org/details/sim_illustrated-london-news_1896-10-24_109_3001",
     "tags": [
       "cat-in-art",
@@ -11499,8 +11499,8 @@
     "description": "A huge long-haired tabby, 'Birkdale Ruffie', fills the middle band of the page, glaring out from a dark ground, while a frieze of show cats lines up above and a striped shorthair labelled 'Champion Xenophon' strides across the bottom left. This is The Illustrated London News for 24 October 1896, given over to Wain's prize winners from the Crystal Palace. Zaida sits top right among Persians and a Siamese. These are portraits, not caricatures: Wain is reporting which cat won and making each one recognisable to owners and breeders. Long Persian coats and dense short ones are rendered entirely in black line.",
     "context": "The Illustrated London News was an early home for Wain's cats: he sold it his first published cat drawings in 1884, and its 1886 Christmas number carried A Kitten's Christmas Party, the drawing that made him famous. From 1890 he rented a house at Westgate-on-Sea from the paper's managing director, Sir William Ingram. The same show appeared a day earlier in the Bromley & District Times, also drawn by Wain. Fun fact: Zaida, named at top right, was the chinchilla who rivalled Xenophon for top honours at shows, and for a time both were owned by Lady Gertrude Decies.",
     "inventory_id": "Nº 0198",
-    "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Louis_Wain_Illustrated_London_News_1896_p.7.jpg",
-    "large_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Louis_Wain_Illustrated_London_News_1896_p.7.jpg",
+    "thumb_url": "https://archive.org/download/sim_illustrated-london-news_1896-10-24_109_3001/page/n16_w2048.jpg",
+    "large_url": "https://archive.org/download/sim_illustrated-london-news_1896-10-24_109_3001/page/n16_w2048.jpg",
     "title_eng": "The Cat Show at the Crystal Palace",
     "type": "Print",
     "title_original": "",
@@ -13331,7 +13331,7 @@
     "role": "main subject",
     "featured": false,
     "license": "Public Domain",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/NDL888725_%E5%90%BE%E8%BC%A9%E3%83%8F%E7%8C%AB%E3%83%87%E3%82%A2%E3%83%AB_%E4%B8%8A_part1.pdf/page1-2000px-NDL888725_%E5%90%BE%E8%BC%A9%E3%83%8F%E7%8C%AB%E3%83%87%E3%82%A2%E3%83%AB_%E4%B8%8A_part1.pdf.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/NDL888725_%E5%90%BE%E8%BC%A9%E3%83%8F%E7%8C%AB%E3%83%87%E3%82%A2%E3%83%AB_%E4%B8%8A_part1.pdf/page1-3840px-NDL888725_%E5%90%BE%E8%BC%A9%E3%83%8F%E7%8C%AB%E3%83%87%E3%82%A2%E3%83%AB_%E4%B8%8A_part1.pdf.jpg",
     "tags": [
       "complete-cultural-history",
       "cats",
@@ -13348,8 +13348,8 @@
     "artist_dates": "1880–1978 / 1881–1921",
     "dimensions": "19.5 × 13.5 cm",
     "submovement": "Meiji Western-style book design (sōtei)",
-    "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/NDL888725_%E5%90%BE%E8%BC%A9%E3%83%8F%E7%8C%AB%E3%83%87%E3%82%A2%E3%83%AB_%E4%B8%8A_part1.pdf/page1-2000px-NDL888725_%E5%90%BE%E8%BC%A9%E3%83%8F%E7%8C%AB%E3%83%87%E3%82%A2%E3%83%AB_%E4%B8%8A_part1.pdf.jpg",
-    "large_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/NDL888725_%E5%90%BE%E8%BC%A9%E3%83%8F%E7%8C%AB%E3%83%87%E3%82%A2%E3%83%AB_%E4%B8%8A_part1.pdf/page1-2000px-NDL888725_%E5%90%BE%E8%BC%A9%E3%83%8F%E7%8C%AB%E3%83%87%E3%82%A2%E3%83%AB_%E4%B8%8A_part1.pdf.jpg",
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/NDL888725_%E5%90%BE%E8%BC%A9%E3%83%8F%E7%8C%AB%E3%83%87%E3%82%A2%E3%83%AB_%E4%B8%8A_part1.pdf/page1-3840px-NDL888725_%E5%90%BE%E8%BC%A9%E3%83%8F%E7%8C%AB%E3%83%87%E3%82%A2%E3%83%AB_%E4%B8%8A_part1.pdf.jpg",
+    "large_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/NDL888725_%E5%90%BE%E8%BC%A9%E3%83%8F%E7%8C%AB%E3%83%87%E3%82%A2%E3%83%AB_%E4%B8%8A_part1.pdf/page1-3840px-NDL888725_%E5%90%BE%E8%BC%A9%E3%83%8F%E7%8C%AB%E3%83%87%E3%82%A2%E3%83%AB_%E4%B8%8A_part1.pdf.jpg",
     "feline_symbolism": "",
     "prose_reviewed": true,
     "text_sources": [
@@ -15567,7 +15567,7 @@
     "inv_number": "Wellcome L0026932; 38888i",
     "role": "main subject",
     "featured": false,
-    "license": "CC BY 4.0",
+    "license": "Public Domain",
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/A_cat_standing_on_its_hind_legs%2C_formed_by_patterns_supposed_Wellcome_L0026932.jpg",
     "source_url": "https://wellcomecollection.org/works/bvxdmx8m",
     "tags": [
@@ -15593,7 +15593,7 @@
       "https://commons.wikimedia.org/wiki/File:A_cat_standing_on_its_hind_legs,_formed_by_patterns_supposed_Wellcome_L0026932.jpg",
       "https://en.wikipedia.org/wiki/Louis_Wain"
     ],
-    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "rights_status": "open-license",
     "image_credit": "https://wellcomeimages.org/indexplus/obf_images/1f/9f/b6cb7095a1247632a85b8738f449.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0026932.html Wellcome Collection gallery (2018-03-21): https://wellcomecollection.org/works/bvxdmx8m",
     "visually_checked": true
@@ -15613,7 +15613,7 @@
     "inv_number": "Wellcome L0026312; 38484i",
     "role": "main subject",
     "featured": false,
-    "license": "CC BY 4.0",
+    "license": "Public Domain",
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Three_cats_performing_a_song_and_dance_act._Gouache_by_Louis_Wellcome_L0026312.jpg",
     "source_url": "https://wellcomecollection.org/works/asen9ww3",
     "tags": [
@@ -15639,7 +15639,7 @@
       "https://commons.wikimedia.org/wiki/File:Three_cats_performing_a_song_and_dance_act._Gouache_by_Louis_Wellcome_L0026312.jpg",
       "https://en.wikipedia.org/wiki/Louis_Wain"
     ],
-    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "rights_status": "open-license",
     "image_credit": "https://wellcomeimages.org/indexplus/obf_images/2f/45/1297a2e55598c2ba91e267c1f500.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0026312.html Wellcome Collection gallery (2018-04-05): https://wellcomecollection.org/works/asen9ww3",
     "visually_checked": true
@@ -15752,7 +15752,7 @@
     "inv_number": "Wellcome Collection 29844i (image L0026168)",
     "role": "main subject",
     "featured": false,
-    "license": "CC BY 4.0",
+    "license": "Public Domain",
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Three_cats_singing._Gouache_by_Louis_Wain%2C_1925-1939._Wellcome_L0026168.jpg",
     "source_url": "https://wellcomecollection.org/works/gbcecf7t",
     "tags": [
@@ -15779,7 +15779,7 @@
       "https://wellcomecollection.org/stories/Xrqh1BAAACMAhHcl",
       "https://en.wikipedia.org/wiki/Louis_Wain"
     ],
-    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "rights_status": "open-license",
     "image_credit": "https://wellcomeimages.org/indexplus/obf_images/b7/4f/26d89e691250b47be288293a4f76.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0026168.html Wellcome Collection gallery (2018-04-05): https://wellcomecollection.org/works/gbcecf7t",
     "visually_checked": true
@@ -22452,7 +22452,7 @@
     "collection": "Rijksmuseum, Amsterdam",
     "inv_number": "RP-T-1949-330(V)",
     "inventory_id": "RP-T-1949-330(V)",
-    "image_url": "https://iiif.micr.io/AAQjA/full/1600,/0/default.jpg",
+    "image_url": "https://iiif.micr.io/AAQjA/full/max/0/default.jpg",
     "source_url": "https://www.rijksmuseum.nl/en/collection/RP-T-1949-330(V)",
     "license": "Public Domain",
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
@@ -22477,8 +22477,8 @@
     "prose_reviewed": true,
     "visually_checked": true,
     "featured": false,
-    "thumb_url": "https://iiif.micr.io/AAQjA/full/1600,/0/default.jpg",
-    "large_url": "https://iiif.micr.io/AAQjA/full/1600,/0/default.jpg",
+    "thumb_url": "https://iiif.micr.io/AAQjA/full/max/0/default.jpg",
+    "large_url": "https://iiif.micr.io/AAQjA/full/max/0/default.jpg",
     "additional_images": []
   },
   {
@@ -22501,7 +22501,7 @@
     "collection": "Rijksmuseum, Amsterdam",
     "inv_number": "RP-T-1904-195",
     "inventory_id": "RP-T-1904-195",
-    "image_url": "https://iiif.micr.io/fzmxv/full/1600,/0/default.jpg",
+    "image_url": "https://iiif.micr.io/fzmxv/full/4000,/0/default.jpg",
     "source_url": "https://www.rijksmuseum.nl/en/collection/RP-T-1904-195",
     "license": "Public Domain",
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
@@ -22526,8 +22526,8 @@
     "prose_reviewed": true,
     "visually_checked": true,
     "featured": false,
-    "thumb_url": "https://iiif.micr.io/fzmxv/full/1600,/0/default.jpg",
-    "large_url": "https://iiif.micr.io/fzmxv/full/1600,/0/default.jpg",
+    "thumb_url": "https://iiif.micr.io/fzmxv/full/4000,/0/default.jpg",
+    "large_url": "https://iiif.micr.io/fzmxv/full/4000,/0/default.jpg",
     "additional_images": []
   },
   {
@@ -27603,7 +27603,7 @@
     "inv_number": "37168i",
     "role": "main subject",
     "featured": false,
-    "license": "CC BY 4.0",
+    "license": "Public Domain",
     "image_url": "https://iiif.wellcomecollection.org/image/V0025841/full/full/0/default.jpg",
     "source_url": "https://wellcomecollection.org/works/r7ty53f4",
     "tags": [
@@ -27632,9 +27632,9 @@
       "https://commons.wikimedia.org/wiki/File%3AA_winged_couple_holding_a_crutch%2C_accompanied_by_a_cat_and_s_Wellcome_V0025841.jpg",
       "https://api.wellcomecollection.org/catalogue/v2/works/r7ty53f4"
     ],
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "rights_status": "open-license",
-    "image_credit": "Wellcome Collection, London (CC BY 4.0)",
+    "image_credit": "Wellcome Collection, London (Public Domain)",
     "visually_checked": false
   },
   {
