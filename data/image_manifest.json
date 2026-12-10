@@ -18266,5 +18266,31 @@
     "lq": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADQAQCdASoIAAYAA4BaJYwCdAD0rg+QoAD+6zVZrLnHdI9GYBMLdzg1epl6/tlbGPcSW8cAAAA=",
     "hash": "1f63e0d085ac9c95",
     "hash2": "1f63e0d085ac9c95"
+  },
+  "https://art.thewalters.org/object/W.102/?download=CPS_W.102.77R_Fp_DD.jpg": {
+    "base": "assets/img/f6881ce7159e7bd1",
+    "widths": [
+      480,
+      960,
+      1215
+    ],
+    "w": 1215,
+    "h": 1800,
+    "lq": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAACwAQCdASoFAAgAA4BaJYwCdADzHKwAAPt0DdoE42h4wvIYOkqag00t6AA=",
+    "hash": "01c1c999999185cd",
+    "hash2": "21c1c189999181c5"
+  },
+  "https://art.thewalters.org/object/W.102/?download=CPS_W.102.78V_Fp_DD.jpg": {
+    "base": "assets/img/ff440e9946827f5b",
+    "widths": [
+      480,
+      960,
+      1125
+    ],
+    "w": 1125,
+    "h": 1800,
+    "lq": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAACwAQCdASoFAAgAA4BaJYwCdAD0Ma2oAMsC6ZGhkKtB+W0NUlpDsbwAAAA=",
+    "hash": "6d67694b6f6e7c7c",
+    "hash2": "6f67594b4e5e7c7c"
   }
 }
