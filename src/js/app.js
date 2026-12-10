@@ -4391,10 +4391,10 @@ try { (function() {
                     <span class="frl-spec-label">Culture</span>
                     <span class="frl-spec-value">${work.culture}</span>
                   </div>
-                  <div class="frl-spec-item">
+                  ${work.dimensions ? `<div class="frl-spec-item">
                     <span class="frl-spec-label">Dimensions</span>
-                    <span class="frl-spec-value tabular-numbers">${work.dimensions || 'Archival folio standards'}</span>
-                  </div>
+                    <span class="frl-spec-value tabular-numbers">${work.dimensions}</span>
+                  </div>` : ''}
                   <div class="frl-spec-item">
                     <span class="frl-spec-label">Image Licence</span>
                     <span class="frl-spec-value">${work.license_url ? `<a href="${escapeAttr(work.license_url)}" target="_blank" rel="noopener noreferrer license">${work.license}</a>` : (work.license || 'Unverified')}</span>
