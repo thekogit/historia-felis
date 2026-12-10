@@ -20986,7 +20986,7 @@
     "large_url": "https://iiif.micr.io/YxcQh/full/max/0/default.jpg",
     "additional_images": [],
     "source_url": "https://www.rijksmuseum.nl/en/collection/SK-A-4152",
-    "license": "Public Domain Mark 1.0",
+    "license": "Public Domain",
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "rights_status": "public-domain",
     "image_credit": "Rijksmuseum, Amsterdam (Public Domain Mark 1.0)",
@@ -27097,7 +27097,7 @@
       "Danish"
     ],
     "description": "A cat with a bird, as the title Kat med fugl gives it, drawn in pencil on a sheet 181 millimetres wide and 78 high. The museum notes that the height varies between 74 and 78. Pencilled on the sheet is the note “begge maaskee bedst fra den anden side” (roughly, both maybe best from the other side) and the numbers 29 and 33. The name Lahde is signed in ink.",
-    "context": "Gerhard Ludvig Lahde (1765–1833) is the artist the museum names, and it records him as Danish. The sheet is undated, so the date given is simply his lifespan, 1765–1833. It belongs to the old holdings (Gammel bestand), and the Royal Print Room, Den Kongelige Kobberstiksamling, is the department responsible for it. Beyond his name and dates, the record says nothing about Lahde’s life or the drawing’s history, so the drawing has to make its case on its own.",
+    "context": "Gerhard Ludvig Lahde (1765–1833) is the artist the museum names, and it records him as Danish. The sheet is undated, so the date given is simply his lifespan, 1765–1833. It belongs to the old holdings (Gammel bestand), and the Royal Print Room, Den Kongelige Kobberstiksamling, is the department responsible for it. Nothing on the sheet tells of Lahde’s life, and the drawing’s own history is brief: it entered the collection in 1887, so the drawing has to make its case on its own.",
     "feline_symbolism": "",
     "inventory_id": "KKSgb6514",
     "thumb_url": "https://iip-thumb.smk.dk/iiif/jp2/c247dw20t_kksgb6514.tif.reconstructed.tif.jp2/full/!1024,/0/default.jpg",
@@ -27149,7 +27149,7 @@
       "after Francis Hayman"
     ],
     "description": "An etching measuring 200 by 133 millimetres, catalogued as The Farmer, the Cat and the Dog (Bonden, Katten og Hunden). It is printed with the number “Fab. 12” and signed by Alexia von Lode, though the inventory ascribes it to Hans Quist. The plate comes from a series of eighteen illustrations to Edward Moore’s Fabler for det Smukke Kjøn, dated 1760.",
-    "context": "Hans Quist (1733–1819), a Dane, is the etcher the inventory names, and he worked on the plates alongside Alexia von Lode. The original illustrations were executed by J. F. Ravenet, Charles Grignion (English, 1717–1810), G. M. Moser and C. Mosley, after designs by Francis Hayman (English, 1708–1776) and G. M. Moser. Edward Moore (1712–1757) wrote the fables, and the sheet entered the collection of the Royal Print Room in 1898. The series’ other plates include the owl and the nightingale, the wolf with the sheep and the lamb, and a panther and a horse, so the cat is one of a crowd of fable animals.",
+    "context": "Hans Quist (1733–1810), a Dane, is the etcher the inventory names, and he worked on the plates alongside Alexia von Lode. The original illustrations were executed by J. F. Ravenet, Charles Grignion (English, 1717–1810), G. M. Moser and C. Mosley, after designs by Francis Hayman (English, 1708–1776) and G. M. Moser. Edward Moore (1712–1757) wrote the fables, and the sheet entered the collection of the Royal Print Room in 1898. The series’ other plates include the owl and the nightingale, the wolf with the sheep and the lamb, and a panther and a horse, so the cat is one of a crowd of fable animals.",
     "feline_symbolism": "",
     "inventory_id": "KKS2502e",
     "thumb_url": "https://iip-thumb.smk.dk/iiif/jp2/1831cn34p_kks2502e.tif.reconstructed.tif.jp2/full/!1024,/0/default.jpg",
@@ -27238,7 +27238,7 @@
     "inv_number": "11744i",
     "role": "main subject",
     "featured": false,
-    "license": "CC BY 4.0",
+    "license": "Public Domain",
     "image_url": "https://iiif.wellcomecollection.org/image/V0011064/full/full/0/default.jpg",
     "source_url": "https://wellcomecollection.org/works/xbs8r8nx",
     "tags": [
@@ -27265,9 +27265,9 @@
       "https://wellcomecollection.org/works/xbs8r8nx",
       "https://commons.wikimedia.org/wiki/File%3AA_doctor_diagnosing_a_cat_with_mumps_and_prescribing_a_remed_Wellcome_V0011064.jpg"
     ],
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "rights_status": "open-license",
-    "image_credit": "Wellcome Collection, London (CC BY 4.0)",
+    "image_credit": "Wellcome Collection, London (Public Domain Mark)",
     "visually_checked": false
   },
   {
@@ -27464,8 +27464,8 @@
       "georgian",
       "satire"
     ],
-    "description": "A foppish doctor pays a house call, and every figure in it is drawn as an animal. The doctor is a mule, the young lady a cat, her mother a dog and the baby a kitten, in the order the title gives them. The sheet is an etching with watercolour, and its lettering reads “The doctors visit”. The record gives no sheet size, so the scale of the picture stays unknown.",
-    "context": "S. W. Fores published the sheet in London in September 1827. The Wellcome Collection holds it as 11183i, together with a second copy cut to the platemark that keeps only part of the lettering. The record names no artist. Its subject headings, Physicians, Patients, House furnishings and Human behavior, Animal models, describe the joke in library terms. The Wellcome also notes that the British Museum’s catalogue of political and personal satires, London 1870–1954, does not list it. One detail: the heading “Human behavior – Animal models” states the whole satire in four words.",
+    "description": "A foppish doctor pays a house call, and every figure in it is drawn as an animal. The doctor is a mule, the young lady a cat, her mother a dog and the baby a kitten, in the order the title gives them. The sheet is an etching with watercolour, and its lettering reads “The doctors visit”. No sheet size is given, so the scale of the picture stays unknown.",
+    "context": "S. W. Fores published the sheet in London in September 1827. The Wellcome Collection holds it as 11183i, together with a second copy cut to the platemark that keeps only part of the lettering. No artist is named. Its subject headings, Physicians, Patients, House furnishings and Human behavior, Animal models, describe the joke in library terms. The British Museum’s catalogue of political and personal satires, London 1870–1954, does not list the sheet. One detail: the heading “Human behavior – Animal models” states the whole satire in four words.",
     "feline_symbolism": "The young lady as a cat, her baby as a kitten: the household reduced to its animal types for satire.",
     "prose_reviewed": true,
     "visually_checked": false,
@@ -27566,7 +27566,7 @@
       "genre scene"
     ],
     "description": "Two women work, one at the window making lace on a pillow and the other by a spinning wheel, watching a kitten play with a reel of cotton. A man holds a swift or skein winder. The kitten is the one at play, while the women keep their hands busy. It is an engraving by W. French after Frans Joseph Luckx, 16.1 by 12.7 centimetres, and the title runs in French, English, German and Polish.",
-    "context": "William French engraved the sheet after a painting by Frans Joseph Luckx (1802–1849), and the lettering credits Luckx as the painter and French as the engraver. It was published for the proprietors by A. H. Payne in Dresden and Leipzig, and the Wellcome dates it only to 1800–1899, a span of a whole century. The reference is 30998i. The record’s one subject heading is Lace and lace making, so the cataloguing never mentions the kitten. The sheet is filed as an engraving, and the cat is the lightest thing in a scene of slow, careful work.",
+    "context": "William French engraved the sheet after a painting by Frans Joseph Luckx (1802–1849), and the lettering credits Luckx as the painter and French as the engraver. It was published for the proprietors by A. H. Payne in Dresden and Leipzig, and the Wellcome dates it only to 1800–1899, a span of a whole century. The reference is 30998i. The record’s one subject heading is Lace and lace making, so the subject index never mentions the kitten, which turns up only in the title. The sheet is filed as an engraving, and the cat is the lightest thing in a scene of slow, careful work.",
     "feline_symbolism": "The kitten with the cotton reel is the spirit of play interrupting the discipline of lace and thread.",
     "prose_reviewed": true,
     "visually_checked": false,
@@ -27872,8 +27872,8 @@
       "ridinger",
       "german"
     ],
-    "description": "A cave in the mountains holds five lynx and their kitten, etched with engraving on a plate measuring 27.4 × 40.2 cm. The opening lettering reads 'Der Luchse', German for the lynx, and the text continues in German, French and Latin. It ends with eighteen lines of German verse describing the animal. The plate carries the number 22 at top right, with a pencilled 'T 217' at bottom left. The record describes a single print.",
-    "context": "Johann Elias Ridinger made the plate and published it from Augsburg. Its lettering credits him with inventing, drawing, engraving and publishing the print, four jobs in a single inscription. The record gives no date for the print. The Wellcome Collection holds it in closed stores, available by online request, under reference 39321i. The record does not translate the verse, so what the lynx means in this plate stays with the eighteen German lines.",
+    "description": "A cave in the mountains holds five lynx and their kitten, etched with engraving on a plate whose image measures 27.4 × 40.2 cm. The opening lettering reads 'Der Luchse', German for the lynx, and the text continues in German, French and Latin. It ends with eighteen lines of German verse describing the animal. The plate carries the number 22 at top right, with a pencilled 'T 217' at bottom left. The record describes a single print.",
+    "context": "Johann Elias Ridinger made the plate and published it from Augsburg. Its lettering credits him with inventing, drawing, engraving and publishing the print, four jobs in a single inscription. The record gives no date for the print. The Wellcome Collection keeps it in closed stores under reference 39321i and lists it as available online, though requests from library members are paused for maintenance. The record does not translate the verse, so what the lynx means in this plate stays with the eighteen German lines.",
     "feline_symbolism": "The lynx stands for the wild felid outside the household - the same family as the cat, drawn as untamed nature.",
     "prose_reviewed": true,
     "visually_checked": false,
@@ -27964,7 +27964,7 @@
       "lithograph",
       "british"
     ],
-    "description": "A cat paws at goldfish in a bowl. The Wellcome title calls the sheet a lithograph after R. Seymour, a reproduction of a drawing that measures 24.7 × 15.2 cm. The record tags the subjects as cats, fishing and fishes. The printed caption, 'Unlawful fishing', turns the cat into a poacher, and the sheet also carries the marking 'no 26_vol 5', as if it were one entry in a run. The record describes a single print.",
+    "description": "A cat paws at goldfish in a bowl. The title calls the sheet a lithograph after R. Seymour, a reproduction of a drawing, and the print itself measures 24.7 × 15.2 cm. The record tags the subjects as cats, fishing and fishes. The printed caption, 'Unlawful fishing', turns the cat into a poacher, and the sheet also carries the marking 'no 26_vol 5', as if it were one entry in a run. The record describes a single print.",
     "context": "Robert Seymour is the named artist, and the lettering reads 'Sketches by Seymour'. The print was published in London by G.S. Tregear at 96 Cheapside, and the Wellcome files it under caricatures and lithographs, so the comic register is on record. The record gives no date and notes English as its language. The Wellcome Collection holds it under reference 39792i, in closed stores with online request. Here the cat is a comic figure, and the caption does the moralising.",
     "feline_symbolism": "",
     "inventory_id": "39792i",
