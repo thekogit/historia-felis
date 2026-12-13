@@ -2201,7 +2201,7 @@ try { (function() {
             eraWorks.forEach(work => {
               itemIndex++;
               const mov = categoryMap.get(work.movement_id) || era;
-              const isSpotlight = (itemIndex % 5 === 0);
+              const isSpotlight = Boolean(work.spotlight);
 
               if (isSpotlight) {
                 const aspect = getArtworkAspect(work);
