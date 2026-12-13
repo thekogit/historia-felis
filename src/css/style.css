@@ -3859,7 +3859,6 @@
       line-height: 1.32;
       letter-spacing: 0.22em;
       white-space: pre;
-      will-change: transform;
       cursor: crosshair;
       padding: 6px 1px;
       pointer-events: auto;
@@ -4501,6 +4500,7 @@ header.site-header,
 /* Each haiku is its own vertical column block, stacked top to bottom. A glyph swap
    re-lays out one ~40-glyph segment instead of the ribbon's single 2,000-glyph line. */
 .tategaki-ribbon { writing-mode: horizontal-tb; -webkit-writing-mode: horizontal-tb; }
+html.margin-motion-active .tategaki-ribbon { will-change: transform; }
 .ribbon-seg {
   display: block;
   writing-mode: vertical-rl;

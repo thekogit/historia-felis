@@ -1336,10 +1336,75 @@ try { (function() {
       // frames matter most; the cap keeps it to a fixed cost. The scan start rotates so every
       // part of the column still gets its turn.
       const GLYPH_WRITE_BUDGET = 14;
+      const reducedMotionMq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+      const isReducedMotion = () => !!(reducedMotionMq && reducedMotionMq.matches);
+      let marginMotionActive = false;
+      let marginRafId = 0;
+      let marginDropStreak = 0;
+
+      function setMarginMotion(active) {
+        if (active && isReducedMotion()) active = false;
+        if (active === marginMotionActive) return;
+        marginMotionActive = active;
+        document.documentElement.classList.toggle('margin-motion-active', active);
+        if (active) {
+          marginLastNow = 0;
+          marginDropStreak = 0;
+          marginRafId = requestAnimationFrame(animateMargins);
+        } else {
+          if (marginRafId) { cancelAnimationFrame(marginRafId); marginRafId = 0; }
+          if (catApparition.active) endCatApparition();
+          for (const state of ribbonStates) {
+            if (state.dirty.size) restoreRibbon(state);
+            state.el.style.transform = '';
+          }
+        }
+      }
+
+      function probeMarginMotion() {
+        if (marginMotionActive || isReducedMotion() || document.hidden) return;
+        const deltas = [];
+        let lastTs = 0;
+        function step(ts) {
+          if (isReducedMotion() || document.hidden) return;
+          if (lastTs) {
+            const dt = ts - lastTs;
+            if (dt > 250) return;
+            deltas.push(dt);
+          }
+          lastTs = ts;
+          if (deltas.length < 24) {
+            requestAnimationFrame(step);
+            return;
+          }
+          const avgDt = deltas.reduce((a, b) => a + b, 0) / deltas.length;
+          const slowCount = deltas.filter(d => d > 22).length;
+          if (avgDt <= 19 && slowCount <= 2) setMarginMotion(true);
+        }
+        requestAnimationFrame(step);
+      }
+
+      if (reducedMotionMq && reducedMotionMq.addEventListener) {
+        reducedMotionMq.addEventListener('change', e => { if (e.matches) setMarginMotion(false); });
+      }
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden) { marginLastNow = 0; marginDropStreak = 0; }
+      });
 
       function animateMargins(now) {
-        requestAnimationFrame(animateMargins);
-        if (now === undefined) return;
+        if (!marginMotionActive) return;
+        if (now === undefined) { marginRafId = requestAnimationFrame(animateMargins); return; }
+        if (marginLastNow) {
+          const dt = now - marginLastNow;
+          if (dt > 250) {
+            marginDropStreak = 0;
+          } else if (dt > 25) {
+            if (++marginDropStreak >= 4) { setMarginMotion(false); return; }
+          } else {
+            marginDropStreak = 0;
+          }
+        }
+        marginRafId = requestAnimationFrame(animateMargins);
         if (!marginLastNow) marginLastNow = now;
         marginClock += Math.min(now - marginLastNow, 100); // no catch-up burst after a stall
         marginLastNow = now;
@@ -1370,7 +1435,7 @@ try { (function() {
           if (Math.random() < chanceOver(prowlChance * mutationRate, n)) triggerCatEventInMargin();
         }
 
-        const scrollY = window.scrollY || 0;
+        const scrollY = lastMarginScrollY;
         const amp = (currentMode === 'calm' || currentMode === 'still') ? 4 : 9;
         const rateFactor = currentMode === 'calm' ? mutationRate * 0.45 : mutationRate * 0.9;
         const scrambleThreshold = chanceOver(Math.min(1, marginScrollVelocity * 0.005 + (currentMode === 'rain' ? 0.003 : 0.001) * mutationRate), n);
@@ -1776,7 +1841,7 @@ try { (function() {
           try { localStorage.setItem('felis_margin_mode', currentMode); } catch (e) {}
           modeButtons.forEach(b => b.classList.remove('active'));
           btn.classList.add('active');
-          if (currentMode === 'prowl') {
+          if (currentMode === 'prowl' && marginMotionActive) {
             triggerCatEventInMargin();
           }
         });
@@ -5635,9 +5700,10 @@ try { (function() {
         update();
       }
 
-      // Initialize living margins on start
+      // Initialize living margins static; enable drift only if post-load rAF probe is smooth
       initMarginRibbons();
-      animateMargins();
+      if (document.readyState === 'complete') setTimeout(probeMarginMotion, 400);
+      else window.addEventListener('load', () => setTimeout(probeMarginMotion, 400), { once: true });
 
       // Hash routing initialization
       const supportsVT = typeof document.startViewTransition === 'function';
