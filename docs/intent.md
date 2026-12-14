@@ -11,7 +11,7 @@ The two outcomes to avoid are a public factual error and prose that reads as mac
 ## Choosing artworks
 
 - The cat is a real subject, though it may be a small one. A work qualifies if any of these holds: the holding museum's title, description or tags name the cat; the cat has a role in the scene (story, symbol, interaction); a detail crop of the cat would stand as a picture on its own.
-- Public-domain rule stands: artist died 1955 or earlier and the work was made before 1931. Anonymous and ancient works qualify.
+- Public-domain rule stands: artist died 1955 or earlier and the work was made before 1931. Anonymous and ancient works qualify. One named exception: René Lalique cat models dated after 1930 stay (Lalique died 1945; the owner decided on 2026-12-14).
 - Growth goes to gaps: thin eras (Medieval, Classical, Islamic, Prehistory), non-Western cultures (India, Persia, Africa, Southeast Asia, Korea, the Americas beyond Pre-Columbian) and under-represented media (textiles, ceramics, metalwork, photography, objects). There is no fixed quota.
 - A cheap judge model scores each candidate on cat role, image, story and sourcing. Gap-filling for an era or culture stops when new candidates score below that era's median.
 
