@@ -17494,6 +17494,52 @@
   {
     "artist_dates": "",
     "era_id": "era-classical-antiquity",
+    "movement_id": "mov-greco-roman",
+    "featured": false,
+    "license": "Public Domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_status": "public-domain",
+    "id": "roman-bronze-sistrum-with-cat-150",
+    "title": "Bronze sistrum (rattle)",
+    "title_original": "",
+    "artist": "Unknown",
+    "culture": "Roman",
+    "year": 150,
+    "year_sort": 150,
+    "date_display": "1st-3rd century CE",
+    "submovement": "Roman bronzes",
+    "type": "Metalwork",
+    "medium": "Bronze",
+    "dimensions": "Length: 5 1/4 in., Weight: 1.6oz. (13.3 cm, 45g)",
+    "collection": "Metropolitan Museum of Art, New York, NY",
+    "inv_number": "97.22.2",
+    "inventory_id": "97.22.2",
+    "image_url": "https://images.metmuseum.org/CRDImages/gr/original/DP-14287-112.jpg",
+    "additional_images": [
+      "https://images.metmuseum.org/CRDImages/gr/original/DP-14287-111.jpg"
+    ],
+    "source_url": "https://www.metmuseum.org/art/collection/search/246680",
+    "image_credit": "Metropolitan Museum of Art, New York, NY",
+    "tags": [
+      "cat-in-art",
+      "feline",
+      "cat",
+      "roman",
+      "bronze",
+      "sistrum",
+      "rattle"
+    ],
+    "role": "main subject",
+    "description": "A small seated animal figure with pointed ears sits on top of the oval frame and faces forward. Three transverse rods pass through the frame, and several of their ends are bent into hooks. The long handle below is green with darker brown patches and a red marking near its base.",
+    "context": "Henry G. Marquand gave the sistrum to the Met in 1897.",
+    "text_sources": [
+      "https://collectionapi.metmuseum.org/public/collection/v1/objects/246680"
+    ],
+    "location": "Metropolitan Museum of Art, New York, NY"
+  },
+  {
+    "artist_dates": "",
+    "era_id": "era-classical-antiquity",
     "movement_id": "mov-greek-archaic-hellenistic",
     "thumb_url": "",
     "large_url": "",
@@ -30553,7 +30599,7 @@
       "manuscript",
       "miniature"
     ],
-    "description": "Mounted hunters ride after deer across a green, undulating landscape, with small spotted cheetahs taking part in the hunt. Dense trees and shrubs fill the middle ground.",
+    "description": "Two antlered animals leap across the upper middle of the sheet, and a mounted rider with one arm raised fills the upper right. In the lower half a mounted archer rides at the left, a long-eared animal and a leaping animal run across the centre, and spotted cats tangle with a prey animal at the lower right. The ground is pale grey, with blue-grey rock masses at the left and top, and sparse leafless shrubs scattered throughout.",
     "context": "The work is attributed to Qazvin in Iran and dates to the late 16th century.",
     "prose_reviewed": false,
     "visually_checked": true,
