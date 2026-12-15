@@ -21894,6 +21894,48 @@
     "additional_images": []
   },
   {
+    "id": "two-cheetahs-1888",
+    "title": "[Two Cheetahs]",
+    "title_original": "",
+    "artist": "Ottomar Anschütz",
+    "artist_dates": "1846-1907",
+    "culture": "",
+    "year": 1888,
+    "year_sort": 1888,
+    "date_display": "1888",
+    "era_id": "era-19th-century",
+    "movement_id": "mov-muybridge",
+    "submovement": "Early photography",
+    "type": "Photograph",
+    "medium": "Albumen silver print from glass negative",
+    "dimensions": "Image: 14.8 x 20.5 cm (5 13/16 x 8 1/16 in.) Mount: 25.4 x 30.5 cm (10 x 12 in.)",
+    "collection": "Metropolitan Museum of Art, New York, NY",
+    "inv_number": "2005.100.872",
+    "inventory_id": "2005.100.872",
+    "image_url": "https://images.metmuseum.org/CRDImages/ph/original/DP-18663-011.jpg",
+    "source_url": "https://www.metmuseum.org/art/collection/search/286297",
+    "license": "Public Domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_status": "public-domain",
+    "image_credit": "Metropolitan Museum of Art, New York, NY",
+    "tags": [
+      "photograph",
+      "albumen",
+      "cheetah",
+      "1888"
+    ],
+    "role": "main subject",
+    "description": "Two cheetahs stand side by side in profile facing left on a light ground, both with collars around their necks. The Met record titles the print [Two Cheetahs], dates it to 1888, and lists the medium as albumen silver print from glass negative. The image measures 14.8 x 20.5 cm and the mount measures 25.4 x 30.5 cm.",
+    "context": "The Metropolitan Museum record lists the artist as Ottomar Anschütz, German, Lissa (Leszno, Poland) 1846-1907 Berlin, with the role Artist. The credit line is Gilman Collection, Museum Purchase, 2005, and the accession number is 2005.100.872. The museum lists the classification as Photographs and the tag Cheetahs.",
+    "text_sources": [
+      "https://collectionapi.metmuseum.org/public/collection/v1/objects/286297"
+    ],
+    "feline_symbolism": "Two collared cheetahs are the sole subjects of the photograph.",
+    "featured": false,
+    "additional_images": [],
+    "location": "Metropolitan Museum of Art, New York, NY"
+  },
+  {
     "id": "rudolph-ackermann-concert-of-cats-1817",
     "title": "Concert of Cats",
     "title_eng": "Concert of Cats",
