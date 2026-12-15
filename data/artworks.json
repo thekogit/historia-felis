@@ -26049,6 +26049,51 @@
     "visually_checked": false
   },
   {
+    "id": "maya-plate-jaguar-skin-figure-800",
+    "title": "Plate",
+    "title_eng": "Plate",
+    "artist": "Unknown",
+    "artist_dates": "",
+    "culture": "Mexico, Campeche, Maya",
+    "year": 800,
+    "year_sort": 800,
+    "date_display": "c. 800",
+    "era_id": "era-pre-columbian",
+    "movement_id": "mov-pre-columbian",
+    "submovement": "Maya",
+    "medium": "Earthenware with colored slips",
+    "dimensions": "Overall: 6.5 x 41.5 cm (2 9/16 x 16 5/16 in.)",
+    "collection": "The Cleveland Museum of Art",
+    "inv_number": "1990.182",
+    "role": "secondary element",
+    "featured": false,
+    "license": "Public Domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_status": "public-domain",
+    "image_credit": "The Cleveland Museum of Art, Open Access (CC0)",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1990.182/1990.182_print.jpg",
+    "source_url": "https://clevelandart.org/art/1990.182",
+    "tags": [
+      "jaguar",
+      "maya",
+      "ceramic",
+      "plate"
+    ],
+    "description": "A flamboyantly painted figure fills the plate. Its pose and jewelry suggest a human clad in the skin of a jaguar.",
+    "context": "It may have been at the Stendahl Art Galleries in Los Angeles in 1972, when James C. and Florence C. Gruener bought it, and the Grueners kept it in Cleveland until it came to the museum.",
+    "inventory_id": "1990.182",
+    "type": "Ceramic",
+    "location": "The Cleveland Museum of Art",
+    "additional_images": [
+      "https://openaccess-cdn.clevelandart.org/1990.182/1990.182_alt0_print.jpg",
+      "https://openaccess-cdn.clevelandart.org/1990.182/1990.182_alt1_print.jpg"
+    ],
+    "text_sources": [
+      "https://openaccess-api.clevelandart.org/api/artworks/1990.182"
+    ],
+    "title_original": "Plate"
+  },
+  {
     "id": "met-spotted-feline-bottle-67-167-12",
     "title": "Spotted Feline Bottle",
     "title_eng": "Spotted Feline Bottle",
