@@ -24594,6 +24594,54 @@
     "title_orig": "貓蝶圖"
   },
   {
+    "id": "ji-biao-cat-rugao-1819",
+    "title": "Cat",
+    "title_original": "",
+    "artist": "Ji Biao",
+    "artist_dates": "active 19th century",
+    "culture": "China",
+    "year": 1819,
+    "date_display": "1819",
+    "era_id": "era-east-asia",
+    "movement_id": "mov-chinese-painting",
+    "submovement": "Chinese ink painting",
+    "medium": "Ink on paper",
+    "dimensions": "64 × 28.5 cm (painted paper surface)",
+    "collection": "Victoria and Albert Museum, London",
+    "inv_number": "FE.7-2010",
+    "role": "main subject",
+    "featured": false,
+    "license": "Artwork public domain; image © Victoria and Albert Museum, London",
+    "image_url": "https://framemark.vam.ac.uk/collections/2016JR2064/full/full/0/default.jpg",
+    "source_url": "https://collections.vam.ac.uk/item/O1177146/",
+    "tags": [
+      "ji-biao",
+      "chinese-painting",
+      "cat",
+      "ink-on-paper",
+      "hanging-scroll",
+      "19th-century",
+      "vam",
+      "ambush"
+    ],
+    "description": "The cat lies along a dark branch, body stretched out, head raised and ears pricked. Its long tail drops down beside the branch in a loose curve. Bamboo leaves hang into the top corner and thin reeds rise at the left, so the cat waits inside a small screen of green.",
+    "context": "Ji Biao signed and dated the scroll to the fifth day of the New Year of the jimao year, 30 January 1819. Painting a cat on that day was traditionally believed to protect the household from pests throughout the year, so the ambush had a practical job. Ji Biao was a native of Rugao county in Jiangsu province, known locally as a poet and painter, though few of his works survive.",
+    "inventory_id": "FE.7-2010",
+    "type": "Painting",
+    "year_sort": 1819,
+    "location": "",
+    "additional_images": [
+      "https://framemark.vam.ac.uk/collections/2016JR2035/full/full/0/default.jpg"
+    ],
+    "text_sources": [
+      "https://collections.vam.ac.uk/item/O1177146/",
+      "https://api.vam.ac.uk/v2/object/O1177146"
+    ],
+    "license_url": "https://www.vam.ac.uk/info/terms-of-use",
+    "rights_status": "unverified",
+    "image_credit": "Victoria and Albert Museum, London"
+  },
+  {
     "id": "poupelet-sleeping-cat-1900s",
     "title": "Sleeping Cat (recto)",
     "title_original": null,
@@ -29925,6 +29973,53 @@
     "prose_reviewed": false,
     "visually_checked": false,
     "location": "London, UK"
+  },
+  {
+    "id": "suzuki-harunobu-cat-butterflies-1765",
+    "title": "A cat watching butterflies",
+    "title_original": "",
+    "artist": "Attributed to Suzuki Harunobu",
+    "artist_dates": "1724-1770",
+    "culture": "Japanese, Edo period",
+    "year": 1765,
+    "year_sort": 1765,
+    "date_display": "ca. 1765-70",
+    "era_id": "era-east-asia",
+    "movement_id": "mov-japanese-ukiyo-e",
+    "submovement": "Nishiki-e woodblock print",
+    "medium": "Woodblock print on paper, with embossing",
+    "dimensions": "26.6 × 20.5 cm",
+    "collection": "Victoria and Albert Museum, London",
+    "inv_number": "E.4374-1897",
+    "inventory_id": "E.4374-1897",
+    "role": "main subject",
+    "featured": false,
+    "type": "Print",
+    "tags": [
+      "suzuki-harunobu",
+      "ukiyo-e",
+      "cat",
+      "butterflies",
+      "nishiki-e",
+      "edo-period",
+      "vam"
+    ],
+    "description": "The cat sits by a plant and looks up at two butterflies in the air, neck craned and gaze fixed on them. Most of the print was made without the usual black outlines, so the cat is modelled in soft colour and embossed contour rather than drawn.",
+    "context": "Suzuki Harunobu was a printmaker and painter of the Edo period, and his most accomplished prints date to the last five years of his life. Registration marks carved on the block let artists align the paper and use many blocks for a single print, producing nishiki-e, or brocade pictures.",
+    "text_sources": [
+      "https://collections.vam.ac.uk/item/O121393/",
+      "https://api.vam.ac.uk/v2/object/O121393"
+    ],
+    "source_url": "https://collections.vam.ac.uk/item/O121393/",
+    "image_url": "https://framemark.vam.ac.uk/collections/2013GF7376/full/full/0/default.jpg",
+    "additional_images": [
+      "https://framemark.vam.ac.uk/collections/2006BB4575/full/full/0/default.jpg"
+    ],
+    "license": "Artwork public domain; image © Victoria and Albert Museum, London",
+    "license_url": "https://www.vam.ac.uk/info/terms-of-use",
+    "rights_status": "unverified",
+    "image_credit": "Victoria and Albert Museum, London",
+    "location": ""
   },
   {
     "id": "harry-whittier-frees-whats-delaying-my-dinner-1905",
