@@ -34,3 +34,7 @@ ehthumbs.db
 # Secrets and environment
 .env
 .env.*
+
+# Agent run ledgers and logs
+var/
+debug.log
