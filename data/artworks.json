@@ -26895,6 +26895,57 @@
     ]
   },
   {
+    "id": "derby-porcelain-girl-macaroni-cat-1778",
+    "title": "Girl with Macaroni cat",
+    "title_eng": "Girl with Macaroni cat",
+    "title_original": "",
+    "artist": "William Duesbury & Co. (manufacturer)",
+    "artist_dates": "",
+    "culture": "British (Derby)",
+    "year": 1778,
+    "year_sort": 1778,
+    "date_display": "1775-1780",
+    "era_id": "era-18th-century",
+    "movement_id": "mov-european-porcelain",
+    "submovement": "Derby Porcelain Figures",
+    "type": "Decorative Art",
+    "medium": "Soft-paste porcelain painted with enamels and gilded",
+    "dimensions": "Height 14.3 cm",
+    "collection": "Victoria and Albert Museum, London",
+    "inv_number": "414:416/A-1885",
+    "inventory_id": "414:416/A-1885",
+    "role": "main subject",
+    "featured": false,
+    "license": "Artwork public domain; image © Victoria and Albert Museum, London",
+    "license_url": "https://www.vam.ac.uk/info/terms-of-use",
+    "rights_status": "unverified",
+    "image_credit": "Victoria and Albert Museum, London",
+    "image_url": "https://framemark.vam.ac.uk/collections/2010EK0223/full/full/0/default.jpg",
+    "thumb_url": "https://framemark.vam.ac.uk/collections/2010EK0223/full/full/0/default.jpg",
+    "large_url": "https://framemark.vam.ac.uk/collections/2010EK0223/full/full/0/default.jpg",
+    "additional_images": [
+      "https://framemark.vam.ac.uk/collections/2010ED3653/full/full/0/default.jpg"
+    ],
+    "source_url": "https://collections.vam.ac.uk/item/O165830",
+    "tags": [
+      "cat-in-art",
+      "porcelain",
+      "derby",
+      "soft-paste-porcelain",
+      "girl-with-cat",
+      "18th-century"
+    ],
+    "description": "A girl stands hugging a cat against her chest, and she wears a blue bodice, a red-lined black cape, a flowered skirt and a white apron. The cat she holds has a linen cap over its head, tied under its chin, so it sits in her arms like a dressed doll. Its forepaws stick out stiffly in front of it.",
+    "context": "Lady Charlotte Schreiber bought the pair from Flandin in Paris for £14 in April 1873. The girl's partner is Boy and Dog, 414:416-1885.",
+    "feline_symbolism": "The cat is dressed up like a doll, in a linen cap tied under its chin.",
+    "prose_reviewed": false,
+    "visually_checked": true,
+    "text_sources": [
+      "https://collections.vam.ac.uk/item/O165830"
+    ],
+    "location": "London, United Kingdom"
+  },
+  {
     "id": "met-shunman-spring-rain-foreign-cat",
     "title": "Spring Rain Collection: The Foreign Cat of Shōmyōji Temple",
     "title_original": "Spring Rain Collection (Harusame shū), vol. 1: “Books from Kanazawa Library” (Kanazawa Bunko) and “Foreign Cat of Shōmyōji Temple” (Shōmyōji no kara neko), from the series History of Kamakura (Kamakura shi)",
