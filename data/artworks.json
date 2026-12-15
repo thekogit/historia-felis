@@ -19264,56 +19264,6 @@
     "hotlink": true
   },
   {
-    "era_id": "era-islamic-world",
-    "movement_id": "mov-seljuq-arts",
-    "featured": false,
-    "license": "Public Domain",
-    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "rights_status": "public-domain",
-    "id": "khurasan-incense-burner-caracal-1175",
-    "title": "Head for a Feline Incense Burner",
-    "title_eng": "Head for a Feline Incense Burner",
-    "title_original": "",
-    "artist": "Unknown",
-    "artist_dates": "",
-    "culture": "Iran, Khurasan, Seljuq period",
-    "year": 1175,
-    "year_sort": 1175,
-    "date_display": "1150–1200",
-    "submovement": "Seljuq incense burner",
-    "type": "Metalwork",
-    "medium": "Copper alloy, cast, engraved, chased, and pierced",
-    "dimensions": "Overall: 36 cm (14 3/16 in.)",
-    "collection": "The Cleveland Museum of Art",
-    "inv_number": "1948.308.b",
-    "inventory_id": "1948.308.b",
-    "image_url": "https://openaccess-cdn.clevelandart.org/1948.308.b/1948.308.b_print.jpg",
-    "additional_images": [
-      "https://openaccess-cdn.clevelandart.org/1948.308.b/1948.308.b_alt1_print.jpg"
-    ],
-    "source_url": "https://clevelandart.org/art/1948.308.b",
-    "image_credit": "Cleveland Museum of Art, Open Access (CC0)",
-    "tags": [
-      "caracal",
-      "lynx",
-      "incense-burner",
-      "seljuq",
-      "khurasan",
-      "cleveland"
-    ],
-    "role": "main subject",
-    "description": "A long-eared feline head, mouth slightly open, ears tall and pointed with darker tips. The neck below the jaw is pierced in curling palmettes. The head was cast separately and lifts off, so the body can be filled with hot coals and incense. It may represent a caracal, a type of lynx.",
-    "context": "Qur'anic verses on the neck and spine remind worshippers to set work aside, attend prayer, and then disperse to seek God's bounty, and the diffusion of perfumed smoke may have served as a sensorial reminder of this teaching. The head and body were each cast in halves that were soldered or welded together.",
-    "text_sources": [
-      "https://clevelandart.org/art/1948.308.b",
-      "https://openaccess-api.clevelandart.org/api/artworks/126090"
-    ],
-    "location": "The Cleveland Museum of Art",
-    "thumb_url": "https://openaccess-cdn.clevelandart.org/1948.308.b/1948.308.b_print.jpg",
-    "large_url": "https://openaccess-cdn.clevelandart.org/1948.308.b/1948.308.b_print.jpg",
-    "feline_symbolism": ""
-  },
-  {
     "title_original": "海棠綬帶富貴圖",
     "hotlink": false,
     "featured": false,
