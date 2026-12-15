@@ -5975,8 +5975,8 @@
       "embroidery",
       "silk"
     ],
-    "description": "The badge features a pair of black and white leopards, one above the other in opposing stance, on a blue background. The V&A description places stylised cloud patterns in pink, purple and pale green around them. Between the paired animals is a tri-part eum-yang symbol in blue, yellow and pink, and below are rocks and multi-coloured rainbow patterns with a central swastika in a roundel.",
-    "context": "The V&A brief description reads: Rank badge featuring two leopards, Korea, 1850-1900. The museum states that hyungbae featuring leopards were worn exclusively by military officials and that those with two leopards signified that the wearer belonged to the first to third military ranks. The record dates the badge to the late Choson kingdom (1392-1910).",
+    "description": "A pair of black and white leopards is arranged one above the other in opposing stance. Stylised clouds in pink, purple and pale green surround them on a blue ground. Between them sits a tri-part eum-yang symbol in blue, yellow and pink. Below, rocks and multi-coloured rainbow patterns gather around a central swastika in a roundel.",
+    "context": "The badge is Korean, and leopard hyungbae were worn exclusively by military officials. Those with two leopards signified that the wearer belonged to the first to third military ranks. It dates to the late Choson kingdom (1392-1910).",
     "inventory_id": "FE.272-1995",
     "type": "Textile",
     "artist_dates": "",
@@ -5984,7 +5984,7 @@
     "dimensions": "Height 21.5 cm, Width 20.7 cm",
     "collection": "Victoria and Albert Museum, London",
     "submovement": "Joseon rank badge (hyungbae)",
-    "feline_symbolism": "Two embroidered leopards are the central motif of this military rank badge.",
+    "feline_symbolism": "The two leopards are the badge's central motif, and their number places the wearer within the first to third military ranks.",
     "text_sources": [
       "https://api.vam.ac.uk/v2/object/O22598",
       "https://collections.vam.ac.uk/item/O22598/"
