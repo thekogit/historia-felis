@@ -742,7 +742,7 @@
     "movement_id": "mov-egypt-new-kingdom",
     "inv_number": "37.51E",
     "role": "main subject",
-    "featured": false,
+    "featured": true,
     "license": "Public Domain",
     "image_url": "https://egypt-museum.com/wp-content/uploads/2022/10/Ostracon-Showing-a-Cat-Waiting-on-a-Mouse.jpg",
     "source_url": "https://www.brooklynmuseum.org/objects/3952",
@@ -1680,9 +1680,7 @@
     "image_url": "https://lh3.googleusercontent.com/ci/AL18g_R3RDxkoKLd0rVJXkkOm9X77z9Cf-lCApH1Zk2jCGXWU6FlUreE1MTCCa8yVCGr7zM4sVsnCA=s0",
     "thumb_url": "https://lh3.googleusercontent.com/ci/AL18g_R3RDxkoKLd0rVJXkkOm9X77z9Cf-lCApH1Zk2jCGXWU6FlUreE1MTCCa8yVCGr7zM4sVsnCA=s0",
     "large_url": "https://lh3.googleusercontent.com/ci/AL18g_R3RDxkoKLd0rVJXkkOm9X77z9Cf-lCApH1Zk2jCGXWU6FlUreE1MTCCa8yVCGr7zM4sVsnCA=s0",
-    "additional_images": [
-      "https://lh3.googleusercontent.com/ci/AL18g_Q3mvHBCuiuisrh5HSAMZ6ClWbaf0a6vQ3OU9bywUDUoMp_gy82HnhJDwZStoxjP-z0qkIElYU=s1200"
-    ],
+    "additional_images": [],
     "source_url": "https://www.si.edu/object/papyrus-column-two-cats%3Afsg_F1908.82",
     "tags": [
       "ancient-egypt",
@@ -7319,7 +7317,7 @@
     "collection": "The Metropolitan Museum of Art, New York",
     "inv_number": "38.157",
     "role": "secondary element",
-    "featured": false,
+    "featured": true,
     "license": "CC0",
     "image_url": "https://images.metmuseum.org/CRDImages/ad/original/DT823.jpg",
     "thumb_url": "https://images.metmuseum.org/CRDImages/ad/original/DT823.jpg",
@@ -18427,6 +18425,7 @@
     "large_url": "https://openaccess-cdn.clevelandart.org/1948.308/1948.308_print.jpg",
     "hotlink": false,
     "id": "seljuq-feline-incense-burner-khurasan-1175",
+    "featured": true,
     "title": "Feline Incense Burner",
     "title_eng": "Feline Incense Burner",
     "title_original": "",
