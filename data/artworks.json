@@ -22109,8 +22109,8 @@
       "1888"
     ],
     "role": "main subject",
-    "description": "Two cheetahs stand side by side in profile facing left on a light ground, both with collars around their necks. The Met record titles the print [Two Cheetahs], dates it to 1888, and lists the medium as albumen silver print from glass negative. The image measures 14.8 x 20.5 cm and the mount measures 25.4 x 30.5 cm.",
-    "context": "The Metropolitan Museum record lists the artist as Ottomar Anschütz, German, Lissa (Leszno, Poland) 1846-1907 Berlin, with the role Artist. The credit line is Gilman Collection, Museum Purchase, 2005, and the accession number is 2005.100.872. The museum lists the classification as Photographs and the tag Cheetahs.",
+    "description": "Two cheetahs stand side by side in profile facing left on a light ground, both with collars around their necks.",
+    "context": "Ottomar Anschütz was German, from Lissa (now Leszno, Poland). The print belongs to the Met's Gilman Collection, a museum purchase of 2005.",
     "text_sources": [
       "https://collectionapi.metmuseum.org/public/collection/v1/objects/286297"
     ],
@@ -25229,9 +25229,9 @@
       "blackbuck",
       "watercolor"
     ],
-    "description": "A line of mounted hunters crosses a flat rocky ground with two trained cheetahs on leads held by riders in the foreground. One cheetah walks beside its rider at the right with its head raised and its mouth open, and the second follows at the left behind a small tree. Blackbuck run ahead of the party toward the right and a group of birds rises from the ground at the far right. The painting is ink, gold, and opaque watercolor on paper, 27.6 x 42.2 cm.",
-    "context": "The Metropolitan Museum record dates the work to 1710-15, gives its culture as Western India, Rajasthan, Udaipur, and names the subject as Shah Jahan hunting blackbuck with trained cheetahs. The museum lists the medium as ink, gold, and opaque watercolor on paper and the credit line as Gift of Cynthia Hazen Polsky, in celebration of the Museum's 150th Anniversary, 2019. The accession number is 2019.445.2.",
-    "feline_symbolism": "The title names trained cheetahs as the hunting animals in the scene.",
+    "description": "A line of mounted hunters crosses a flat rocky ground with two trained cheetahs on leads held by riders in the foreground. One cheetah walks beside its rider at the right with its head raised and its mouth open, and the second follows at the left behind a small tree. Blackbuck run ahead of the party toward the right and a group of birds rises from the ground at the far right.",
+    "context": "Cynthia Hazen Polsky gave the painting to the Met in 2019, in celebration of the Museum's 150th anniversary.",
+    "feline_symbolism": "Trained cheetahs are the hunting animals in the scene.",
     "inventory_id": "2019.445.2",
     "type": "Painting",
     "location": "Metropolitan Museum of Art, New York, NY",
