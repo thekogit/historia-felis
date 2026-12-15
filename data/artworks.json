@@ -19055,13 +19055,12 @@
       "islamic-ceramics"
     ],
     "role": "secondary element",
-    "description": "A crowned figure sits enthroned in the middle while horsemen ride around him. Spotted cheetahs crowd behind the riders and between their horses, long tails curling over their backs. Brown and gold figures fill the bowl, with blue patches in the gaps between them.",
-    "context": "Around the enthroned figure ride horsemen, with falcons carried by the men. Cheetahs and horses fill the spaces between the riders.",
+    "description": "A crowned figure sits enthroned in the centre while horsemen ride around him. Spotted cheetahs crowd behind the riders and between their horses, and blue patches show in the gaps between the brown and gold figures.",
+    "context": "The bowl was made in Iran and dates to the late 12th to early 13th century.",
     "text_sources": [
       "https://www.metmuseum.org/art/collection/search/451378",
       "https://collectionapi.metmuseum.org/public/collection/v1/objects/451378"
     ],
-    "feline_symbolism": "Cheetahs crowd behind the horsemen.",
     "location": "The Metropolitan Museum of Art, New York",
     "prose_reviewed": false,
     "visually_checked": true,
@@ -19110,13 +19109,12 @@
       "pen-case"
     ],
     "role": "secondary element",
-    "description": "A spotted cheetah walks in a row with a hare and two probably wolves across scrolling foliage, all enclosed by a double fillet. In another section a woman-headed bird in profile stands inside a cusped halo on the same scrolling ground. The top side is missing.",
-    "context": "This is the underside of a box, the top side missing. The narrow end is pierced by a hole, and the flat finial is pierced sideways with a hole.",
+    "description": "In the long triangular section a spotted cheetah walks in a row with a hare and two animals that are probably wolves across scrolling foliage, enclosed by a double border. In a separate section a woman-headed bird in profile stands inside a cusped halo on the same scrolling ground.",
+    "context": "It was made in Iran, probably in Khorasan, between 1220 and 1230.",
     "text_sources": [
       "https://collections.vam.ac.uk/item/O76892/",
       "https://api.vam.ac.uk/v2/object/O76892"
     ],
-    "feline_symbolism": "A cheetah walks among a hare and two probably wolves on scrolling foliage.",
     "location": "Victoria and Albert Museum, London",
     "prose_reviewed": false,
     "visually_checked": true,
@@ -30510,9 +30508,8 @@
       "manuscript",
       "miniature"
     ],
-    "description": "Mounted hunters ride across a green, undulating landscape, with deer scattered ahead of them and small spotted cheetahs among the quarry. Dense trees and shrubs fill the middle ground.",
-    "context": "Mounted hunters pursue deer across the landscape, with cheetahs and horses among the animals.",
-    "feline_symbolism": "Cheetahs run among the deer in the hunt.",
+    "description": "Mounted hunters ride after deer across a green, undulating landscape, with small spotted cheetahs taking part in the hunt. Dense trees and shrubs fill the middle ground.",
+    "context": "The work is attributed to Qazvin in Iran and dates to the late 16th century.",
     "prose_reviewed": false,
     "visually_checked": true,
     "text_sources": [
