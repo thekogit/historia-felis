@@ -17695,7 +17695,7 @@
     "era_id": "era-classical-antiquity",
     "movement_id": "mov-greek-archaic-hellenistic",
     "featured": false,
-    "feline_symbolism": "The two lynx heads are described by the museum as clasping the garnet settings in their mouths at the centre of the necklace.",
+    "feline_symbolism": "Two tiny gold lynx heads clasp the garnet settings in their mouths at the centre.",
     "id": "greek-necklace-lynx-heads-150bce",
     "title": "Necklace",
     "title_original": "",
@@ -17727,8 +17727,8 @@
       "jewellery"
     ],
     "role": "secondary element",
-    "description": "Alternating semiprecious stones and granulated gold beads form the chain, capped with a gold clasp framed by banded agate cabochons. At the centre a large translucent moonstone sits in a gold setting, framed by smaller garnet ovals. Two tiny gold lynx heads clasp the garnet settings in their mouths. Small baroque pearls dangle from these central settings.",
-    "context": "The museum description says the combination of multiple precious and semiprecious stones with complex goldwork suggests that this necklace was originally made in one of the Greek kingdoms in the Black Sea region. The Cleveland Museum of Art dates it to the 100s BCE and lists its culture as Greece. The credit line is Gift of Mrs. John L. Severance, accession number 1928.234.",
+    "description": "At the centre, two tiny gold lynx heads clasp garnet settings in their mouths. The pendant is centred on a large translucent moonstone in a gold setting, framed by smaller garnet ovals, also set in gold. Small baroque pearls dangle from these central settings. Alternating semiprecious stones and granulated gold beads come together to form the necklace, capped with a gold clasp framed by banded agate cabochons.",
+    "context": "The combination of multiple precious and semiprecious stones with complex goldwork suggests that this necklace was originally made in one of the Greek kingdoms in the Black Sea region. Mrs. John L. Severance gave it.",
     "text_sources": [
       "https://clevelandart.org/art/1928.234"
     ],
@@ -25321,9 +25321,9 @@
       "textile",
       "cotton"
     ],
-    "description": "The V&A physical description states that on either side of the central rows is a duplicated design composed of three horizontal rows of horses in one row, stags in another, and leopards in another, arranged in pairs and vis-a-vis. The pattern is a blurred outline in white on an indigo-blue ground, with blue and white ikat-dyed cotton warps and an unbleached white cotton weft. Each end has a black and red stripe between two white stripes, and the blue cotton warps are continued as a twisted and knotted fringe.",
-    "context": "The V&A brief description reads: Shawl of ikat-dyed and unbleached cotton, Sumba, Indonesia, 18th century. The record gives the place of origin as Sumba, the production date as 18th century, and the accession number as IM.56-1922. The materials and techniques are listed as ikat-dyed cotton and unbleached cotton, with dimensions Length 96 in, Width 44 in.",
-    "feline_symbolism": "Leopards form one of the three animal rows in the duplicated design on either side of the central pattern.",
+    "description": "Leopards hold one of the flanking rows, paired face to face, with horses and stags taking the other two, the whole animal design repeated on both sides of the centre. Down the middle, a Cross of Saint Dominic repeats in three horizontal rows. The white pattern softens into a blur on indigo blue, woven from blue-and-white ikat cotton warps with an unbleached white cotton weft. At each end a black and red stripe sits between white stripes, and the blue warp threads carry on past the edge as a twisted, knotted fringe.",
+    "context": "It comes from Sumba in Indonesia. Two lengths were sewn together to make it.",
+    "feline_symbolism": "Leopards occupy one of the three flanking animal rows, set in facing pairs on either side of the middle.",
     "inventory_id": "IM.56-1922",
     "type": "Textile",
     "location": "Victoria and Albert Museum, London",
