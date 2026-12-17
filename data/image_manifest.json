@@ -18279,5 +18279,18 @@
     "lq": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAACwAQCdASoFAAgAA4BaJYwCdAD0Ma2oAMsC6ZGhkKtB+W0NUlpDsbwAAAA=",
     "hash": "6d67694b6f6e7c7c",
     "hash2": "6f67594b4e5e7c7c"
+  },
+  "https://cyfrowe-cdn.mnw.art.pl/upload/multimedia/29/88/2988f73827b4c51329ac7e73dfd8c61b.jpg": {
+    "base": "assets/img/b65b5f627af2069f",
+    "widths": [
+      480,
+      960,
+      1400
+    ],
+    "w": 4085,
+    "h": 6000,
+    "lq": "data:image/webp;base64,UklGRjIAAABXRUJQVlA4ICYAAACwAQCdASoFAAgAA4BaJaQAApxYV0AAAP5YhfI8gAn3B5MEIaAAAA==",
+    "hash": "456959797171616d",
+    "hash2": "456959797171616d"
   }
 }
