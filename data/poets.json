@@ -1,0 +1,4099 @@
+[
+  {
+    "slug": "matsuo-basho",
+    "author": "Matsuo Bashō",
+    "name": "Matsuo Bashō",
+    "jp": "松尾芭蕉",
+    "life": "1644–1694",
+    "active": [
+      1662,
+      1694
+    ],
+    "headings": {
+      "cats": "Cats in love by a crumbling stove",
+      "timeline": "Fifty years, 2,400 kilometres on foot"
+    },
+    "images": [
+      {
+        "file": "Matsuo Basho by Sugiyama Sanpu.jpg",
+        "caption": "Portrait of Bashō by his disciple Sugiyama Sanpū (1647–1732).",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Matsuo_Basho_by_Sugiyama_Sanpu.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Matsuo_Basho_by_Sugiyama_Sanpu.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Matsuo_Basho_by_Sugiyama_Sanpu.jpg",
+        "w": 1728,
+        "h": 2592,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Matsuo_Basho_by_Sugiyama_Sanpu.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "Сугияма Сампу (Sugiyama Sanpū) 杉山杉風 (1647-1732)",
+        "credit": "Sugiyama Sanpū",
+        "local": {
+          "base": "assets/img/1a42406f36c99cfa",
+          "widths": [
+            480,
+            960,
+            1400
+          ],
+          "w": 1728,
+          "h": 2592,
+          "lq": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAQCdASoFAAgAA4BaJYgCdAD0Rw9RWAAA+/rjj3+h/7BlROyZqa/K4WAU1wtlgOoon4AA"
+        }
+      },
+      {
+        "file": "Katsushika Hokusai - Portrait of the Poet Matsuo Bashō (^) - 56.121.11 - Metropolitan Museum of Art.jpg",
+        "caption": "Katsushika Hokusai, Portrait of the Poet Matsuo Bashō. Metropolitan Museum of Art.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Katsushika_Hokusai_-_Portrait_of_the_Poet_Matsuo_Bash%C5%8D_%28%5E%29_-_56.121.11_-_Metropolitan_Museum_of_Art.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Katsushika_Hokusai_-_Portrait_of_the_Poet_Matsuo_Bash%C5%8D_%28%5E%29_-_56.121.11_-_Metropolitan_Museum_of_Art.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Katsushika_Hokusai_-_Portrait_of_the_Poet_Matsuo_Bash%C5%8D_(%5E)_-_56.121.11_-_Metropolitan_Museum_of_Art.jpg",
+        "w": 1488,
+        "h": 2000,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Katsushika_Hokusai_-_Portrait_of_the_Poet_Matsuo_Bash%C5%8D_(%5E)_-_56.121.11_-_Metropolitan_Museum_of_Art.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "Katsushika Hokusai",
+        "local": {
+          "base": "assets/img/113e9af5e657cfdd",
+          "widths": [
+            480,
+            960,
+            1400
+          ],
+          "w": 1488,
+          "h": 2000,
+          "lq": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAACwAQCdASoGAAgAA4BaJaQAApzsLy8gAP64B6tk0d7X/ekZoe/LJHg6pRGYuW5Y43Kke04hQAAAAA=="
+        }
+      },
+      {
+        "file": "Ichijun - Portrait of Basho - 1988.72 - Cleveland Museum of Art.tif",
+        "caption": "Ichijun, Portrait of Bashō, 18th century. Cleveland Museum of Art.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Ichijun_-_Portrait_of_Basho_-_1988.72_-_Cleveland_Museum_of_Art.tif",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Ichijun_-_Portrait_of_Basho_-_1988.72_-_Cleveland_Museum_of_Art.tif/3840px-Ichijun_-_Portrait_of_Basho_-_1988.72_-_Cleveland_Museum_of_Art.tif.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Ichijun_-_Portrait_of_Basho_-_1988.72_-_Cleveland_Museum_of_Art.tif",
+        "w": 6250,
+        "h": 3827,
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "rights_status": "cc0",
+        "image_credit": "Ichijun",
+        "local": {
+          "base": "assets/img/2e91a89452e93257",
+          "widths": [
+            480,
+            960,
+            1400
+          ],
+          "w": 3840,
+          "h": 2351,
+          "lq": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAACQAQCdASoIAAUAA4BaJZACdACBhYAA/pQzQ+u/AhYNDLyzOFey5V6vQ0AAAA=="
+        }
+      },
+      {
+        "file": "Nakamura Hochu - Portrait of Matsuo Basho - 2006.210.10a-b - Yale University Art Gallery.jpg",
+        "caption": "Nakamura Hōchū, Portrait of Matsuo Bashō. Yale University Art Gallery.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Nakamura_Hochu_-_Portrait_of_Matsuo_Basho_-_2006.210.10a-b_-_Yale_University_Art_Gallery.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Nakamura_Hochu_-_Portrait_of_Matsuo_Basho_-_2006.210.10a-b_-_Yale_University_Art_Gallery.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Nakamura_Hochu_-_Portrait_of_Matsuo_Basho_-_2006.210.10a-b_-_Yale_University_Art_Gallery.jpg",
+        "w": 895,
+        "h": 1920,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Nakamura_Hochu_-_Portrait_of_Matsuo_Basho_-_2006.210.10a-b_-_Yale_University_Art_Gallery.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "Nakamura Hōchū",
+        "local": {
+          "base": "assets/img/5d26b4233c2ef75b",
+          "widths": [
+            480,
+            895
+          ],
+          "w": 895,
+          "h": 1920,
+          "lq": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACwAQCdASoEAAgAA4BaJYgCdADzd4UAAP5bC1FBU4JH7QI+FHIxri5siKGygTzQAAA="
+        }
+      },
+      {
+        "file": "Tsukioka Yoshitoshi (188?) Tsuki hyaku shi - Matsuo Bashō-.jpg",
+        "caption": "Tsukioka Yoshitoshi, Bashō meeting farmers at the moon festival, from One Hundred Aspects of the Moon, 1891.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Tsukioka_Yoshitoshi_%28188%3F%29_Tsuki_hyaku_shi_-_Matsuo_Bash%C5%8D-.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Tsukioka_Yoshitoshi_%28188%3F%29_Tsuki_hyaku_shi_-_Matsuo_Bash%C5%8D-.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Tsukioka_Yoshitoshi_(188%3F)_Tsuki_hyaku_shi_-_Matsuo_Bash%C5%8D-.jpg",
+        "w": 5294,
+        "h": 7682,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Tsukioka_Yoshitoshi_(188%3F)_Tsuki_hyaku_shi_-_Matsuo_Bash%C5%8D-.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "Tsukioka Yoshitoshi",
+        "local": {
+          "base": "assets/img/6a3e46f9b1e78b7e",
+          "widths": [
+            480,
+            960,
+            1400
+          ],
+          "w": 1920,
+          "h": 2786,
+          "lq": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACwAQCdASoGAAgAA4BaJZwCdAD0LVyYAPi1Au5MFUvxMsE298IN70GqvJQH9L7QAAA="
+        }
+      },
+      {
+        "file": "Morikawa Kyoriku & Matsuo Basho - kareeda ni.jpg",
+        "caption": "A crow on a withered branch, painted by his disciple Morikawa Kyoriku, with Bashō’s poem on the same subject.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Morikawa_Kyoriku_%26_Matsuo_Basho_-_kareeda_ni.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Morikawa_Kyoriku_%26_Matsuo_Basho_-_kareeda_ni.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Morikawa_Kyoriku_%26_Matsuo_Basho_-_kareeda_ni.jpg",
+        "w": 1464,
+        "h": 4536,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Morikawa_Kyoriku_%26_Matsuo_Basho_-_kareeda_ni.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "Morikawa Kyoriku &amp; Matsuo Basho",
+        "credit": "Morikawa Kyoriku and Matsuo Bashō",
+        "local": {
+          "base": "assets/img/211e0c69df403475",
+          "widths": [
+            480,
+            960,
+            1400
+          ],
+          "w": 1464,
+          "h": 4536,
+          "lq": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAACwAQCdASoDAAgAA4BaJQBOgCHcOiCQAP7V61WnboY8qLhkML43miAAAAA="
+        }
+      }
+    ],
+    "lifeText": [
+      {
+        "years": "1644–1672",
+        "text": "Bashō was born Matsuo Kinsaku near Ueno in [Iga Province](https://en.wikipedia.org/wiki/Iga_Province), into a family of samurai descent and modest means. In his late teens he went into service with Tōdō Yoshitada, a young lord who shared his taste for haikai, and wrote under the name Sōbō. Yoshitada’s sudden death in 1666 ended that life. What Bashō did next is mostly guesswork, though his poems kept turning up in anthologies."
+      },
+      {
+        "years": "1672–1684",
+        "text": "Around 1672 he moved to Edo, and within a few years he was a professional haikai master with twenty disciples. In the winter of 1680 he did something odd for a success: he moved across the river to Fukagawa, where his students built him a hut and planted a banana tree, a *bashō*, which gave him his name. The hut burned down in 1682, and his mother died the following year."
+      },
+      {
+        "years": "1684–1694",
+        "text": "From 1684 he spent much of his life on the road. The longest walk, in 1689, took him some 2,400 kilometres through northern Honshū with his companion Kawai Sora, and became [*Oku no Hosomichi*](https://en.wikipedia.org/wiki/Oku_no_Hosomichi). He fell ill in Osaka in 1694 and died there among his disciples, and was buried, as he had asked, at Gichū-ji beside Lake Biwa."
+      }
+    ],
+    "poem": {
+      "jp": "古池や蛙飛びこむ水の音",
+      "en": "An old pond: a frog jumps in, the sound of the water",
+      "note": "Spring 1686, at the Fukagawa hut. That April the poets of Edo held a frog contest in its honour"
+    },
+    "cats": [
+      "Bashō left no famous cat of his own; the season word did the work for him. *Neko no koi*, “cats in love”, was a set spring topic, and haikai, unlike courtly verse, was allowed to be earthy about it.",
+      "In his hands the cats’ affair turns into a small comedy of household architecture: the tomcat slipping in through a gap in the crumbling stove, the she-cat grown thin on barley rice and love. It is the same eye that found a whole season in a frog jumping into a pond: amused, a little sorry for everyone, one creature at a time."
+    ],
+    "asides": [
+      {
+        "title": "A name that grew in the yard",
+        "text": "Before he was Bashō he signed himself Sōbō, then Tōsei. The name that stuck came from the banana plant his students set by the door of the Fukagawa hut."
+      },
+      {
+        "title": "Divine, briefly",
+        "text": "In 1793 the Shinto authorities deified him, and for a while criticising his poems was, quite literally, blasphemy."
+      },
+      {
+        "title": "Shiki’s demolition job",
+        "text": "A century later Masaoka Shiki made his name partly by attacking the Bashō worship he had inherited, and in the same stroke helped bring Bashō to modern readers."
+      },
+      {
+        "title": "A crater with his name",
+        "text": "In 1979 the International Astronomical Union named a crater on Mercury after him."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1644",
+        "kind": "life",
+        "text": "Born Matsuo Kinsaku near Ueno, Iga Province"
+      },
+      {
+        "year": "1662",
+        "kind": "work",
+        "text": "His first surviving poem appears in print"
+      },
+      {
+        "year": "1666",
+        "kind": "life",
+        "text": "His lord and fellow poet, Tōdō Yoshitada, dies"
+      },
+      {
+        "year": "1672",
+        "kind": "work",
+        "text": "Publishes The Seashell Game and moves to Edo"
+      },
+      {
+        "year": "1680",
+        "kind": "life",
+        "text": "Moves to a hut in Fukagawa; a banana tree is planted by the door"
+      },
+      {
+        "year": "1682",
+        "kind": "life",
+        "text": "The hut burns down"
+      },
+      {
+        "year": "1684",
+        "kind": "work",
+        "text": "Sets out on his first long journey",
+        "link": {
+          "url": "https://en.wikipedia.org/wiki/Nozarashi_Kik%C5%8D",
+          "label": "A journey begun expecting to die"
+        }
+      },
+      {
+        "year": "1686",
+        "kind": "work",
+        "text": "Writes the old pond and the frog"
+      },
+      {
+        "year": "1689",
+        "kind": "work",
+        "text": "Walks north with Sora: about 2,400 km in 150 days",
+        "link": {
+          "url": "https://en.wikipedia.org/wiki/Oku_no_Hosomichi",
+          "label": "The walk that became a classic"
+        }
+      },
+      {
+        "year": "1691",
+        "kind": "work",
+        "text": "His school’s anthology Sarumino, compiled by Kyorai and Bonchō",
+        "link": {
+          "url": "https://en.wikipedia.org/wiki/Sarumino",
+          "label": "A raincoat for a monkey"
+        }
+      },
+      {
+        "year": "1694",
+        "kind": "life",
+        "text": "Dies in Osaka on 28 November",
+        "link": {
+          "url": "https://en.wikipedia.org/wiki/Gich%C5%AB-ji",
+          "label": "A grave by Lake Biwa"
+        }
+      },
+      {
+        "year": "1702",
+        "kind": "after",
+        "text": "Oku no Hosomichi first published"
+      },
+      {
+        "year": "1793",
+        "kind": "after",
+        "text": "Deified by the Shinto authorities"
+      },
+      {
+        "year": "1979",
+        "kind": "after",
+        "text": "A crater on Mercury is named after him"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matsuo_Bash%C5%8D",
+      "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B0%BE%E8%8A%AD%E8%95%89"
+    ]
+  },
+  {
+    "slug": "ikenishi-gonsui",
+    "author": "Ikenishi Gonsui",
+    "name": "Ikenishi Gonsui",
+    "jp": "池西言水",
+    "life": "1650–1722",
+    "headings": {
+      "cats": "Ikenishi Gonsui and cats",
+      "timeline": "Gonsui of the winter wind"
+    },
+    "images": [
+      {
+        "file": "Ikenishi Gonsui.jpg",
+        "caption": "Portrait of Ikenishi Gonsui, by an unknown artist.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Ikenishi_Gonsui.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Ikenishi_Gonsui.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Ikenishi_Gonsui.jpg",
+        "w": 1334,
+        "h": 1334,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Ikenishi_Gonsui.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "Unknown artist",
+        "local": {
+          "base": "assets/img/a8b234c8e56aef19",
+          "widths": [
+            480,
+            960,
+            1334
+          ],
+          "w": 1334,
+          "h": 1334,
+          "lq": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoIAAgAA4BaJQBOgCBvfDH7YgAA/vJwLMIUhwGmyRStGaHZS91SlLuekxQlsuyiymK5WGEwQHAAAA=="
+        }
+      }
+    ],
+    "lifeText": [
+      {
+        "years": "1650–1722",
+        "text": "Ikenishi Gonsui was born in Nara into a family of town elders and is said to have taken a priest’s robe at sixteen to give himself to haikai. He made his name in Edo in the salon of the daimyō poet Naitō Fūko, compiled several anthologies and knew Bashō’s circle, then moved to Kyoto in 1682 and travelled widely, as far as Sado and Kyushu. He died in Kyoto in 1722."
+      }
+    ],
+    "cats": [
+      "His cats belong to night scenes: a cat bolts, and the plum tree shakes under a hazy moon; at the kitchen god’s festival a cat takes the flute part in the sacred dance."
+    ],
+    "asides": [
+      {
+        "title": "Gonsui of the winter wind",
+        "text": "His poem “the winter wind has an end after all: the sound of the sea” earned him the nickname Kogarashi no Gonsui, and was imitated by Sōseki and Akutagawa."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1650",
+        "kind": "life",
+        "text": "Born in Nara"
+      },
+      {
+        "year": "1678",
+        "kind": "work",
+        "text": "First anthology, Edo Shindō"
+      },
+      {
+        "year": "1682",
+        "kind": "life",
+        "text": "Moves to Kyoto; travels north and west"
+      },
+      {
+        "year": "1690",
+        "kind": "work",
+        "text": "Compiles Miyako-buri"
+      },
+      {
+        "year": "1722",
+        "kind": "life",
+        "text": "Dies on 2 November"
+      }
+    ],
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E6%B1%A0%E8%A5%BF%E8%A8%80%E6%B0%B4"
+    ]
+  },
+  {
+    "slug": "mukai-kyorai",
+    "author": "Mukai Kyorai",
+    "name": "Mukai Kyorai",
+    "jp": "向井去来",
+    "life": "1651–1704",
+    "active": [
+      1684,
+      1704
+    ],
+    "headings": {
+      "cats": "Bitten, and staring at the sky",
+      "timeline": "From Nagasaki to the hut of fallen persimmons"
+    },
+    "images": [
+      {
+        "file": "Kyorai 1.jpg",
+        "caption": "Mukai Kyorai, from an Edo-period portrait.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Kyorai_1.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/63/Kyorai_1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Kyorai_1.jpg",
+        "w": 210,
+        "h": 283,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Kyorai_1.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "unknown 18-18th century",
+        "credit": "Unknown artist, Edo period",
+        "local": {
+          "base": "assets/img/abbd8925583b5638",
+          "widths": [
+            210
+          ],
+          "w": 210,
+          "h": 283,
+          "lq": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAACwAQCdASoGAAgAA4BaJYwCdADygGvYAP7wcQjFPyBGCYQ8RjZnaE4z8PUf77SILQDAAA=="
+        }
+      },
+      {
+        "file": "Three Poets- Mukai Kyorai, Hattori Ransetsu, and Shiba Sonome LACMA AC1998.236.1.jpg",
+        "caption": "Yokoi Kinkoku, Three Poets: Mukai Kyorai, Hattori Ransetsu and Shiba Sonome, late 18th–early 19th century. Los Angeles County Museum of Art.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Three_Poets-_Mukai_Kyorai%2C_Hattori_Ransetsu%2C_and_Shiba_Sonome_LACMA_AC1998.236.1.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/81/Three_Poets-_Mukai_Kyorai%2C_Hattori_Ransetsu%2C_and_Shiba_Sonome_LACMA_AC1998.236.1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Three_Poets-_Mukai_Kyorai,_Hattori_Ransetsu,_and_Shiba_Sonome_LACMA_AC1998.236.1.jpg",
+        "w": 2100,
+        "h": 850,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Three_Poets-_Mukai_Kyorai,_Hattori_Ransetsu,_and_Shiba_Sonome_LACMA_AC1998.236.1.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "Yokoi Kinkoku (Japan, 1761-1832)",
+        "local": {
+          "base": "assets/img/a2145a93368e6197",
+          "widths": [
+            480,
+            960,
+            1400
+          ],
+          "w": 1920,
+          "h": 777,
+          "lq": "data:image/webp;base64,UklGRjQAAABXRUJQVlA4ICgAAADQAQCdASoIAAMAA4BaJZQCdAD5i04z4AD+4KNk1xEyrmhIYQVv2mQA"
+        }
+      },
+      {
+        "file": "Kyorai-syou printed from woodblocks japan classical documents data set.jpg",
+        "caption": "Kyoraishō, his record of Bashō’s teachings, in the woodblock edition of 1775. National Institute of Japanese Literature.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Kyorai-syou_printed_from_woodblocks_japan_classical_documents_data_set.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Kyorai-syou_printed_from_woodblocks_japan_classical_documents_data_set.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Kyorai-syou_printed_from_woodblocks_japan_classical_documents_data_set.jpg",
+        "w": 3636,
+        "h": 2744,
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "rights_status": "cc-by-sa",
+        "image_credit": "提供： 人文学オープンデータ共同利用センター",
+        "credit": "National Institute of Japanese Literature, via the ROIS-DS Center for Open Data in the Humanities",
+        "local": {
+          "base": "assets/img/7058c9b7ff46be6d",
+          "widths": [
+            480,
+            960,
+            1400
+          ],
+          "w": 1920,
+          "h": 1449,
+          "lq": "data:image/webp;base64,UklGRjAAAABXRUJQVlA4ICQAAACwAQCdASoIAAYAA4BaJaQAAueJ8u3AAP71OgcOiiHGMsgAAAA="
+        }
+      }
+    ],
+    "lifeText": [
+      {
+        "years": "1651–1684",
+        "text": "Kyorai was born in Nagasaki, the second son of a Confucian physician, and was sent to Kyoto at eight to train in the martial arts. He served noble households until his mid-twenties, then never took another post."
+      },
+      {
+        "years": "1684–1704",
+        "text": "In 1684 he met Takarai Kikaku and through him entered Bashō’s school; a few years later he met the master in Edo and became one of his most trusted disciples. With Nozawa Bonchō he compiled the anthology *Sarumino* (1691). His cottage at Saga, [Rakushisha](https://ja.wikipedia.org/wiki/%E8%90%BD%E6%9F%BF%E8%88%8E), was a favourite stop for Bashō. After Bashō’s death Kyorai wrote down what the master had taught, and his *Kyoraishō* is still the richest record of what Bashō actually said. He died in 1704."
+      }
+    ],
+    "poem": {
+      "jp": "岩鼻やここにもひとり月の客",
+      "en": "On the rocky point: here, too, is one more guest of the moon",
+      "note": "Bashō told him to read it as the poet announcing himself to the moon"
+    },
+    "cats": [
+      "Kyorai is the disciple who wrote things down, and his own verse has the same patience. What he took from Bashō was *sabi*, the beauty of things left alone and slightly worn.",
+      "His cats are small and slightly put-upon: a kitten worrying the strings of a purse on a summer evening, a cat bitten by a fickle friend and left gazing at the sky. Nothing much happens, and the poem lets it not happen: *sabi*, with whiskers."
+    ],
+    "asides": [
+      {
+        "title": "Haikai’s regional magistrate",
+        "text": "Admired for his integrity, he was nicknamed “the haikai magistrate of the thirty-three western provinces”."
+      },
+      {
+        "title": "The persimmons fell in one night",
+        "text": "His cottage is called Rakushisha, “the hut of fallen persimmons”, after the night every persimmon on its trees came down at once. Bashō stayed there three times."
+      },
+      {
+        "title": "A family of poets",
+        "text": "His wife Kana-jo and his sister Chine-jo were haiku poets too."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1651",
+        "kind": "life",
+        "text": "Born in Nagasaki, son of a Confucian physician"
+      },
+      {
+        "year": "1658",
+        "kind": "life",
+        "text": "Sent to Kyoto to train in the martial arts"
+      },
+      {
+        "year": "1684",
+        "kind": "work",
+        "text": "Meets Kikaku and joins Bashō’s school"
+      },
+      {
+        "year": "1691",
+        "kind": "work",
+        "text": "Compiles Sarumino with Nozawa Bonchō"
+      },
+      {
+        "year": "1691",
+        "kind": "life",
+        "text": "Bashō stays at Rakushisha and writes his Saga Diary there",
+        "link": {
+          "url": "https://ja.wikipedia.org/wiki/%E8%90%BD%E6%9F%BF%E8%88%8E",
+          "label": "The hut of fallen persimmons",
+          "lang": "ja"
+        }
+      },
+      {
+        "year": "1694",
+        "kind": "life",
+        "text": "Bashō dies"
+      },
+      {
+        "year": "1704",
+        "kind": "life",
+        "text": "Dies on 8 October"
+      },
+      {
+        "year": "1775",
+        "kind": "after",
+        "text": "Kyoraishō printed from woodblocks",
+        "link": {
+          "url": "https://ja.wikipedia.org/wiki/%E5%8E%BB%E6%9D%A5%E6%8A%84",
+          "label": "What the master actually said",
+          "lang": "ja"
+        }
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mukai_Kyorai",
+      "https://ja.wikipedia.org/wiki/%E5%90%91%E4%BA%95%E5%8E%BB%E6%9D%A5"
+    ]
+  },
+  {
+    "slug": "hattori-ransetsu",
+    "author": "Hattori Ransetsu",
+    "name": "Hattori Ransetsu",
+    "jp": "服部嵐雪",
+    "life": "1654–1707",
+    "active": [
+      1674,
+      1707
+    ],
+    "headings": {
+      "cats": "A cat made of snow",
+      "timeline": "The peach of Bashō’s garden"
+    },
+    "images": [
+      {
+        "file": "Three Poets- Mukai Kyorai, Hattori Ransetsu, and Shiba Sonome LACMA AC1998.236.1.jpg",
+        "caption": "Yokoi Kinkoku, Three Poets: Mukai Kyorai, Hattori Ransetsu and Shiba Sonome, late 18th–early 19th century. Los Angeles County Museum of Art.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Three_Poets-_Mukai_Kyorai%2C_Hattori_Ransetsu%2C_and_Shiba_Sonome_LACMA_AC1998.236.1.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/81/Three_Poets-_Mukai_Kyorai%2C_Hattori_Ransetsu%2C_and_Shiba_Sonome_LACMA_AC1998.236.1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Three_Poets-_Mukai_Kyorai,_Hattori_Ransetsu,_and_Shiba_Sonome_LACMA_AC1998.236.1.jpg",
+        "w": 2100,
+        "h": 850,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Three_Poets-_Mukai_Kyorai,_Hattori_Ransetsu,_and_Shiba_Sonome_LACMA_AC1998.236.1.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "Yokoi Kinkoku (Japan, 1761-1832)",
+        "local": {
+          "base": "assets/img/a2145a93368e6197",
+          "widths": [
+            480,
+            960,
+            1400
+          ],
+          "w": 1920,
+          "h": 777,
+          "lq": "data:image/webp;base64,UklGRjQAAABXRUJQVlA4ICgAAADQAQCdASoIAAMAA4BaJZQCdAD5i04z4AD+4KNk1xEyrmhIYQVv2mQA"
+        }
+      }
+    ],
+    "lifeText": [
+      {
+        "years": "1654–1674",
+        "text": "Hattori Ransetsu came from a family of minor samurai from Awaji and was probably born in Edo. He served a daimyo for a time, and by every account he was a wild young man, a regular of the theatres and the pleasure quarters."
+      },
+      {
+        "years": "1674–1707",
+        "text": "Around 1674 he became one of Bashō’s earliest students, and by 1688 he was a master in his own right. Bashō called him and Kikaku the peach and the cherry of his garden, and after Bashō’s death the two disciples divided Edo haikai between them. When news of the master’s death reached Edo in 1694, Ransetsu gathered the school for a memorial meeting that same day and set out for the grave at [Gichū-ji](https://en.wikipedia.org/wiki/Gich%C5%AB-ji). He died in 1707; his line, the Setsumon, long outlived him."
+      }
+    ],
+    "poem": {
+      "jp": "梅一輪一輪ほどの暖かさ",
+      "en": "One plum blossom: one blossom’s worth of warmth",
+      "note": "Early spring, counted out one blossom at a time"
+    },
+    "cats": [
+      "Ransetsu’s verse is quiet, and critics from his own day onward found it gentle to a fault. R. H. Blyth heard something else in it: a real sympathy for living things.",
+      "His cats bear Blyth out. He burns aloeswood for a cat in love and sends it off; he asks a child to build a snake and an owl as well as a snow cat; he notices a cat feeling the chill while a deer calls under the thirteenth-night moon. Gentle, yes, but always watching something alive."
+    ],
+    "asides": [
+      {
+        "title": "Peach and cherry",
+        "text": "On the Doll Festival of 1692 Bashō wrote: “In my hut, peach and cherry; among my students, Kikaku and Ransetsu.”"
+      },
+      {
+        "title": "Flowers, no fruit?",
+        "text": "A critic of his own time called him “a man of small calibre… he seems to have flowers, but has no fruit.”"
+      },
+      {
+        "title": "Leaves on the wind",
+        "text": "His death poem: <span lang=\"ja\">一葉散る咄ひとはちる風の上</span>, “A leaf falls; ah, another falls, on the wind.”"
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1654",
+        "kind": "life",
+        "text": "Born, probably in Edo, to a samurai family from Awaji"
+      },
+      {
+        "year": "c. 1674",
+        "kind": "work",
+        "text": "Becomes one of Bashō’s first students"
+      },
+      {
+        "year": "1678",
+        "kind": "work",
+        "text": "His verses first appear in print"
+      },
+      {
+        "year": "1688",
+        "kind": "work",
+        "text": "Becomes a master and publishes Wakamizu"
+      },
+      {
+        "year": "1692",
+        "kind": "work",
+        "text": "Bashō praises him and Kikaku as peach and cherry"
+      },
+      {
+        "year": "1694",
+        "kind": "life",
+        "text": "Holds a memorial the day the news of Bashō’s death arrives"
+      },
+      {
+        "year": "1705",
+        "kind": "work",
+        "text": "Keeps a diary of his travels in the south"
+      },
+      {
+        "year": "1707",
+        "kind": "life",
+        "text": "Dies on 6 November"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hattori_Ransetsu",
+      "https://ja.wikipedia.org/wiki/%E6%9C%8D%E9%83%A8%E5%B5%90%E9%9B%AA"
+    ]
+  },
+  {
+    "slug": "shiinomoto-saimaro",
+    "author": "Shiinomoto Saimaro",
+    "name": "Shiinomoto Saimaro",
+    "jp": "椎本才麿",
+    "life": "1656–1738",
+    "headings": {
+      "cats": "Shiinomoto Saimaro and cats",
+      "timeline": "Saikaku’s pupil in Osaka"
+    },
+    "images": [],
+    "lifeText": [
+      {
+        "years": "1656–1738",
+        "text": "Shiinomoto Saimaro was born in Uda in Yamato, adopted into a retainer family and lost his place, it is said, over some misstep. He studied haikai first with Yamamoto Saimu and then with the novelist and poet Ihara Saikaku, taking a character from each teacher’s name in turn. In Edo from 1677 he moved in Bashō’s circle and knew [Takarai Kikaku](#/poet/takarai-kikaku); from 1689 he lived in Osaka for good, where, with the backing of [Uejima Onitsura](#/poet/uejima-onitsura) and Konishi Raizan, he became one of the leading masters. He died on the second day of the New Year, 1738, by the old calendar."
+      }
+    ],
+    "cats": [
+      "Saimaro’s cats range from the tender to the decorative: a kitten sniffing at a snail; a Chinese cat, the pampered foreign breed, given a May festival ball and a bead blind; and a cat loved so much it borrows a courtesan’s charms."
+    ],
+    "asides": [
+      {
+        "title": "Names on loan",
+        "text": "His early pen names were built from his teachers’: Sokubu from Saimu, then Saimaru from Saikaku."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1656",
+        "kind": "life",
+        "text": "Born in Uda, Yamato"
+      },
+      {
+        "year": "1677",
+        "kind": "life",
+        "text": "Moves to Edo; meets Bashō’s circle"
+      },
+      {
+        "year": "1689",
+        "kind": "life",
+        "text": "Settles in Osaka"
+      },
+      {
+        "year": "1738",
+        "kind": "life",
+        "text": "Dies in Osaka on 20 February"
+      }
+    ],
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E6%A4%8E%E6%9C%AC%E6%89%8D%E9%BA%BF"
+    ]
+  },
+  {
+    "slug": "morikawa-kyoriku",
+    "author": "Morikawa Kyoriku",
+    "name": "Morikawa Kyoriku",
+    "jp": "森川許六",
+    "life": "1656–1715",
+    "headings": {
+      "cats": "A dried sardine and a love song",
+      "timeline": "Samurai, spearman, painter"
+    },
+    "images": [
+      {
+        "file": "NDL-DC 1310822-Watanabe Kazan-許六肖像真蹟-crd.jpg",
+        "caption": "Morikawa Kyoriku, portrait by Watanabe Kazan, from the album Azuma Nishiki-e. National Diet Library.",
+        "credit": "Watanabe Kazan",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/NDL-DC_1310822-Watanabe_Kazan-%E8%A8%B1%E5%85%AD%E8%82%96%E5%83%8F%E7%9C%9F%E8%B9%9F-crd.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/NDL-DC_1310822-Watanabe_Kazan-%E8%A8%B1%E5%85%AD%E8%82%96%E5%83%8F%E7%9C%9F%E8%B9%9F-crd.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:NDL-DC_1310822-Watanabe_Kazan-%E8%A8%B1%E5%85%AD%E8%82%96%E5%83%8F%E7%9C%9F%E8%B9%9F-crd.jpg",
+        "w": 2910,
+        "h": 4204,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:NDL-DC_1310822-Watanabe_Kazan-%E8%A8%B1%E5%85%AD%E8%82%96%E5%83%8F%E7%9C%9F%E8%B9%9F-crd.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "Watanabe Kazan",
+        "local": {
+          "base": "assets/img/7a6bfc36c4221aaa",
+          "widths": [
+            480,
+            960,
+            1400
+          ],
+          "w": 1920,
+          "h": 2774,
+          "lq": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAACwAQCdASoGAAgAA4BaJbACdADx/Pq4AP60r4Ubq2UZhdp4Hr731aV4sGWptAAA"
+        }
+      }
+    ],
+    "lifeText": [
+      {
+        "years": "1656–1692",
+        "text": "Morikawa Kyoriku was a samurai of the Hikone domain, a master of the cross-bladed spear, a student of Chinese verse and a painter trained in the Kanō school. He wrote haikai in the Danrin manner as a young man, then found his way to Bashō’s school through Esa Shōhaku, [Takarai Kikaku](#/poet/takarai-kikaku) and [Hattori Ransetsu](#/poet/hattori-ransetsu)."
+      },
+      {
+        "years": "1692–1715",
+        "text": "He became Bashō’s pupil in Edo in 1692 and studied with him for less than ten months: Bashō taught him haikai, and he taught Bashō painting. Back in Hikone he led the local poets, compiled anthologies with [Kōno Riyū](#/poet/kono-riyu), taught [Naoe Mokudō](#/poet/naoe-mokudo), and wrote sharp books of criticism, until a long illness from 1707 ended his life in 1715."
+      }
+    ],
+    "cats": [
+      "Kyoriku’s cats are lively and a little coarse: a tomcat crying for love with a dried sardine still in his mouth, no tobacco needed for the cats of the Yoshiwara, an old cat sharing in the New Year festivities, a cat rubbing itself on a bamboo shoot."
+    ],
+    "asides": [
+      {
+        "title": "Lessons both ways",
+        "text": "Bashō taught Kyoriku poetry; Kyoriku, a Kanō-trained painter, taught Bashō to paint."
+      },
+      {
+        "title": "A carved Bashō",
+        "text": "He is said to have cut down a cherry tree Bashō loved and carved it into a statue of the master for Kawai Chigetsu."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1656",
+        "kind": "life",
+        "text": "Born in Hikone on 1 October"
+      },
+      {
+        "year": "1689",
+        "kind": "life",
+        "text": "Inherits his father’s position"
+      },
+      {
+        "year": "1692",
+        "kind": "work",
+        "text": "Becomes Bashō’s pupil in Edo"
+      },
+      {
+        "year": "1693",
+        "kind": "work",
+        "text": "Returns to Hikone with Bashō’s parting text"
+      },
+      {
+        "year": "1702",
+        "kind": "work",
+        "text": "Compiles Infutagi with Riyū"
+      },
+      {
+        "year": "1715",
+        "kind": "life",
+        "text": "Dies in Hikone"
+      }
+    ],
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E6%A3%AE%E5%B7%9D%E8%A8%B1%E5%85%AD",
+      "https://en.wikipedia.org/wiki/Morikawa_Kyoriku"
+    ],
+    "poem": {
+      "jp": "十團子も小粒になりぬ秋の風",
+      "en": "Even the ten dumplings have grown smaller: autumn wind",
+      "note": "The dumplings sold at Utsu Pass on the Tōkaidō, strung ten to a skewer"
+    }
+  },
+  {
+    "slug": "ochi-etsujin",
+    "author": "Ochi Etsujin",
+    "name": "Ochi Etsujin",
+    "jp": "越智越人",
+    "life": "1656–c. 1739",
+    "headings": {
+      "cats": "Ochi Etsujin and cats",
+      "timeline": "A dyer who walked to Sarashina"
+    },
+    "images": [],
+    "lifeText": [
+      {
+        "years": "1656–c. 1739",
+        "text": "Ochi Etsujin was born in Echigo and ran a dyeing business in Nagoya. He met Bashō in 1684 and became the leading figure of Bashō’s school in Owari, one of the Ten Disciples. In 1688 he went with Bashō to see the moon at Sarashina, the journey of *Sarashina Kikō*. His grave in Nagoya is a city historic site."
+      }
+    ],
+    "cats": [
+      "His envy of the cats in love made it into *Sarumino*: when they are finished with each other, they are simply finished. Another poem finds them faster than the beans thrown to drive out demons."
+    ],
+    "asides": [
+      {
+        "title": "In Sarumino",
+        "text": "His cat poem “How I envy them” was chosen for Sarumino, the anthology of Bashō’s school published in 1691."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1656",
+        "kind": "life",
+        "text": "Born in Echigo"
+      },
+      {
+        "year": "1684",
+        "kind": "work",
+        "text": "Meets Bashō and joins his school"
+      },
+      {
+        "year": "1688",
+        "kind": "life",
+        "text": "Travels with Bashō to Sarashina"
+      },
+      {
+        "year": "1691",
+        "kind": "work",
+        "text": "His cat poem appears in Sarumino"
+      },
+      {
+        "year": "c. 1739",
+        "kind": "life",
+        "text": "Dies, probably in Nagoya"
+      }
+    ],
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E8%B6%8A%E6%99%BA%E8%B6%8A%E4%BA%BA"
+    ]
+  },
+  {
+    "slug": "mizuta-masahide",
+    "author": "Mizuta Masahide",
+    "name": "Mizuta Masahide",
+    "jp": "水田正秀",
+    "life": "1657–1723",
+    "headings": {
+      "cats": "A cat in love, catching its breath",
+      "timeline": "The patron of Bashō’s last hut"
+    },
+    "images": [],
+    "lifeText": [
+      {
+        "years": "1657–1723",
+        "text": "Mizuta Masahide was born in Zeze on Lake Biwa and seems to have held a fairly senior place in the domain. He studied with Esa Shōhaku, and in 1688 a single poem made Bashō want to meet him: when his storehouse burned down, Masahide wrote that now nothing stood in the way of the moon. Bashō called it the very soul of poetry. Masahide went on to support Bashō with money and was the main backer of the Mumyōan hut at Gichū-ji, where Bashō is buried. He died in 1723."
+      }
+    ],
+    "cats": [
+      "His cats are small and weather-beaten: a tomcat in love stopping to catch his breath at the rain barrel, and a cat that goes wandering too when the household moves on an autumn evening."
+    ],
+    "asides": [
+      {
+        "title": "The storehouse and the moon",
+        "text": "“My storehouse has burned: nothing now to block the moon.” Bashō heard the poem, said this was what poetry was for, and asked to meet the man who wrote it."
+      },
+      {
+        "title": "Keep it simple",
+        "text": "Bashō wrote asking him to keep the new hut plain, since he lived like a cloud anyway; the result was the Mumyōan, the Nameless Hut."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1657",
+        "kind": "life",
+        "text": "Born in Zeze, Ōmi"
+      },
+      {
+        "year": "1688",
+        "kind": "work",
+        "text": "His storehouse poem wins Bashō’s admiration"
+      },
+      {
+        "year": "1691",
+        "kind": "life",
+        "text": "Helps build the Mumyōan hut for Bashō"
+      },
+      {
+        "year": "1702",
+        "kind": "work",
+        "text": "Compiles Hakuba-shū with Hamada Shadō"
+      },
+      {
+        "year": "1723",
+        "kind": "life",
+        "text": "Dies on 2 September"
+      }
+    ],
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E6%B0%B4%E7%94%B0%E6%AD%A3%E7%A7%80"
+    ],
+    "poem": {
+      "jp": "倉焼けてさはるものなき月見かな",
+      "en": "My storehouse burned down: now nothing blocks the view of the moon",
+      "note": "His most quoted verse, a cheerful answer to losing everything"
+    }
+  },
+  {
+    "slug": "takarai-kikaku",
+    "author": "Takarai Kikaku",
+    "name": "Takarai Kikaku",
+    "jp": "宝井其角",
+    "life": "1661–1707",
+    "active": [
+      1673,
+      1707
+    ],
+    "headings": {
+      "cats": "Cats in full theatrical lighting",
+      "timeline": "From boy disciple to Edo’s wit"
+    },
+    "images": [
+      {
+        "file": "NDL-DC 1311326-Watanabe Kazan-其角肖像真蹟-crd.jpg",
+        "caption": "Watanabe Kazan, Portrait of Kikaku. National Diet Library, Tokyo.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/NDL-DC_1311326-Watanabe_Kazan-%E5%85%B6%E8%A7%92%E8%82%96%E5%83%8F%E7%9C%9F%E8%B9%9F-crd.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/74/NDL-DC_1311326-Watanabe_Kazan-%E5%85%B6%E8%A7%92%E8%82%96%E5%83%8F%E7%9C%9F%E8%B9%9F-crd.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:NDL-DC_1311326-Watanabe_Kazan-%E5%85%B6%E8%A7%92%E8%82%96%E5%83%8F%E7%9C%9F%E8%B9%9F-crd.jpg",
+        "w": 2882,
+        "h": 4255,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:NDL-DC_1311326-Watanabe_Kazan-%E5%85%B6%E8%A7%92%E8%82%96%E5%83%8F%E7%9C%9F%E8%B9%9F-crd.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "Watanabe Kazan",
+        "local": {
+          "base": "assets/img/734c3a574bcadbd8",
+          "widths": [
+            480,
+            960,
+            1400
+          ],
+          "w": 1920,
+          "h": 2835,
+          "lq": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAACwAQCdASoFAAgAA4BaJZACdADzVMGAAP7J4vtVJiPwn55Cg/okhGLCwknfNMgA"
+        }
+      }
+    ],
+    "lifeText": [
+      {
+        "years": "1661–1683",
+        "text": "Kikaku was born in Edo, the eldest son of a physician to the lords of Zeze, and joined Bashō while still a boy, around 1673. At twenty-two he edited his first anthology, [*Minashiguri*](https://ja.wikipedia.org/wiki/%E8%99%9A%E6%A0%97), *Shriveled Chestnuts* (1683), with an afterword by Bashō."
+      },
+      {
+        "years": "1683–1707",
+        "text": "He became a master in 1686 and the most fashionable poet in Edo: a drinker, a wit, and a friend of the painter Hanabusa Itchō and the actor Ichikawa Danjūrō II. After Bashō’s death in 1694 he wrote the account of the master’s last days and edited the memorial anthology *Kareobana*. His later manner, quick, showy and colloquial, came to be called the *share* style. He died in 1707."
+      }
+    ],
+    "poem": {
+      "jp": "鐘ひとつ売れぬ日はなし江戸の春",
+      "en": "Not a single day without a temple bell sold: springtime in Edo",
+      "note": "Edo at its richest. In 2007 it opened an international linked-verse sequence marking 300 years since his death"
+    },
+    "cats": [
+      "When Kikaku wrote at length about a flea bite, Bashō compared him to Fujiwara no Teika, the court poet famous for making grand verse out of small matters. It was meant as half a compliment.",
+      "A poet who could make a flea bite epic is built for cats: Kikaku’s kittens tumble over each other with a butterfly, and a cricket’s widow sings on for the one the cat ate. Small matters, full theatrical lighting."
+    ],
+    "asides": [
+      {
+        "title": "Not Enomoto",
+        "text": "He is often listed as Enomoto Kikaku. That is a slip: he first used his mother’s family name, Enoshita, and later chose Takarai for himself."
+      },
+      {
+        "title": "The Teika of fleas",
+        "text": "The flea-bite exchange is preserved in Kyorai’s notes on Bashō’s teaching, the Kyoraishō."
+      },
+      {
+        "title": "A plot he never joined",
+        "text": "Kabuki has him meeting one of the forty-seven ronin on the eve of their famous raid and trading verses. The scene is a later invention."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1661",
+        "kind": "life",
+        "text": "Born in Edo, son of a physician"
+      },
+      {
+        "year": "1673",
+        "kind": "work",
+        "text": "Joins Bashō’s circle as a boy"
+      },
+      {
+        "year": "1683",
+        "kind": "work",
+        "text": "Edits Minashiguri, with Bashō’s afterword",
+        "link": {
+          "url": "https://ja.wikipedia.org/wiki/%E8%99%9A%E6%A0%97",
+          "label": "A first anthology at twenty-two",
+          "lang": "ja"
+        }
+      },
+      {
+        "year": "1686",
+        "kind": "work",
+        "text": "Becomes a master"
+      },
+      {
+        "year": "1694",
+        "kind": "work",
+        "text": "Writes the account of Bashō’s last days; edits Kareobana"
+      },
+      {
+        "year": "1707",
+        "kind": "life",
+        "text": "Dies in Edo on 2 April"
+      },
+      {
+        "year": "1747",
+        "kind": "after",
+        "text": "His collected verse, Gogenshū, is printed"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Takarai_Kikaku",
+      "https://ja.wikipedia.org/wiki/%E5%AE%9D%E4%BA%95%E5%85%B6%E8%A7%92"
+    ]
+  },
+  {
+    "slug": "uejima-onitsura",
+    "author": "Uejima Onitsura",
+    "name": "Uejima Onitsura",
+    "jp": "上島鬼貫",
+    "life": "1661–1738",
+    "active": [
+      1673,
+      1738
+    ],
+    "headings": {
+      "cats": "Telling the time by a cat’s eyes",
+      "timeline": "From Itami to a prize in his name"
+    },
+    "images": [
+      {
+        "file": "Ueshima Onitsura.jpg",
+        "caption": "Uejima Onitsura, from an 18th-century portrait. Itami City.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Ueshima_Onitsura.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Ueshima_Onitsura.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Ueshima_Onitsura.jpg",
+        "w": 288,
+        "h": 400,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Ueshima_Onitsura.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "Unknown artist",
+        "credit": "Unknown artist",
+        "local": {
+          "base": "assets/img/3870b6ccb4ca227d",
+          "widths": [
+            288
+          ],
+          "w": 288,
+          "h": 400,
+          "lq": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAACwAQCdASoGAAgAA4BaJZgCdADze7UQAP6XmyVA6jyVDSMLM8WCcnVi/JQuTCQnk9cbyDSZPyOwhaKgAAA="
+        }
+      }
+    ],
+    "lifeText": [
+      {
+        "years": "1661–1685",
+        "text": "Onitsura was the third son of a prominent sake brewer in [Itami](https://en.wikipedia.org/wiki/Itami,_Hy%C5%8Dgo), near Osaka, and was writing haikai as a child. At thirteen he studied with Matsue Shigeyori, and later he joined the Danrin school of Nishiyama Sōin."
+      },
+      {
+        "years": "1685–1738",
+        "text": "At twenty-five he went to Osaka to study medicine, then served several domains as an accountant and steward. Through friends in Bashō’s circle he came to know Bashō himself. In 1718 he published *Hitorigoto*, *Talking to Myself*, with its famous line that outside sincerity there is no haikai, and people began to speak of “Bashō in the east, Onitsura in the west.” He died in Osaka in 1738."
+      }
+    ],
+    "poem": {
+      "jp": "行水の捨てどころなし虫の声",
+      "en": "Nowhere to throw out the bathwater: insects singing",
+      "note": "An autumn evening: wherever he might pour the bath, there are insects singing"
+    },
+    "cats": [
+      "Onitsura’s whole programme fits in one word, *makoto*, sincerity: say what is there, without ornament.",
+      "His cats are observed the same way. A tomcat in love who cannot sit still even in the sun; a spring day when the cat’s narrowed pupils say it is not yet past noon, the old trick of reading the hour from a cat’s eyes. No ornament, just what is there."
+    ],
+    "asides": [
+      {
+        "title": "Sake first",
+        "text": "His family were among the leading brewers of Itami, a town famous for sake."
+      },
+      {
+        "title": "East and west",
+        "text": "“Bashō in the east, Onitsura in the west”: the pairing put an Osaka poet level with the master."
+      },
+      {
+        "title": "An autumn day of his own",
+        "text": "The poet Kawahigashi Hekigotō made Onitsura-ki, the anniversary of his death, an autumn season word."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1661",
+        "kind": "life",
+        "text": "Born in Itami to a family of sake brewers"
+      },
+      {
+        "year": "1673",
+        "kind": "work",
+        "text": "Studies with Matsue Shigeyori"
+      },
+      {
+        "year": "1685",
+        "kind": "life",
+        "text": "Goes to Osaka to study medicine"
+      },
+      {
+        "year": "1718",
+        "kind": "work",
+        "text": "Publishes Hitorigoto: no haikai outside sincerity"
+      },
+      {
+        "year": "1738",
+        "kind": "life",
+        "text": "Dies in Osaka"
+      },
+      {
+        "year": "1991",
+        "kind": "after",
+        "text": "Itami founds the Onitsura Prize for haiku",
+        "link": {
+          "url": "https://ja.wikipedia.org/wiki/%E6%9F%BF%E8%A1%9B%E6%96%87%E5%BA%AB",
+          "label": "A haikai library in his home town",
+          "lang": "ja"
+        }
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uejima_Onitsura",
+      "https://ja.wikipedia.org/wiki/%E4%B8%8A%E5%B3%B6%E9%AC%BC%E8%B2%AB"
+    ]
+  },
+  {
+    "slug": "naito-joso",
+    "author": "Naitō Jōsō",
+    "name": "Naitō Jōsō",
+    "jp": "内藤丈草",
+    "life": "1662–1704",
+    "headings": {
+      "cats": "A wild cat under the winter moon",
+      "timeline": "From Inuyama to a hermit’s hut by Ōtsu"
+    },
+    "images": [
+      {
+        "file": "Naitō Jōsō.jpg",
+        "caption": "Naitō Jōsō, from an Edo-period portrait.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Nait%C5%8D_J%C5%8Ds%C5%8D.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/69/Nait%C5%8D_J%C5%8Ds%C5%8D.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Nait%C5%8D_J%C5%8Ds%C5%8D.jpg",
+        "w": 226,
+        "h": 213,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Nait%C5%8D_J%C5%8Ds%C5%8D.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "Unknown artist",
+        "credit": "Unknown artist",
+        "local": {
+          "base": "assets/img/87ac34119c8ae1a6",
+          "widths": [
+            226
+          ],
+          "w": 226,
+          "h": 213,
+          "lq": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoIAAcAA4BaJaQAAlo1BVOUAAD+9z2PyD3ZpTuaPhbv1l3qYq2WD6pGC3hkb2s6flUQAAAA"
+        }
+      }
+    ],
+    "lifeText": [
+      {
+        "years": "1662–1688",
+        "text": "Jōsō was born in Inuyama in Owari, the eldest son of a samurai serving the Naruse house, and entered service at fourteen with a master who also wrote haikai. In 1688, at twenty-six, he gave up the samurai life; English sources say his health was the reason."
+      },
+      {
+        "years": "1688–1704",
+        "text": "He met Bashō after the master came back from the north and became one of his Ten Disciples, with poems in *Sarumino* (1691). At Bashō’s deathbed in 1694 his was the verse the master singled out. He mourned Bashō for three years and lived as a recluse near Ōtsu until his death in 1704."
+      }
+    ],
+    "poem": {
+      "jp": "うづくまる薬缶の下のさむさ哉",
+      "en": "Crouching by the kettle of medicine: the cold",
+      "note": "Written at Bashō’s deathbed in 1694; the master singled it out"
+    },
+    "cats": [
+      "Jōsō is the most inward of Bashō’s students, a samurai turned recluse who wrote about weather, solitude and the occasional flea.",
+      "His cats keep the same company: a stray dashing out from under the eaves into winter moonlight, a cold night by the brazier that leaves both the cat and the poet’s paper robe singed. The stillness of a recluse, with the odd burn mark."
+    ],
+    "asides": [
+      {
+        "title": "A flea’s way out",
+        "text": "In Sarumino: <span lang=\"ja\">隙明や蚤の出て行耳の穴</span>, “Free at last: a flea makes its way out through my ear.”"
+      },
+      {
+        "title": "Three years in mourning",
+        "text": "When Bashō died, Jōsō mourned him for three full years."
+      },
+      {
+        "title": "One of the Ten",
+        "text": "He is counted among the Shōmon Jittetsu, Bashō’s ten great disciples."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1662",
+        "kind": "life",
+        "text": "Born in Inuyama, Owari Province"
+      },
+      {
+        "year": "1675",
+        "kind": "life",
+        "text": "Enters service at fourteen"
+      },
+      {
+        "year": "1688",
+        "kind": "life",
+        "text": "Leaves the samurai life"
+      },
+      {
+        "year": "1691",
+        "kind": "work",
+        "text": "His poems appear in Sarumino"
+      },
+      {
+        "year": "1694",
+        "kind": "work",
+        "text": "Writes the kettle poem at Bashō’s deathbed"
+      },
+      {
+        "year": "1704",
+        "kind": "life",
+        "text": "Dies near Ōtsu on 29 March"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nait%C5%8D_J%C5%8Ds%C5%8D",
+      "https://ja.wikipedia.org/wiki/%E5%86%85%E8%97%A4%E4%B8%88%E8%8D%89"
+    ]
+  },
+  {
+    "slug": "kono-riyu",
+    "author": "Kōno Riyū",
+    "name": "Kōno Riyū",
+    "jp": "河野李由",
+    "life": "1662–1705",
+    "headings": {
+      "cats": "Kōno Riyū and cats",
+      "timeline": "A temple priest in Bashō’s circle"
+    },
+    "images": [],
+    "lifeText": [
+      {
+        "years": "1662–1705",
+        "text": "Kōno Riyū was the fourteenth head priest of Meishō-ji, a Pure Land temple near Hikone, from a family claiming descent from the Kōno warriors of Iyo. In 1691, on the pretext of temple business, he went to see Bashō at [Mukai Kyorai](#/poet/mukai-kyorai)’s cottage in Saga, where Bashō was writing his *Saga Diary*, and became his pupil. With [Morikawa Kyoriku](#/poet/morikawa-kyoriku) he compiled several anthologies in 1702. He died in 1705."
+      }
+    ],
+    "cats": [
+      "His two cat poems mix the old and the fashionable: cats in love at the crumbling Fuwa barrier house, a ruin famous in classical poetry, and a cat’s paw done up Edo style in summer clothes."
+    ],
+    "asides": [
+      {
+        "title": "The hat mound",
+        "text": "After Bashō died, Riyū was given his teacher’s worn bamboo hat and buried it in the temple grounds as a memorial mound."
+      },
+      {
+        "title": "Four plums",
+        "text": "He called himself Shibairo, “the four-plum hut”, after the four plum trees in the temple garden."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1662",
+        "kind": "life",
+        "text": "Born in Ōmi"
+      },
+      {
+        "year": "1691",
+        "kind": "work",
+        "text": "Visits Bashō at Rakushisha and joins his school"
+      },
+      {
+        "year": "1702",
+        "kind": "work",
+        "text": "Compiles Infutagi and Uda no Hōshi with Kyoriku"
+      },
+      {
+        "year": "1705",
+        "kind": "life",
+        "text": "Dies on 11 August"
+      }
+    ],
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E6%B2%B3%E9%87%8E%E6%9D%8E%E7%94%B1"
+    ]
+  },
+  {
+    "slug": "kagami-shiko",
+    "author": "Kagami Shikō",
+    "name": "Kagami Shikō",
+    "jp": "各務支考",
+    "life": "1665–1731",
+    "headings": {
+      "cats": "Kagami Shikō and cats",
+      "timeline": "From temple boy to his own funeral"
+    },
+    "images": [
+      {
+        "file": "NDL-DC 1311729-Watanabe Kazan-支考肖像真蹟-crd.jpg",
+        "caption": "Kagami Shikō, portrait by Watanabe Kazan, from the album Azuma Nishiki-e. National Diet Library.",
+        "credit": "Watanabe Kazan",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/NDL-DC_1311729-Watanabe_Kazan-%E6%94%AF%E8%80%83%E8%82%96%E5%83%8F%E7%9C%9F%E8%B9%9F-crd.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/NDL-DC_1311729-Watanabe_Kazan-%E6%94%AF%E8%80%83%E8%82%96%E5%83%8F%E7%9C%9F%E8%B9%9F-crd.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:NDL-DC_1311729-Watanabe_Kazan-%E6%94%AF%E8%80%83%E8%82%96%E5%83%8F%E7%9C%9F%E8%B9%9F-crd.jpg",
+        "w": 2935,
+        "h": 4190,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:NDL-DC_1311729-Watanabe_Kazan-%E6%94%AF%E8%80%83%E8%82%96%E5%83%8F%E7%9C%9F%E8%B9%9F-crd.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "Watanabe Kazan",
+        "local": {
+          "base": "assets/img/2c84f037b894a2b7",
+          "widths": [
+            480,
+            960,
+            1400
+          ],
+          "w": 1920,
+          "h": 2741,
+          "lq": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADQAQCdASoGAAgAA4BaJaACdAD5+H5AAAD+tQJDvV4MhZ44Wnr7kbfRzbKBPNAA"
+        }
+      }
+    ],
+    "lifeText": [
+      {
+        "years": "1665–1694",
+        "text": "Kagami Shikō was born in Mino, lost his father young and was placed in a Zen temple, which he left at about nineteen. He met Bashō in Ōmi in 1690, followed him to Edo, and in 1694 travelled with him from Iga to Osaka, where he nursed the dying master and took down his will."
+      },
+      {
+        "years": "1694–1731",
+        "text": "After Bashō’s death he travelled endlessly, collecting his teacher’s last poems and holding memorial gatherings, and built the Mino school, a line of Bashō’s followers that still exists today. A sharp theorist with a reputation for self-interest, he even staged his own death in 1711 and went on publishing under new names. He died in Mino in 1731."
+      }
+    ],
+    "cats": [
+      "Shikō’s cats in love are the theorist’s jokes: a cat grown bored with a lap of fine silk, and the observation that a tomcat has no wits to turn himself into a handsome young man, as a proper shape-shifting fox would."
+    ],
+    "asides": [
+      {
+        "title": "A rehearsed funeral",
+        "text": "In 1711 he announced his own death, held the rites, and then carried on as his own “late teacher” under new names."
+      },
+      {
+        "title": "Bashō’s will",
+        "text": "At Bashō’s deathbed in Osaka in 1694 it was Shikō who wrote out the master’s will."
+      },
+      {
+        "title": "Chiyo’s publicist",
+        "text": "In 1719 he visited the young [Kaga no Chiyo-ni](#/poet/kaga-no-chiyo-ni) and spread her fame as a born master."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1665",
+        "kind": "life",
+        "text": "Born in Mino"
+      },
+      {
+        "year": "1690",
+        "kind": "work",
+        "text": "Meets Bashō in Ōmi"
+      },
+      {
+        "year": "1692",
+        "kind": "work",
+        "text": "Kuzu no Matsubara, his first book on poetics"
+      },
+      {
+        "year": "1694",
+        "kind": "life",
+        "text": "With Bashō on his last journey; writes out his will"
+      },
+      {
+        "year": "1711",
+        "kind": "life",
+        "text": "Stages his own death"
+      },
+      {
+        "year": "1731",
+        "kind": "life",
+        "text": "Dies in Mino on 14 March"
+      }
+    ],
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E5%90%84%E5%8B%99%E6%94%AF%E8%80%83",
+      "https://en.wikipedia.org/wiki/Kagami_Shik%C5%8D"
+    ]
+  },
+  {
+    "slug": "naoe-mokudo",
+    "author": "Naoe Mokudō",
+    "name": "Naoe Mokudō",
+    "jp": "直江木導",
+    "life": "1666–1723",
+    "headings": {
+      "cats": "Naoe Mokudō and cats",
+      "timeline": "A samurai with the best cherry in Hikone"
+    },
+    "images": [],
+    "lifeText": [
+      {
+        "years": "1666–1723",
+        "text": "Naoe Mokudō was a samurai of the Hikone domain, born into the Uematsu family and adopted by the Naoe. He joined Bashō in the master’s last years, around 1692 to 1694, and wrote that he spent thirty years with [Morikawa Kyoriku](#/poet/morikawa-kyoriku) drinking from Bashō’s stream. Kyoriku recorded that Bashō called him “a rare and remarkable talent”. His collection *Mizu no Oto*, *The Sound of Water*, went to the printer a month before he died."
+      }
+    ],
+    "cats": [
+      "Mokudō wrote more cats in love than most of Bashō’s pupils, and each one is a different joke: a rough tongue offered as a love gift, a reputation fit for a shamisen skin, a she-cat who must be a courtesan reborn, eyes glinting like the jealous Lady Aoi of the Genji tale."
+    ],
+    "asides": [
+      {
+        "title": "A model for later poets",
+        "text": "Bashō praised his poem about water running through the spring barley as a model of plain description for generations to come; it gave his collection its title."
+      },
+      {
+        "title": "The garden cherry",
+        "text": "A later commentary says his house had the earliest-blooming cherry in the domain, with a viewing party every spring."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1666",
+        "kind": "life",
+        "text": "Born in Hikone on 1 October"
+      },
+      {
+        "year": "c. 1693",
+        "kind": "work",
+        "text": "Joins Bashō’s school"
+      },
+      {
+        "year": "1723",
+        "kind": "work",
+        "text": "Sends Mizu no Oto to the printer"
+      },
+      {
+        "year": "1723",
+        "kind": "life",
+        "text": "Dies on 23 July"
+      }
+    ],
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E7%9B%B4%E6%B1%9F%E6%9C%A8%E5%B0%8E"
+    ]
+  },
+  {
+    "slug": "yokoi-yayu",
+    "author": "Yokoi Yayū",
+    "name": "Yokoi Yayū",
+    "jp": "横井也有",
+    "life": "1702–1783",
+    "headings": {
+      "cats": "Yokoi Yayū and cats",
+      "timeline": "From retainer to retired wit"
+    },
+    "images": [
+      {
+        "file": "Yokoi Yayu.jpg",
+        "caption": "Yokoi Yayū, as reproduced in a 1939 collection of portraits of Japanese writers.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Yokoi_Yayu.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Yokoi_Yayu.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Yokoi_Yayu.jpg",
+        "w": 1499,
+        "h": 1491,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Yokoi_Yayu.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "Hannah",
+        "local": {
+          "base": "assets/img/224721df879cd8a7",
+          "widths": [
+            480,
+            960,
+            1400
+          ],
+          "w": 1499,
+          "h": 1491,
+          "lq": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoIAAgAA4BaJYgCdAELPjVUAAD+7jUU4sYx5XZf4NJaVNkcedNhuZXvnHV/5ZnCvTVtAAAA"
+        }
+      }
+    ],
+    "lifeText": [
+      {
+        "years": "1702–1754",
+        "text": "Yokoi Yayū was the eldest son of a senior retainer of the Owari domain and inherited the post at twenty-six, rising to high office in Nagoya. He was famous for doing everything: haikai, prose, martial arts, the lute ballads of the Heike, nō chanting, painting, Chinese verse and comic poetry. He learned haikai from followers of [Kagami Shikō](#/poet/kagami-shiko)."
+      },
+      {
+        "years": "1754–1783",
+        "text": "At fifty-three he retired on grounds of ill health to a hut in Maezu, now central Nagoya, and spent nearly thirty years writing for pleasure. His haikai prose, collected as *Uzura-goromo*, *The Quail’s Robe*, was published only after his death, by the Edo writer Ōta Nanpo, who had come across a single piece and spent years hunting for the rest."
+      }
+    ],
+    "cats": [
+      "Yayū’s cats are drawn with the same light hand as his prose: the shadow of a cat scratching its ear under plum-scented air, and a cat sleeping off a grudge by the smoke hole, as if its feelings were going up the chimney."
+    ],
+    "asides": [
+      {
+        "title": "The ghost that was pampas grass",
+        "text": "The proverb “the ghost turned out to be withered pampas grass” is a smoothed-down version of one of his haiku, recorded in an 1816 book of eccentric poets."
+      },
+      {
+        "title": "Found by accident",
+        "text": "Ōta Nanpo read one of Yayū’s pieces in a temple, copied it out because it was too good to leave, and later published the whole collection."
+      },
+      {
+        "title": "Ten rules for health",
+        "text": "A set of ten health maxims is attributed to him, among them less meat, more vegetables; less riding, more walking; less anger, more laughter."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1702",
+        "kind": "life",
+        "text": "Born to a retainer family of the Owari domain"
+      },
+      {
+        "year": "1727",
+        "kind": "life",
+        "text": "Inherits the family headship"
+      },
+      {
+        "year": "1748",
+        "kind": "life",
+        "text": "Also made commissioner of temples and shrines"
+      },
+      {
+        "year": "1754",
+        "kind": "life",
+        "text": "Retires to his hut at Maezu"
+      },
+      {
+        "year": "1783",
+        "kind": "life",
+        "text": "Dies aged 82"
+      },
+      {
+        "year": "1787",
+        "kind": "after",
+        "text": "Ōta Nanpo begins publishing The Quail’s Robe"
+      }
+    ],
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E6%A8%AA%E4%BA%95%E4%B9%9F%E6%9C%89",
+      "https://en.wikipedia.org/wiki/Yokoi_Yay%C5%AB"
+    ]
+  },
+  {
+    "slug": "kaga-no-chiyo-ni",
+    "author": "Kaga no Chiyo-ni",
+    "name": "Kaga no Chiyo-ni",
+    "jp": "加賀千代女",
+    "life": "1703–1775",
+    "active": [
+      1714,
+      1775
+    ],
+    "headings": {
+      "cats": "Lost in the snow for love",
+      "timeline": "From scroll mounter’s daughter to nun"
+    },
+    "images": [
+      {
+        "file": "Dichteres Kaga no Chiyo-Rijksmuseum RP-P-1982-95.jpeg",
+        "caption": "Ogata Gekkō, The poet Kaga no Chiyo, c. 1887–1896. Rijksmuseum, Amsterdam.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Dichteres_Kaga_no_Chiyo-Rijksmuseum_RP-P-1982-95.jpeg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/73/Dichteres_Kaga_no_Chiyo-Rijksmuseum_RP-P-1982-95.jpeg",
+        "page": "https://commons.wikimedia.org/wiki/File:Dichteres_Kaga_no_Chiyo-Rijksmuseum_RP-P-1982-95.jpeg",
+        "w": 1772,
+        "h": 2500,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Dichteres_Kaga_no_Chiyo-Rijksmuseum_RP-P-1982-95.jpeg",
+        "rights_status": "public-domain",
+        "image_credit": "Ogata GekkôOgata Gekkô died 1920; Takekawa Risaburô",
+        "credit": "Ogata Gekkō",
+        "local": {
+          "base": "assets/img/442d003c5e75b146",
+          "widths": [
+            480,
+            960,
+            1400
+          ],
+          "w": 1772,
+          "h": 2500,
+          "lq": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoGAAgAA4BaJQBOgB6RY6HCAAD+4ASEffWevg+wPO7+wchR+ThB8mO3VMAAAA=="
+        }
+      },
+      {
+        "file": "Kaga no Chiyojo LCCN2008660156.jpg",
+        "caption": "Keisai Eisen, Kaga no Chiyojo, 1844. Library of Congress.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Kaga_no_Chiyojo_LCCN2008660156.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/17/Kaga_no_Chiyojo_LCCN2008660156.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Kaga_no_Chiyojo_LCCN2008660156.jpg",
+        "w": 3738,
+        "h": 10972,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Kaga_no_Chiyojo_LCCN2008660156.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "Ikeda, Eisen, 1790-1848, artist",
+        "credit": "Keisai Eisen",
+        "local": {
+          "base": "assets/img/3a62f8acf0cd7141",
+          "widths": [
+            480,
+            960,
+            1400
+          ],
+          "w": 1920,
+          "h": 5636,
+          "lq": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAACwAQCdASoDAAgAA4BaJQBOgB6I2wQAAP49ufCcZo+ilFBxaRD6DAqwAAA="
+        }
+      },
+      {
+        "file": "NDL-DC 1304210-Utagawa Kunisada-古今名婦伝 加賀の千代-安政6-crd.jpg",
+        "caption": "Utagawa Kunisada, Kaga no Chiyo, from Famous Women Past and Present, 1859. National Diet Library.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/NDL-DC_1304210-Utagawa_Kunisada-%E5%8F%A4%E4%BB%8A%E5%90%8D%E5%A9%A6%E4%BC%9D_%E5%8A%A0%E8%B3%80%E3%81%AE%E5%8D%83%E4%BB%A3-%E5%AE%89%E6%94%BF6-crd.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/44/NDL-DC_1304210-Utagawa_Kunisada-%E5%8F%A4%E4%BB%8A%E5%90%8D%E5%A9%A6%E4%BC%9D_%E5%8A%A0%E8%B3%80%E3%81%AE%E5%8D%83%E4%BB%A3-%E5%AE%89%E6%94%BF6-crd.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:NDL-DC_1304210-Utagawa_Kunisada-%E5%8F%A4%E4%BB%8A%E5%90%8D%E5%A9%A6%E4%BC%9D_%E5%8A%A0%E8%B3%80%E3%81%AE%E5%8D%83%E4%BB%A3-%E5%AE%89%E6%94%BF6-crd.jpg",
+        "w": 3276,
+        "h": 4779,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:NDL-DC_1304210-Utagawa_Kunisada-%E5%8F%A4%E4%BB%8A%E5%90%8D%E5%A9%A6%E4%BC%9D_%E5%8A%A0%E8%B3%80%E3%81%AE%E5%8D%83%E4%BB%A3-%E5%AE%89%E6%94%BF6-crd.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "Utagawa Kunisada",
+        "local": {
+          "base": "assets/img/f82f69f616f04a97",
+          "widths": [
+            480,
+            960,
+            1400
+          ],
+          "w": 1920,
+          "h": 2801,
+          "lq": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoFAAgAA4BaJZACdAD0uFunoAD+s3nrEA2P1rla4XWXh2+zC02HJqJjtmDKecAA"
+        }
+      },
+      {
+        "file": "Caga no Chiyo standing beside a well.jpg",
+        "caption": "Utagawa Kuniyoshi, Chiyo of Kaga by the well, with the morning glories, c. 1840.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Caga_no_Chiyo_standing_beside_a_well.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/66/Caga_no_Chiyo_standing_beside_a_well.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Caga_no_Chiyo_standing_beside_a_well.jpg",
+        "w": 1154,
+        "h": 3420,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Caga_no_Chiyo_standing_beside_a_well.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "Utagawa Kuniyoshi",
+        "local": {
+          "base": "assets/img/1dafbe71f20248c5",
+          "widths": [
+            480,
+            960,
+            1154
+          ],
+          "w": 1154,
+          "h": 3420,
+          "lq": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoDAAgAA4BaJagCdAEPDAGeAAD+4AXTDJW4Fm7fwkVtnm3kbfVh52rY+uwAAA=="
+        }
+      }
+    ],
+    "lifeText": [
+      {
+        "years": "1703–1720",
+        "text": "Chiyo was born in Matto, in Kaga Province, the daughter of a scroll mounter, and was writing haikai as a child. At about seventeen she went to see Kagami Shikō, one of Bashō’s disciples, who was passing through. He asked for a poem on the cuckoo, she kept composing all night until one satisfied him, and her name spread across Japan."
+      },
+      {
+        "years": "1720–1754",
+        "text": "Whether she married is disputed. The traditional story gives her a husband in Kanazawa who died young, but Japanese scholars find no firm evidence for him, or for the wedding poem usually quoted as proof. What is certain is that she went on writing, in Matto, for the rest of her life."
+      },
+      {
+        "years": "1754–1775",
+        "text": "In 1754 she shaved her head and became a nun under the name Soen. Ten years later her domain chose her to prepare its gifts for a Korean embassy: twenty-one works on her own haiku. In her seventies she wrote the preface to an anthology edited by Buson. She died in 1775, leaving some 1,700 poems."
+      }
+    ],
+    "poem": {
+      "jp": "朝顔に釣瓶とられてもらひ水",
+      "en": "Morning glory: the well bucket taken by its vine, I go and borrow water",
+      "note": "She later revised the opening to “Asagao ya”, the version Kanazawa still prefers"
+    },
+    "cats": [
+      "Her famous poem is about not disturbing a living thing: rather than tear the vine off the bucket, she walks to the neighbours for water.",
+      "Her cats get the same courtesy. One pushes through snowdrifts and loses his way for love; in another poem the parting comes not with a scene but with silence, when the crying simply stops."
+    ],
+    "asides": [
+      {
+        "title": "Not her poem",
+        "text": "“Waking, sleeping, how wide the mosquito net is” is widely quoted as Chiyo’s, but it was written before her, by a courtesan called Ukihashi."
+      },
+      {
+        "title": "Shiki was not impressed",
+        "text": "Masaoka Shiki called the morning-glory poem too vulgar to count as haiku. D. T. Suzuki thought it showed how deeply she had been struck by the flower."
+      },
+      {
+        "title": "A town in flower",
+        "text": "Her home town, now Hakusan, made the morning glory its city flower and holds a morning-glory festival in her name."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1703",
+        "kind": "life",
+        "text": "Born in Matto, daughter of a scroll mounter"
+      },
+      {
+        "year": "1714",
+        "kind": "work",
+        "text": "Begins studying haikai"
+      },
+      {
+        "year": "c. 1720",
+        "kind": "work",
+        "text": "Passes Kagami Shikō’s all-night test and becomes famous"
+      },
+      {
+        "year": "1754",
+        "kind": "life",
+        "text": "Becomes a Buddhist nun, Soen"
+      },
+      {
+        "year": "1764",
+        "kind": "work",
+        "text": "Prepares her domain’s gifts for the Korean embassy"
+      },
+      {
+        "year": "1774",
+        "kind": "work",
+        "text": "Writes a preface for Buson’s anthology Tamamoshū"
+      },
+      {
+        "year": "1775",
+        "kind": "life",
+        "text": "Dies on 2 October",
+        "link": {
+          "url": "https://en.wikipedia.org/wiki/Hakusan,_Ishikawa",
+          "label": "Her town, now Hakusan"
+        }
+      },
+      {
+        "year": "2003",
+        "kind": "after",
+        "text": "Stamps mark her 300th birthday"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fukuda_Chiyo-ni",
+      "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%B3%80%E5%8D%83%E4%BB%A3%E5%A5%B3"
+    ]
+  },
+  {
+    "slug": "tan-taigi",
+    "author": "Tan Taigi",
+    "name": "Tan Taigi",
+    "jp": "炭太祇",
+    "life": "1709–1771",
+    "headings": {
+      "cats": "Yowling on the roof, then silence",
+      "timeline": "Edo, the north, then the pleasure quarter"
+    },
+    "images": [],
+    "lifeText": [
+      {
+        "years": "1709–1751",
+        "text": "Taigi was born in Edo and learned haikai in the city’s Edo-za circle, with friends in the theatre and the pleasure quarters. After travels in the north he moved to Kyoto in 1751 and visited Kyushu the following year."
+      },
+      {
+        "years": "1751–1771",
+        "text": "From 1754 he lived in Kyoto’s [Shimabara](https://en.wikipedia.org/wiki/Shimabara,_Kyoto) pleasure quarter under the patronage of the house of Kikyōya. There he kept a hermitage, the Fuyaan, where he enshrined Bashō and taught the courtesans haikai and handwriting. In the 1760s he joined Buson’s poetry circle, and the two led the revival of Bashō’s style. He died in Shimabara in 1771; his *Selected Poems* were published for the first anniversary of his death."
+      }
+    ],
+    "poem": {
+      "jp": "初恋や燈籠によする顔と顔",
+      "en": "First love: two faces drawn close at the lantern",
+      "note": "The lanterns of Bon. In Shimabara he is credited with bringing the lantern custom back"
+    },
+    "cats": [
+      "Taigi spent seventeen years in Shimabara teaching courtesans to write, and few poets watched courtship as closely.",
+      "The season word for cats in love suited him perfectly: the yowling on the roof, and then the sudden silence of the room."
+    ],
+    "asides": [
+      {
+        "title": "Tan, not Sumi",
+        "text": "The first character of his name, <span lang=\"ja\">炭</span>, means charcoal and can be read “sumi”, but he is Tan Taigi."
+      },
+      {
+        "title": "Lanterns back on",
+        "text": "He is credited with reviving Shimabara’s autumn custom of hanging lanterns through the quarter."
+      },
+      {
+        "title": "His students, by name",
+        "text": "The courtesans whose verses appear in his New Year collections can be matched to real women in the quarter’s guidebook."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1709",
+        "kind": "life",
+        "text": "Born in Edo"
+      },
+      {
+        "year": "1751",
+        "kind": "life",
+        "text": "Moves to Kyoto after travels in the north"
+      },
+      {
+        "year": "1752",
+        "kind": "life",
+        "text": "Visits Kyushu"
+      },
+      {
+        "year": "1754",
+        "kind": "life",
+        "text": "Settles in Shimabara and opens the Fuyaan",
+        "link": {
+          "url": "https://en.wikipedia.org/wiki/Shimabara,_Kyoto",
+          "label": "Kyoto’s old pleasure quarter"
+        }
+      },
+      {
+        "year": "1756",
+        "kind": "life",
+        "text": "A last visit to old friends in Edo"
+      },
+      {
+        "year": "1766",
+        "kind": "work",
+        "text": "Joins Buson’s new poetry circle"
+      },
+      {
+        "year": "1771",
+        "kind": "life",
+        "text": "Dies in Shimabara on 17 September"
+      },
+      {
+        "year": "1772",
+        "kind": "after",
+        "text": "Taigi Kusen, his Selected Poems, published"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tan_Taigi",
+      "https://ja.wikipedia.org/wiki/%E7%82%AD%E5%A4%AA%E7%A5%87"
+    ]
+  },
+  {
+    "slug": "yosa-buson",
+    "author": "Yosa Buson",
+    "name": "Yosa Buson",
+    "jp": "与謝蕪村",
+    "life": "1716–1784",
+    "active": [
+      1736,
+      1784
+    ],
+    "headings": {
+      "cats": "A silver cat, a golden butterfly",
+      "timeline": "Forgotten as a poet, found again by Shiki"
+    },
+    "images": [
+      {
+        "file": "Yosa Buson02.jpg",
+        "caption": "Portrait of Buson by his student Matsumura Goshun.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Yosa_Buson02.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Yosa_Buson02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Yosa_Buson02.jpg",
+        "w": 968,
+        "h": 1315,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Yosa_Buson02.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "Hannah",
+        "credit": "Matsumura Goshun",
+        "local": {
+          "base": "assets/img/00ed5597c5597791",
+          "widths": [
+            480,
+            960,
+            968
+          ],
+          "w": 968,
+          "h": 1315,
+          "lq": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAACwAQCdASoGAAgAA4BaJYgCdADzMDUQAP7wicpFF0OYPxodIE37IIy6CrOWZwr01bQAAA=="
+        }
+      },
+      {
+        "file": "Yosa Buson - Sea in Spring - 2015.79.129 - Minneapolis Institute of Art.jpg",
+        "caption": "Yosa Buson, Sea in Spring. Minneapolis Institute of Art.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Yosa_Buson_-_Sea_in_Spring_-_2015.79.129_-_Minneapolis_Institute_of_Art.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/99/Yosa_Buson_-_Sea_in_Spring_-_2015.79.129_-_Minneapolis_Institute_of_Art.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Yosa_Buson_-_Sea_in_Spring_-_2015.79.129_-_Minneapolis_Institute_of_Art.jpg",
+        "w": 4693,
+        "h": 5343,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Yosa_Buson_-_Sea_in_Spring_-_2015.79.129_-_Minneapolis_Institute_of_Art.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "Yosa Buson",
+        "local": {
+          "base": "assets/img/4f068d60d5be790d",
+          "widths": [
+            480,
+            960,
+            1400
+          ],
+          "w": 1920,
+          "h": 2186,
+          "lq": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADQAQCdASoHAAgAA4BaJQBOgBupWbsrwAD+sB2E/tEm1uerBFae2jowmkX0m7AwAAA="
+        }
+      },
+      {
+        "file": "Yosa Buson - Kite and two crows - 2013.31.62 - Minneapolis Institute of Art.jpg",
+        "caption": "Yosa Buson, Kite and Two Crows. Minneapolis Institute of Art.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Yosa_Buson_-_Kite_and_two_crows_-_2013.31.62_-_Minneapolis_Institute_of_Art.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Yosa_Buson_-_Kite_and_two_crows_-_2013.31.62_-_Minneapolis_Institute_of_Art.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Yosa_Buson_-_Kite_and_two_crows_-_2013.31.62_-_Minneapolis_Institute_of_Art.jpg",
+        "w": 4385,
+        "h": 10431,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Yosa_Buson_-_Kite_and_two_crows_-_2013.31.62_-_Minneapolis_Institute_of_Art.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "Yosa Buson",
+        "local": {
+          "base": "assets/img/811bd4fe5d527cf4",
+          "widths": [
+            480,
+            960,
+            1400
+          ],
+          "w": 1920,
+          "h": 4567,
+          "lq": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAACwAQCdASoDAAgAA4BaJYgCdAD0K+IAAPjGOi5lCCnhuSEPjyzOFdfQZbbBAAAA"
+        }
+      }
+    ],
+    "lifeText": [
+      {
+        "years": "1716–1742",
+        "text": "Buson was born Taniguchi in Kema, a village outside Osaka, and rarely spoke about his childhood; the usual story makes him the son of the village head and a woman in service there. Around twenty he went to Edo and studied haikai with Hayano Hajin at his school, the [Yahantei](https://ja.wikipedia.org/wiki/%E5%A4%9C%E5%8D%8A%E4%BA%AD), the Midnight Pavilion."
+      },
+      {
+        "years": "1742–1757",
+        "text": "After Hajin’s death in 1742 he spent years on the road, partly in Bashō’s footsteps through the north, and first signed himself Buson in 1744. In his early forties he settled in Kyoto, taking the name Yosa from his mother’s home region."
+      },
+      {
+        "years": "1757–1784",
+        "text": "Painting paid the bills, and he became one of the great literati painters of his century. He married at about forty-five and had a daughter, Kuno. In 1770 he took over his teacher’s name and school as Yahantei II. He died in Kyoto in 1784, and a century later Masaoka Shiki championed him as the poet who painted in words."
+      }
+    ],
+    "poem": {
+      "jp": "春の海終日のたりのたりかな",
+      "en": "The sea in spring: all day long it rises and falls, rises and falls",
+      "note": "The doubled “notari notari” is the slow swell of the sea itself"
+    },
+    "cats": [
+      "Buson wrote like the painter he was, and Shiki prized exactly that: a Buson poem is a picture you could hang.",
+      "His cats come out the same way, as compositions: peonies with a silver cat and a golden butterfly, a cat chewing a moonflower with its mind elsewhere, a cat calling for its mate in an old post town of two or three houses, and no mate coming."
+    ],
+    "asides": [
+      {
+        "title": "A painter by trade",
+        "text": "In his lifetime his paintings were far better received than his poems, and they, not the poems, were his living."
+      },
+      {
+        "title": "A scroll of monsters",
+        "text": "Between 1754 and 1757 he painted the Buson Yōkai Emaki, a handscroll of ghosts and goblins."
+      },
+      {
+        "title": "Rescued by Shiki",
+        "text": "Shiki’s essay The Haiku Poet Buson (1896–97) made the case that Buson was Bashō’s equal."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1716",
+        "kind": "life",
+        "text": "Born in Kema, near Osaka"
+      },
+      {
+        "year": "c. 1736",
+        "kind": "work",
+        "text": "Goes to Edo and studies with Hayano Hajin"
+      },
+      {
+        "year": "1742",
+        "kind": "life",
+        "text": "Hajin dies; years of travel begin"
+      },
+      {
+        "year": "1744",
+        "kind": "work",
+        "text": "First publishes under the name Buson"
+      },
+      {
+        "year": "1754",
+        "kind": "work",
+        "text": "Begins his scroll of ghosts and goblins",
+        "link": {
+          "url": "https://en.wikipedia.org/wiki/Buson_y%C5%8Dkai_emaki",
+          "label": "Goblins, in a painter’s hand"
+        }
+      },
+      {
+        "year": "1757",
+        "kind": "life",
+        "text": "Settles in Kyoto"
+      },
+      {
+        "year": "1770",
+        "kind": "work",
+        "text": "Becomes Yahantei II, heir to his teacher’s school",
+        "link": {
+          "url": "https://ja.wikipedia.org/wiki/%E5%A4%9C%E5%8D%8A%E4%BA%AD",
+          "label": "The Midnight Pavilion, inherited",
+          "lang": "ja"
+        }
+      },
+      {
+        "year": "1784",
+        "kind": "life",
+        "text": "Dies in Kyoto on 17 January"
+      },
+      {
+        "year": "1896",
+        "kind": "after",
+        "text": "Shiki’s essay on Buson revives his fame as a poet"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yosa_Buson",
+      "https://ja.wikipedia.org/wiki/%E4%B8%8E%E8%AC%9D%E8%95%AA%E6%9D%91"
+    ]
+  },
+  {
+    "slug": "tachibana-hokushi",
+    "author": "Tachibana Hokushi",
+    "name": "Tachibana Hokushi",
+    "jp": "立花北枝",
+    "life": "?–1718",
+    "headings": {
+      "cats": "Tachibana Hokushi and cats",
+      "timeline": "The sword polisher who walked with Bashō"
+    },
+    "images": [],
+    "lifeText": [
+      {
+        "years": "?–1689",
+        "text": "Tachibana Hokushi was born in Komatsu in Kaga and worked as a sword polisher in Kanazawa with his elder brother Bokudō. Both brothers appear in haikai anthologies from 1680 onward, first in the Danrin manner."
+      },
+      {
+        "years": "1689–1718",
+        "text": "When Bashō reached Kanazawa on the journey of *Oku no Hosomichi* in 1689, the brothers became his pupils, and Hokushi walked with him for twenty-five days as far as Matsuoka in Echizen. He wrote down what Bashō taught along the way, and became the senior figure of the Bashō school in the Hokuriku, though without much appetite for running it. He died in Kanazawa in 1718."
+      }
+    ],
+    "cats": [
+      "His cats are northern and nocturnal: a cat’s ears pricked late into a night of winter wind, and a fish-weir keeper wondering whether the cat-eating kite is really the filthy one."
+    ],
+    "asides": [
+      {
+        "title": "Better than the master’s draft",
+        "text": "Bashō once showed him a poem ending “autumn mountain”; Hokushi said the word sat too heavily and narrowed the view. Bashō went back to “autumn wind” and praised him for it."
+      },
+      {
+        "title": "Burned out, unbowed",
+        "text": "When a fire in Kanazawa destroyed his house in 1690 he wrote that it had burned, but the blossoms had finished falling first. Bashō’s circle was delighted."
+      },
+      {
+        "title": "A farewell fan",
+        "text": "Parting at Matsuoka, Bashō gave him a poem about writing on a fan and tearing it in two."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1680",
+        "kind": "work",
+        "text": "First appears in print, with his brother Bokudō"
+      },
+      {
+        "year": "1689",
+        "kind": "life",
+        "text": "Joins Bashō in Kanazawa and walks with him for 25 days"
+      },
+      {
+        "year": "1691",
+        "kind": "work",
+        "text": "Completes the Hokuriku anthology Utatsu-shū"
+      },
+      {
+        "year": "1718",
+        "kind": "life",
+        "text": "Dies in Kanazawa on 10 June"
+      },
+      {
+        "year": "1989",
+        "kind": "after",
+        "text": "A statue of his parting from Bashō is set up at Tenryū-ji, Matsuoka"
+      }
+    ],
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E7%AB%8B%E8%8A%B1%E5%8C%97%E6%9E%9D"
+    ]
+  },
+  {
+    "slug": "miyake-shozan",
+    "author": "Miyake Shōzan",
+    "name": "Miyake Shōzan",
+    "jp": "三宅嘯山",
+    "life": "1718–1801",
+    "headings": {
+      "cats": "Miyake Shōzan and cats",
+      "timeline": "A pawnbroker of letters"
+    },
+    "images": [],
+    "lifeText": [
+      {
+        "years": "1718–1801",
+        "text": "Miyake Shōzan ran a pawnshop in Kyoto and lectured at the Ninna-ji and Shōren-in temples, a scholar who also happened to be a senior haikai master. He edited classical texts, translated Chinese vernacular novels, and in 1763 argued in *Haikai Kosen* for a return to the poetry of Bashō’s generation, which made his name. He wrote linked verse with [Tan Taigi](#/poet/tan-taigi) and knew Buson. He was remembered as upright and of few words, and died in 1801 at eighty-four."
+      }
+    ],
+    "cats": [
+      "Shōzan’s two cat poems are the work of a reserved man irritated by noise: cats in love chasing over the roofs as if across the river of the Dōjōji legend, and a plain complaint that what he cannot stand is how little they care."
+    ],
+    "asides": [
+      {
+        "title": "Novels from China",
+        "text": "Besides haikai he published Japanese versions of Chinese vernacular fiction, including a life of the mad monk Jigong."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1718",
+        "kind": "life",
+        "text": "Born in Kyoto"
+      },
+      {
+        "year": "c. 1755",
+        "kind": "work",
+        "text": "Established as a haikai judge"
+      },
+      {
+        "year": "1763",
+        "kind": "work",
+        "text": "Haikai Kosen calls for a return to Bashō’s era"
+      },
+      {
+        "year": "1766",
+        "kind": "work",
+        "text": "Writes twenty linked-verse sequences with Taigi"
+      },
+      {
+        "year": "1801",
+        "kind": "life",
+        "text": "Dies on 27 May, aged 84"
+      }
+    ],
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%AE%85%E5%98%AF%E5%B1%B1"
+    ]
+  },
+  {
+    "slug": "kaya-shirao",
+    "author": "Kaya Shirao",
+    "name": "Kaya Shirao",
+    "jp": "加舎白雄",
+    "life": "1738–1791",
+    "headings": {
+      "cats": "Kaya Shirao and cats",
+      "timeline": "Four thousand pupils, no wife"
+    },
+    "images": [],
+    "lifeText": [
+      {
+        "years": "1738–1775",
+        "text": "Kaya Shirao was born in Fukagawa, the second son of a samurai of the Ueda domain posted to Edo. He studied haikai with Shirai Chōsui’s school, and in 1769 raised a stone with one of Bashō’s poems at the temple of Mount Obasute."
+      },
+      {
+        "years": "1775–1791",
+        "text": "Expelled from his school in 1775, he took his own pupils on the road, then in 1780 opened his Shunjūan studio in Edo and built a large following in the Kantō; his pupils were said to number four thousand. Counted with Buson among the revivers of Bashō’s style, he never married, lived simply, and wrote plain, tender poems. He died in 1791."
+      }
+    ],
+    "cats": [
+      "Shirao’s cats in love are written with his usual unfussy feeling: a she-cat whose mate has grown distant, a tomcat let out of the door into the night, and cats still at it on the sixth night of the year, when the old year turns."
+    ],
+    "asides": [
+      {
+        "title": "A Japanese Li Bai",
+        "text": "His poverty and his refusal to marry earned him the nickname “the Li Bai of Japan”."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1738",
+        "kind": "life",
+        "text": "Born in Fukagawa, Edo, on 3 October"
+      },
+      {
+        "year": "1769",
+        "kind": "work",
+        "text": "Raises a Bashō stone at Obasute"
+      },
+      {
+        "year": "1775",
+        "kind": "life",
+        "text": "Expelled from his school; takes to the road"
+      },
+      {
+        "year": "1780",
+        "kind": "work",
+        "text": "Opens the Shunjūan in Edo"
+      },
+      {
+        "year": "1788",
+        "kind": "work",
+        "text": "Holds a Bashō centenary gathering"
+      },
+      {
+        "year": "1791",
+        "kind": "life",
+        "text": "Dies on 10 October"
+      }
+    ],
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%88%8E%E7%99%BD%E9%9B%84"
+    ]
+  },
+  {
+    "slug": "matsuoka-seira",
+    "author": "Matsuoka Seira",
+    "name": "Matsuoka Seira",
+    "jp": "松岡青蘿",
+    "life": "1740–1791",
+    "headings": {
+      "cats": "Matsuoka Seira and cats",
+      "timeline": "Banished samurai, Kakogawa master"
+    },
+    "images": [],
+    "lifeText": [
+      {
+        "years": "1740–1791",
+        "text": "Matsuoka Seira was born in Edo to a Himeji domain samurai and grew up there, but was sent home for bad conduct and then banished from the domain at twenty-three, gambling being the usual suspicion. He wandered as a poet, settled in Kakogawa in Harima in 1767, took the tonsure on the anniversary of Bashō’s death, and built a large following among the region’s village headmen. He raised memorials to Bashō at Akashi and on Awaji, and died in Kakogawa in 1791."
+      }
+    ],
+    "cats": [
+      "His cats in love are a gambler’s cats: a tom who will cry until he grows horns, and a stray whose road to love has a trap waiting on it."
+    ],
+    "asides": [
+      {
+        "title": "The greatest symbolist",
+        "text": "The novelist Nakamura Shin’ichirō wrote that he discovered Seira one New Year as a student and thought him the greatest symbolist among Edo poets."
+      },
+      {
+        "title": "The octopus pot mound",
+        "text": "At Akashi he raised a stone with Bashō’s poem about octopus pots and brief dreams under the summer moon."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1740",
+        "kind": "life",
+        "text": "Born in Edo"
+      },
+      {
+        "year": "1762",
+        "kind": "life",
+        "text": "Banished from the Himeji domain"
+      },
+      {
+        "year": "1767",
+        "kind": "life",
+        "text": "Settles in Kakogawa"
+      },
+      {
+        "year": "1768",
+        "kind": "life",
+        "text": "Takes the tonsure on Bashō’s death day"
+      },
+      {
+        "year": "1790",
+        "kind": "work",
+        "text": "Honoured as a haikai master by the Nijō family"
+      },
+      {
+        "year": "1791",
+        "kind": "life",
+        "text": "Dies in Kakogawa on 17 July"
+      }
+    ],
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B2%A1%E9%9D%92%E8%98%BF"
+    ]
+  },
+  {
+    "slug": "takai-kito",
+    "author": "Takai Kitō",
+    "name": "Takai Kitō",
+    "jp": "高井几董",
+    "life": "1741–1789",
+    "headings": {
+      "cats": "Takai Kitō and cats",
+      "timeline": "Buson’s heir"
+    },
+    "images": [],
+    "lifeText": [
+      {
+        "years": "1741–1770",
+        "text": "Takai Kitō was the second son of the Kyoto haikai master Takai Kikei, grew up among poets and took the first character of his father’s name as his own."
+      },
+      {
+        "years": "1770–1789",
+        "text": "At thirty he became a pupil of [Yosa Buson](#/poet/yosa-buson), who seems to have meant him as his successor. The two travelled together through Osaka and the Inland Sea coast in 1779; after Buson’s death Kitō compiled the memorial anthology and *Buson Kushū*, the standard collection of his teacher’s poems, and took the title Yahantei III. The great Kyoto fire of 1788 left him moving between pupils’ houses, and he died the following year at forty-nine."
+      }
+    ],
+    "cats": [
+      "Kitō’s cats are household comedy with good timing: one snug in the fork of a plum tree, one tied up by the leg with a koto string and still in love, and a house so fond of blowfish that even the cat gets blowfish soup."
+    ],
+    "asides": [
+      {
+        "title": "He made Buson’s book",
+        "text": "Buson Kushū, the collection most readers know Buson’s haiku from, was edited by Kitō after his teacher’s death."
+      },
+      {
+        "title": "Three generations of Midnight",
+        "text": "The school name Yahantei, Midnight Pavilion, passed from Hayano Hajin to Buson and then to Kitō."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1741",
+        "kind": "life",
+        "text": "Born in Kyoto, son of the poet Takai Kikei"
+      },
+      {
+        "year": "1770",
+        "kind": "work",
+        "text": "Becomes Buson’s pupil"
+      },
+      {
+        "year": "1772",
+        "kind": "work",
+        "text": "First anthology, Sono Yukikage"
+      },
+      {
+        "year": "1779",
+        "kind": "life",
+        "text": "Travels with Buson to Osaka and the Inland Sea"
+      },
+      {
+        "year": "1784",
+        "kind": "work",
+        "text": "Edits Buson’s memorial collection and Buson Kushū"
+      },
+      {
+        "year": "1785",
+        "kind": "work",
+        "text": "Becomes Yahantei III"
+      },
+      {
+        "year": "1789",
+        "kind": "life",
+        "text": "Dies on 9 December"
+      }
+    ],
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E9%AB%98%E4%BA%95%E5%87%A0%E8%91%A3"
+    ]
+  },
+  {
+    "slug": "narita-sokyu",
+    "author": "Narita Sōkyū",
+    "name": "Narita Sōkyū",
+    "jp": "成田蒼虬",
+    "life": "1761–1842",
+    "headings": {
+      "cats": "Narita Sōkyū and cats",
+      "timeline": "Kanazawa to Kyoto"
+    },
+    "images": [],
+    "lifeText": [
+      {
+        "years": "1761–1842",
+        "text": "Narita Sōkyū was the son of a Kanazawa samurai. He studied with Takakuwa Rankō, and when his father died in prison and the family stipend was confiscated, he went to Kyoto and relied on his teacher, later inheriting Rankō’s Bashō Hall in the eastern hills. From 1835 he lived in a hut near Yasaka and led the haikai world of the Tenpō era, one of its three great masters with Sakurai Baishitsu and Tagawa Hōrō. He died in 1842."
+      }
+    ],
+    "cats": [
+      "His cats in love arrive too early and hide badly: barely two days after the New Year pines go up, through the thin reeds where the neighbour’s house shows, peering out from behind the wild asters."
+    ],
+    "asides": [
+      {
+        "title": "A family disgrace",
+        "text": "His father’s death in prison and the loss of the family’s stipend sent him from Kanazawa to Kyoto."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1761",
+        "kind": "life",
+        "text": "Born in Kanazawa"
+      },
+      {
+        "year": "c. 1790",
+        "kind": "work",
+        "text": "Becomes Rankō’s pupil"
+      },
+      {
+        "year": "1798",
+        "kind": "work",
+        "text": "Takes over Rankō’s Bashō Hall in Kyoto"
+      },
+      {
+        "year": "1835",
+        "kind": "life",
+        "text": "Moves to a hut near Yasaka"
+      },
+      {
+        "year": "1842",
+        "kind": "life",
+        "text": "Dies on 23 April"
+      }
+    ],
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E6%88%90%E7%94%B0%E8%92%BC%E8%99%AC"
+    ]
+  },
+  {
+    "slug": "kobayashi-issa",
+    "author": "Kobayashi Issa",
+    "name": "Kobayashi Issa",
+    "jp": "小林一茶",
+    "life": "1763–1828",
+    "active": [
+      1787,
+      1828
+    ],
+    "headings": {
+      "cats": "Strays, thieves and lovers",
+      "timeline": "From Kashiwabara and back again"
+    },
+    "images": [
+      {
+        "file": "Kobayashi Issa-Portrait.jpg",
+        "caption": "Portrait of Issa by Muramatsu Shunpo. Issa Memorial Hall, Shinano.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Kobayashi_Issa-Portrait.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Kobayashi_Issa-Portrait.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Kobayashi_Issa-Portrait.jpg",
+        "w": 224,
+        "h": 356,
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "rights_status": "cc-by-sa",
+        "image_credit": "Yoshi Canopus",
+        "credit": "Photograph by Yoshi Canopus",
+        "local": {
+          "base": "assets/img/f2e28742285fd5e8",
+          "widths": [
+            224
+          ],
+          "w": 224,
+          "h": 356,
+          "lq": "data:image/webp;base64,UklGRjIAAABXRUJQVlA4ICYAAACwAQCdASoFAAgAA4BaJaQAAp3GOtAAAP7rMbVm6spGiNWtGEgAAA=="
+        }
+      },
+      {
+        "file": "Issa-Oragaharu1852.JPG",
+        "caption": "Oraga Haru, first edition, 1852. Nagano Prefectural Library.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Issa-Oragaharu1852.JPG",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Issa-Oragaharu1852.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Issa-Oragaharu1852.JPG",
+        "w": 3132,
+        "h": 4144,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Issa-Oragaharu1852.JPG",
+        "rights_status": "public-domain",
+        "image_credit": "のりまき",
+        "credit": "Photograph by Norimaki",
+        "local": {
+          "base": "assets/img/493b4ee620a4067d",
+          "widths": [
+            480,
+            960,
+            1400
+          ],
+          "w": 1920,
+          "h": 2540,
+          "lq": "data:image/webp;base64,UklGRjQAAABXRUJQVlA4ICgAAADQAQCdASoGAAgAA4BaJZQCdAD0sOV2UADiahsDokA2TnN6ALCiyAAA"
+        }
+      },
+      {
+        "file": "Issa-Oragaharu2.JPG",
+        "caption": "Oraga Haru, 1852: the page with the poem that gave the book its title. Nagano Prefectural Library.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Issa-Oragaharu2.JPG",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/Issa-Oragaharu2.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Issa-Oragaharu2.JPG",
+        "w": 4608,
+        "h": 3456,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Issa-Oragaharu2.JPG",
+        "rights_status": "public-domain",
+        "image_credit": "のりまき",
+        "credit": "Photograph by Norimaki",
+        "local": {
+          "base": "assets/img/f9202a4a7929bd5d",
+          "widths": [
+            480,
+            960,
+            1400
+          ],
+          "w": 1920,
+          "h": 1440,
+          "lq": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAACwAQCdASoIAAYAA4BaJQBOgB6GCeAIAP63zJfLwEoEOn47aaBQtVJH7BukxtUrAO0HxcoTdgYAAA=="
+        }
+      }
+    ],
+    "lifeText": [
+      {
+        "years": "1763–1777",
+        "text": "Issa was born Kobayashi Yatarō in Kashiwabara, a post town in the snowy uplands of [Shinano Province](https://en.wikipedia.org/wiki/Shinano_Province). His mother died when he was three and his doting grandmother when he was fourteen. A year later his father sent him to [Edo](https://en.wikipedia.org/wiki/Edo), largely to end the boy’s feud with his stepmother."
+      },
+      {
+        "years": "1777–1812",
+        "text": "The next ten years leave almost no trace. When Issa reappears he is a working haikai poet, loosely attached to the Nirokuan school, under a pen name meaning “one cup of tea”. He spent the 1790s walking through western Japan, the 1800s in a lawsuit with his half-brother over their father’s land, and came home at forty-nine with half of it."
+      },
+      {
+        "years": "1812–1828",
+        "text": "Marriage to Kiku followed, then the deaths of all four of their children and of Kiku herself. He wrote through every one of them, more than twenty thousand haiku in all, about ten times the number of verses left by [Bashō](#/poet/matsuo-basho). His account of the year his daughter died, *Oraga Haru*, is still the book most readers meet him through."
+      }
+    ],
+    "poem": {
+      "jp": "露の世は露の世ながらさりながら",
+      "en": "The world of dew is the world of dew, and yet, and yet",
+      "note": "Written after the death of his daughter Sato, 1819"
+    },
+    "cats": [
+      "Issa’s cats are strays, thieves and lovers: rarely pets, never ornaments. He belonged to [Jōdo Shinshū](https://en.wikipedia.org/wiki/J%C5%8Dd%C5%8D_Shinsh%C5%AB), the Pure Land school that promises rebirth to anyone who trusts Amida’s vow, and he wrote small creatures as fellow passengers: nearly two hundred poems on frogs, some two hundred and thirty on fireflies and more than a hundred on fleas. Cats get the same courtesy.",
+      "The spring season word <span lang=\"ja\">猫の恋</span> *neko no koi*, “cats in love”, lets him write the yowling on the roof with open sympathy. Indoors, the house cat is scolded, fed and forgiven, a quiet stand-in for the family he kept losing. Almost half the poems in this dossier are his, more than any other poet’s."
+    ],
+    "asides": [
+      {
+        "title": "Behind the pen name",
+        "text": "Registered at birth as Kobayashi Nobuyuki and called Yatarō as a child. <span lang=\"ja\">一茶</span> Issa, “one cup of tea”, is a pen name."
+      },
+      {
+        "title": "Frogs, fleas, fireflies",
+        "text": "Some 200 poems on frogs, 230 on fireflies, 150 on mosquitoes, 90 on flies and over 100 on fleas: about a thousand verses on small creatures."
+      },
+      {
+        "title": "A death in two calendars",
+        "text": "He died in the eleventh month of the old lunar year, which fell on 5 January 1828. That is why many sources still give 1827."
+      },
+      {
+        "title": "Last address: a storehouse",
+        "text": "After the fire of 1827 he lived in his windowless clay storehouse. “The fleas have fled the burning house and taken refuge with me here.” It is now a National Historic Site."
+      },
+      {
+        "title": "A snail in Salinger",
+        "text": "His snail climbing Mount Fuji turns up in Salinger’s *Franny and Zooey* (1961) and gave the Strugatsky brothers the title of *The Snail on the Slope*."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1763",
+        "kind": "life",
+        "text": "Born Kobayashi Yatarō in Kashiwabara",
+        "link": {
+          "url": "https://en.wikipedia.org/wiki/Shinano,_Nagano",
+          "label": "His village, now Shinano-machi"
+        }
+      },
+      {
+        "year": "1765",
+        "kind": "life",
+        "text": "His mother dies; his grandmother takes him in"
+      },
+      {
+        "year": "1770",
+        "kind": "life",
+        "text": "Father remarries"
+      },
+      {
+        "year": "1776",
+        "kind": "life",
+        "text": "Grandmother dies"
+      },
+      {
+        "year": "1777",
+        "kind": "life",
+        "text": "Sent to Edo, aged fourteen"
+      },
+      {
+        "year": "1787",
+        "kind": "work",
+        "text": "First known verses; linked to the Nirokuan school"
+      },
+      {
+        "year": "1792",
+        "kind": "work",
+        "text": "Six years of travel through western Japan"
+      },
+      {
+        "year": "1801",
+        "kind": "work",
+        "text": "Father dies; Last Days of My Father",
+        "link": {
+          "url": "https://ja.wikipedia.org/wiki/%E7%88%B6%E3%81%AE%E7%B5%82%E7%84%89%E6%97%A5%E8%A8%98",
+          "label": "A son’s notes from the sickbed",
+          "lang": "ja"
+        }
+      },
+      {
+        "year": "1810",
+        "kind": "work",
+        "text": "Begins the Shichiban Nikki, his “Number Seven Journal”"
+      },
+      {
+        "year": "1812",
+        "kind": "life",
+        "text": "Comes home to Kashiwabara at forty-nine"
+      },
+      {
+        "year": "1814",
+        "kind": "life",
+        "text": "Marries Kiku"
+      },
+      {
+        "year": "1816",
+        "kind": "life",
+        "text": "First son, Sentarō, lives less than a month"
+      },
+      {
+        "year": "1819",
+        "kind": "work",
+        "text": "Daughter Sato dies; writes Oraga Haru",
+        "link": {
+          "url": "https://ja.wikipedia.org/wiki/%E3%81%8A%E3%82%89%E3%81%8C%E6%98%A5",
+          "label": "Grief in prose and haiku",
+          "lang": "ja"
+        }
+      },
+      {
+        "year": "1823",
+        "kind": "life",
+        "text": "Kiku dies. “Outliving them, / outliving them all, / ah, the cold!”"
+      },
+      {
+        "year": "1824",
+        "kind": "life",
+        "text": "Marries Yuki; they part within months"
+      },
+      {
+        "year": "1826",
+        "kind": "life",
+        "text": "Marries Yao"
+      },
+      {
+        "year": "1827",
+        "kind": "life",
+        "text": "Kashiwabara burns; he moves into the storehouse",
+        "link": {
+          "url": "https://en.wikipedia.org/wiki/Kobayashi_Issa#Kobayashi_Issa_former_residence",
+          "label": "The storehouse still stands"
+        }
+      },
+      {
+        "year": "1828",
+        "kind": "life",
+        "text": "Dies in the storehouse, 5 January"
+      },
+      {
+        "year": "1828",
+        "kind": "after",
+        "text": "Daughter Yata born after his death"
+      },
+      {
+        "year": "1852",
+        "kind": "after",
+        "text": "Oraga Haru first printed"
+      },
+      {
+        "year": "1933",
+        "kind": "after",
+        "text": "The storehouse becomes a National Historic Site"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kobayashi_Issa",
+      "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9E%97%E4%B8%80%E8%8C%B6"
+    ]
+  },
+  {
+    "slug": "tsuruta-takuchi",
+    "author": "Tsuruta Takuchi",
+    "name": "Tsuruta Takuchi",
+    "jp": "鶴田卓池",
+    "life": "1768–1846",
+    "headings": {
+      "cats": "Tsuruta Takuchi and cats",
+      "timeline": "A dyer’s son in Okazaki"
+    },
+    "images": [],
+    "lifeText": [
+      {
+        "years": "1768–1846",
+        "text": "Tsuruta Takuchi was born into a family of indigo dyers in Okazaki, in Mikawa. At seventeen he became a pupil of Katō Kyōtai of Owari and also studied with Inoue Shirō, and he grew into the central figure of haikai in the Mikawa region, counted with Sakurai Baishitsu, [Narita Sōkyū](#/poet/narita-sokyu) and Tagawa Hōrō among the “four old men of Tenpō”. He was known as good-natured and fond of drink. He died in Okazaki in 1846, aged seventy-six."
+      }
+    ],
+    "cats": [
+      "Takuchi’s cats are working animals of a river town: during the early summer rains a boatman comes to borrow a cat, presumably for the rats aboard, and on a stormy night a tomcat in love pricks up his ears."
+    ],
+    "asides": [
+      {
+        "title": "His papers in the library",
+        "text": "In 1987 his family papers, scrolls and travel diaries went to Okazaki city, which keeps them as the Tsuruta Takuchi collection; several are listed cultural properties."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1768",
+        "kind": "life",
+        "text": "Born in Okazaki, Mikawa, to a dyer’s family"
+      },
+      {
+        "year": "1784",
+        "kind": "work",
+        "text": "Becomes a pupil of Katō Kyōtai"
+      },
+      {
+        "year": "1846",
+        "kind": "life",
+        "text": "Dies in Okazaki on 1 October"
+      },
+      {
+        "year": "1987",
+        "kind": "after",
+        "text": "His papers are given to the city of Okazaki"
+      }
+    ],
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E9%B6%B4%E7%94%B0%E5%8D%93%E6%B1%A0"
+    ]
+  },
+  {
+    "slug": "inoue-seigetsu",
+    "author": "Inoue Seigetsu",
+    "name": "Inoue Seigetsu",
+    "jp": "井上井月",
+    "life": "c. 1822–1887",
+    "headings": {
+      "cats": "Inoue Seigetsu and cats",
+      "timeline": "Thirty years on the road in Ina"
+    },
+    "images": [
+      {
+        "file": "Seigetsu1.jpg",
+        "caption": "Inoue Seigetsu, by Hashizume Gyokusai, an Ina valley painter he worked with.",
+        "credit": "Hashizume Gyokusai",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Seigetsu1.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/36/Seigetsu1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Seigetsu1.jpg",
+        "w": 300,
+        "h": 330,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Seigetsu1.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "橋爪玉斎",
+        "local": {
+          "base": "assets/img/6e3fbf5740306ea0",
+          "widths": [
+            300
+          ],
+          "w": 300,
+          "h": 330,
+          "lq": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAACwAQCdASoHAAgAA4BaJaQAAv+2CpNAAP63sAFl5olcPM9F4wjuAimn+mCXUYNby0PVgJQAAAA="
+        }
+      }
+    ],
+    "lifeText": [
+      {
+        "years": "c. 1822–1858",
+        "text": "Almost nothing certain is known about Inoue Seigetsu’s early life. He told a domain elder that his real name was Inoue Katsuzō and that he came from the Nagaoka domain in Echigo, and some vowel slips in his poems sound like Echigo dialect, but the records that could prove it are lost."
+      },
+      {
+        "years": "1858–1887",
+        "text": "Around 1858, in his late thirties, he simply appeared in the Ina valley of Shinano and wandered there for the next thirty years. A fine calligrapher and a capable teacher, he was fed, lodged and plied with drink by the valley’s amateur poets in return for lessons and inscriptions, while the women and children who saw him lice-ridden and drunk called him “Beggar Seigetsu”. He died there in 1887. Akutagawa and [Santōka](#/poet/taneda-santoka) later admired him."
+      }
+    ],
+    "cats": [
+      "His cats belong to a man with no house of his own. Even his precious cat is out on a hazy spring night; the shadow of a cat said to be in love falls across a paper screen; and the cats in love seem to be chased along by the lengthening days."
+    ],
+    "asides": [
+      {
+        "title": "Beggar Seigetsu",
+        "text": "Wealthy amateurs treated him as a master; the valley’s children called him a beggar. Both, by the accounts, were right."
+      },
+      {
+        "title": "A name on a letter",
+        "text": "One of the few traces of his real name is a single letter to a sake brewer who looked after him, signed Inoue Katsuzō."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "c. 1822",
+        "kind": "life",
+        "text": "Probably born, perhaps in Nagaoka, Echigo"
+      },
+      {
+        "year": "1852",
+        "kind": "work",
+        "text": "A haiku of his appears in a memorial collection printed in Nagano"
+      },
+      {
+        "year": "c. 1858",
+        "kind": "life",
+        "text": "Appears in the Ina valley"
+      },
+      {
+        "year": "1863",
+        "kind": "work",
+        "text": "Asks a Takatō domain elder to preface his anthology Echigo Jishi"
+      },
+      {
+        "year": "1887",
+        "kind": "life",
+        "text": "Dies in the Ina valley on 10 March"
+      }
+    ],
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E4%BA%95%E4%B8%8A%E4%BA%95%E6%9C%88"
+    ]
+  },
+  {
+    "slug": "naito-meisetsu",
+    "author": "Naitō Meisetsu",
+    "name": "Naitō Meisetsu",
+    "jp": "内藤鳴雪",
+    "life": "1847–1926",
+    "headings": {
+      "cats": "Naitō Meisetsu and cats",
+      "timeline": "A samurai who took a pupil for a teacher"
+    },
+    "images": [
+      {
+        "file": "Meisetsu Naitō.jpg",
+        "caption": "Naitō Meisetsu, photograph.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Meisetsu_Nait%C5%8D.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Meisetsu_Nait%C5%8D.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Meisetsu_Nait%C5%8D.jpg",
+        "w": 336,
+        "h": 429,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Meisetsu_Nait%C5%8D.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "Unknown artist",
+        "local": {
+          "base": "assets/img/ac09d33a99893471",
+          "widths": [
+            336
+          ],
+          "w": 336,
+          "h": 429,
+          "lq": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAACQAQCdASoGAAgAA4BaJZwAAudZt7gA/rYa39XefTe7/BxzQ8opK++3fVN7+ZuwnIQ9wAAA"
+        }
+      }
+    ],
+    "lifeText": [
+      {
+        "years": "1847–1892",
+        "text": "Naitō Meisetsu was born in the Edo residence of the Matsuyama domain to a senior samurai family, fought in the second expedition against Chōshū as a young page, and after the Restoration worked in education, rising to a post in the Ministry of Education. In 1887 he became warden of a hostel for young men from Matsuyama in Tokyo, where his charges included [Masaoka Shiki](#/poet/masaoka-shiki) and Kawahigashi Hekigotō."
+      },
+      {
+        "years": "1892–1926",
+        "text": "In 1892 he made Shiki, twenty-one years his junior, his haiku teacher, and became the grand old man of Shiki’s circle, judging newspaper haiku columns and lecturing on Buson’s poems in *Hototogisu*. He died in 1926."
+      }
+    ],
+    "cats": [
+      "His cats are drawn with an old man’s amused affection: a kitten grabbing at a ball that knows nothing of love yet, a tomcat’s love as one-sided as an abalone’s single shell, and the grasses of love growing on a cat’s grave in the light rain."
+    ],
+    "asides": [
+      {
+        "title": "Whatever happens",
+        "text": "His pen name Meisetsu is a pun on a phrase meaning “leave everything to how things turn out”."
+      },
+      {
+        "title": "A boyhood playmate",
+        "text": "As a child he played with a young servant at the domain residence, Harada Sanosuke, later a captain of the Shinsengumi."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1847",
+        "kind": "life",
+        "text": "Born in Edo on 29 May"
+      },
+      {
+        "year": "1880",
+        "kind": "life",
+        "text": "Joins the Ministry of Education"
+      },
+      {
+        "year": "1887",
+        "kind": "life",
+        "text": "Becomes warden of the Tokiwa hostel"
+      },
+      {
+        "year": "1892",
+        "kind": "work",
+        "text": "Takes Shiki as his haiku teacher"
+      },
+      {
+        "year": "1926",
+        "kind": "life",
+        "text": "Dies on 20 February"
+      }
+    ],
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E5%86%85%E8%97%A4%E9%B3%B4%E9%9B%AA"
+    ]
+  },
+  {
+    "slug": "murakami-kijo",
+    "author": "Murakami Kijō",
+    "name": "Murakami Kijō",
+    "jp": "村上鬼城",
+    "life": "1865–1938",
+    "headings": {
+      "cats": "Murakami Kijō and cats",
+      "timeline": "A deaf clerk in Takasaki"
+    },
+    "images": [
+      {
+        "file": "Murakami Kijo.jpg",
+        "caption": "Murakami Kijō on Kannonyama, Takasaki, in 1937.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Murakami_Kijo.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Murakami_Kijo.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Murakami_Kijo.jpg",
+        "w": 1050,
+        "h": 1400,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Murakami_Kijo.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "Unknown artist",
+        "local": {
+          "base": "assets/img/69bf175c7df7124d",
+          "widths": [
+            480,
+            960,
+            1050
+          ],
+          "w": 1050,
+          "h": 1400,
+          "lq": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAACwAQCdASoGAAgAA4BaJaQAAptp7iAAAP0Aa+kKkZz08zhcaS0q+K/sGdHYjdH9JfAAAA=="
+        }
+      }
+    ],
+    "lifeText": [
+      {
+        "years": "1865–1938",
+        "text": "Murakami Kijō was born in Edo, the son of a Tottori samurai, moved to Takasaki as a boy and was adopted into his mother’s family. Deafness ended his hopes of a military career, and he spent his whole working life in Takasaki as a court scrivener, raising ten children in steady poverty. He wrote to Masaoka Shiki for advice, sent poems to *Hototogisu* for years, and from 1913 was one of its central poets under Kyoshi. He died in 1938."
+      }
+    ],
+    "cats": [
+      "Kijō is the poet of the hard-up and the overlooked, and his cats fit: a cat abandoned in the bindweed and crying, a black cat lapping water from the rice seedbed, a temple cat fighting a snake in barley harvest, a kitten that sets a toad’s heart pounding, a cat that comes home in a thunderstorm."
+    ],
+    "asides": [
+      {
+        "title": "The poet of the mind’s ear",
+        "text": "His motto was “the mind’s ear”, after the familiar “mind’s eye”, and he is remembered by that phrase."
+      },
+      {
+        "title": "Fired and rehired",
+        "text": "Dismissed from his scrivener’s post at fifty-one, he got it back with the help of a lawyer from Kyoshi’s circle."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1865",
+        "kind": "life",
+        "text": "Born in Edo on 10 June"
+      },
+      {
+        "year": "1873",
+        "kind": "life",
+        "text": "Moves to Takasaki"
+      },
+      {
+        "year": "1913",
+        "kind": "work",
+        "text": "Joins the Hototogisu circle"
+      },
+      {
+        "year": "1917",
+        "kind": "work",
+        "text": "Kijō Kushū published"
+      },
+      {
+        "year": "1938",
+        "kind": "life",
+        "text": "Dies in Takasaki on 17 September"
+      }
+    ],
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E6%9D%91%E4%B8%8A%E9%AC%BC%E5%9F%8E",
+      "https://en.wikipedia.org/wiki/Murakami_Kij%C5%8D"
+    ]
+  },
+  {
+    "slug": "masaoka-shiki",
+    "author": "Masaoka Shiki",
+    "name": "Masaoka Shiki",
+    "jp": "正岡子規",
+    "life": "1867–1902",
+    "active": [
+      1884,
+      1902
+    ],
+    "headings": {
+      "cats": "Variations on cats in love",
+      "timeline": "Thirty-four years, in a hurry"
+    },
+    "images": [
+      {
+        "file": "Self-portrait of Masaoka Shiki, NDL.jpg",
+        "caption": "Masaoka Shiki, Self-portrait, 1900. National Diet Library.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Self-portrait_of_Masaoka_Shiki%2C_NDL.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Self-portrait_of_Masaoka_Shiki%2C_NDL.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Self-portrait_of_Masaoka_Shiki,_NDL.jpg",
+        "w": 2442,
+        "h": 2490,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Self-portrait_of_Masaoka_Shiki,_NDL.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "Masaoka Shiki",
+        "local": {
+          "base": "assets/img/46da3c8c1e92e39c",
+          "widths": [
+            480,
+            960,
+            1400
+          ],
+          "w": 1920,
+          "h": 1958,
+          "lq": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAAAwAgCdASoIAAgAA4BaJagCdLoAAyR+zUoUAAD+xr7Qgox6kJKU/3RsW687vbsXboIAAA=="
+        }
+      },
+      {
+        "file": "Shiki Masaoka.jpg",
+        "caption": "Shiki photographed around 1890. National Diet Library.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Shiki_Masaoka.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Shiki_Masaoka.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Shiki_Masaoka.jpg",
+        "w": 557,
+        "h": 824,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Shiki_Masaoka.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "Unknown artist",
+        "credit": "Unknown photographer",
+        "local": {
+          "base": "assets/img/f5433c0325955786",
+          "widths": [
+            480,
+            557
+          ],
+          "w": 557,
+          "h": 824,
+          "lq": "data:image/webp;base64,UklGRjIAAABXRUJQVlA4ICYAAACQAQCdASoFAAgAA4BaJaQAApxY9WAA/rNqfBrVpHMQuxMqjAAAAA=="
+        }
+      },
+      {
+        "file": "Masaoka Shiki1889.jpg",
+        "caption": "Shiki in baseball uniform, 1889.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Masaoka_Shiki1889.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/36/Masaoka_Shiki1889.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Masaoka_Shiki1889.jpg",
+        "w": 335,
+        "h": 500,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Masaoka_Shiki1889.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "Unknown artist",
+        "credit": "Unknown photographer",
+        "local": {
+          "base": "assets/img/a42f61226a734530",
+          "widths": [
+            335
+          ],
+          "w": 335,
+          "h": 500,
+          "lq": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoFAAgAA4BaJQBOgB6V2eZ7gADc2GfgRrZr2jLn4j9bAUtt4lIb2Q3J2hrw2HAA"
+        }
+      },
+      {
+        "file": "Shiki-kabutsuzu.jpg",
+        "caption": "Masaoka Shiki, Fruit, painted from his sickbed in 1902.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Shiki-kabutsuzu.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Shiki-kabutsuzu.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Shiki-kabutsuzu.jpg",
+        "w": 500,
+        "h": 378,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Shiki-kabutsuzu.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "Masaoka Shiki",
+        "local": {
+          "base": "assets/img/71b5b80a0794855c",
+          "widths": [
+            480,
+            500
+          ],
+          "w": 500,
+          "h": 378,
+          "lq": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoIAAYAA4BaJbACdAEegXaz0AD5URnVM16vCTBSGtIJTL0Nw4nmzXPi+c69Ut3am+Az1Zb4xSTTwwAA"
+        }
+      },
+      {
+        "file": "Ｍａｓａｏｋａ Ｓｈｉｋｉ.jpg",
+        "caption": "A commemorative photograph taken in Shinbashi, Tokyo, November 1883. Shiki is at the right of the front row.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/%EF%BC%AD%EF%BD%81%EF%BD%93%EF%BD%81%EF%BD%8F%EF%BD%8B%EF%BD%81_%EF%BC%B3%EF%BD%88%EF%BD%89%EF%BD%8B%EF%BD%89.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/%EF%BC%AD%EF%BD%81%EF%BD%93%EF%BD%81%EF%BD%8F%EF%BD%8B%EF%BD%81_%EF%BC%B3%EF%BD%88%EF%BD%89%EF%BD%8B%EF%BD%89.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:%EF%BC%AD%EF%BD%81%EF%BD%93%EF%BD%81%EF%BD%8F%EF%BD%8B%EF%BD%81_%EF%BC%B3%EF%BD%88%EF%BD%89%EF%BD%8B%EF%BD%89.jpg",
+        "w": 3264,
+        "h": 2448,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:%EF%BC%AD%EF%BD%81%EF%BD%93%EF%BD%81%EF%BD%8F%EF%BD%8B%EF%BD%81_%EF%BC%B3%EF%BD%88%EF%BD%89%EF%BD%8B%EF%BD%89.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "正岡家",
+        "credit": "Masaoka family",
+        "local": {
+          "base": "assets/img/6e6da4d7040d91c8",
+          "widths": [
+            480,
+            960,
+            1400
+          ],
+          "w": 1920,
+          "h": 1440,
+          "lq": "data:image/webp;base64,UklGRjIAAABXRUJQVlA4ICYAAACwAQCdASoIAAYAA4BaJaQAAp2p/ZQAAP5bZCKiVvjrkSRLtDAAAA=="
+        }
+      }
+    ],
+    "lifeText": [
+      {
+        "years": "1867–1883",
+        "text": "Shiki was born Masaoka Tsunenori in Matsuyama, into a samurai family of modest means. His father died when he was a small boy, and his grandfather, the Confucian scholar Ōhara Kanzan, started him on the Chinese classics. At fifteen he caught the political fever of the Freedom and People’s Rights Movement, and in 1883 he left school for Tokyo."
+      },
+      {
+        "years": "1883–1895",
+        "text": "In Tokyo he found baseball and haiku, and a friend in a classmate called Natsume Kinnosuke, the future [Sōseki](#/poet/natsume-soseki). In 1889 he coughed blood for the first time and took the name Shiki, after the cuckoo said to sing until it spits blood. He left the Imperial University, joined the newspaper *Nippon* in 1892 and began his campaign to reform haiku. In 1895 he went to China as a war correspondent, arrived after the fighting had stopped, and came home seriously ill."
+      },
+      {
+        "years": "1895–1902",
+        "text": "He convalesced in Matsuyama at Sōseki’s lodgings, then went back to Tokyo, where from about 1897 he was mostly confined to bed in Negishi. Disciples gathered round him, and the magazine [*Hototogisu*](https://en.wikipedia.org/wiki/Hototogisu_(magazine)) spread his ideas. He wrote to the end: his sickbed column *A Six-Foot Sickbed* ran in the paper until two days before he died, in September 1902, at thirty-four."
+      }
+    ],
+    "poem": {
+      "jp": "柿くへば鐘が鳴るなり法隆寺",
+      "en": "I bite into a persimmon, and the bell rings out at Hōryū-ji",
+      "note": "Nara, autumn 1895, on a trip Sōseki helped pay for: a reply to Sōseki’s own bell poem"
+    },
+    "cats": [
+      "Shiki’s great idea was *shasei*, sketching from life: no puns, no borrowed sentiment, just what is in front of you.",
+      "Many of his cat poems come from *Kanzan Rakuboku*, the notebooks of his apprentice years: dozens of variations on cats in love, worked through like scales. A tomcat crossing the drying pole like a log bridge, two cats glaring from either side of a fence, an earthquake that rolls a lover off the roof. Later, the sketches turn colder: a cat’s cry like a baby’s on a frosty night, a ruined temple with torn banana leaves and not even a cat."
+    ],
+    "asides": [
+      {
+        "title": "A bird that coughs blood",
+        "text": "<span lang=\"ja\">子規</span>, Shiki, is another name for the hototogisu, the little cuckoo said to sing until it coughs blood. He took it the year his tuberculosis showed."
+      },
+      {
+        "title": "Catcher, then poet",
+        "text": "He played catcher, used the pen name <span lang=\"ja\">野球</span> “No-bōru”, a pun on his own name, Noboru, and was voted into Japan’s Baseball Hall of Fame in 2002."
+      },
+      {
+        "title": "Who paid for the eel",
+        "text": "In Matsuyama he treated Sōseki to eel on rice, then left Sōseki to pay the bill."
+      },
+      {
+        "title": "Fifty-four pen names",
+        "text": "In one essay he listed fifty-four pen names he had used, and scholars have found more."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1867",
+        "kind": "life",
+        "text": "Born in Matsuyama on 14 October"
+      },
+      {
+        "year": "1872",
+        "kind": "life",
+        "text": "His father dies"
+      },
+      {
+        "year": "1883",
+        "kind": "life",
+        "text": "Leaves school for Tokyo"
+      },
+      {
+        "year": "1884",
+        "kind": "work",
+        "text": "Enters the university preparatory school; starts writing haiku"
+      },
+      {
+        "year": "1889",
+        "kind": "life",
+        "text": "Coughs blood; takes the name Shiki"
+      },
+      {
+        "year": "1892",
+        "kind": "work",
+        "text": "Joins the newspaper Nippon and begins reforming haiku"
+      },
+      {
+        "year": "1895",
+        "kind": "life",
+        "text": "War correspondent in China; convalesces with Sōseki in Matsuyama",
+        "link": {
+          "url": "https://ja.wikipedia.org/wiki/%E6%84%9A%E9%99%80%E4%BB%8F%E5%BA%B5",
+          "label": "Fifty-two days at Sōseki’s lodgings",
+          "lang": "ja"
+        }
+      },
+      {
+        "year": "1897",
+        "kind": "work",
+        "text": "His disciples found the magazine Hototogisu",
+        "link": {
+          "url": "https://en.wikipedia.org/wiki/Hototogisu_(magazine)",
+          "label": "A magazine named after his name"
+        }
+      },
+      {
+        "year": "1898",
+        "kind": "work",
+        "text": "Turns to reforming tanka"
+      },
+      {
+        "year": "1902",
+        "kind": "work",
+        "text": "A Six-Foot Sickbed runs in the paper"
+      },
+      {
+        "year": "1902",
+        "kind": "life",
+        "text": "Dies in Tokyo on 19 September"
+      },
+      {
+        "year": "2002",
+        "kind": "after",
+        "text": "Voted into Japan’s Baseball Hall of Fame",
+        "link": {
+          "url": "https://en.wikipedia.org/wiki/Shiki_Memorial_Museum",
+          "label": "His museum in Matsuyama"
+        }
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Masaoka_Shiki",
+      "https://ja.wikipedia.org/wiki/%E6%AD%A3%E5%B2%A1%E5%AD%90%E8%A6%8F"
+    ]
+  },
+  {
+    "slug": "natsume-soseki",
+    "author": "Natsume Sōseki",
+    "name": "Natsume Sōseki",
+    "jp": "夏目漱石",
+    "life": "1867–1916",
+    "active": [
+      1889,
+      1916
+    ],
+    "headings": {
+      "cats": "The cat with no name",
+      "timeline": "Matsuyama, London, Tokyo and a 1,000-yen note"
+    },
+    "images": [
+      {
+        "file": "Natsume Soseki photo.jpg",
+        "caption": "Natsume Sōseki photographed by Ogawa Kazumasa, September 1912.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Natsume_Soseki_photo.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/17/Natsume_Soseki_photo.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Natsume_Soseki_photo.jpg",
+        "w": 1378,
+        "h": 1881,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Natsume_Soseki_photo.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "Ogawa Kazumasa",
+        "local": {
+          "base": "assets/img/7cd9afa0384b20a0",
+          "widths": [
+            480,
+            960,
+            1378
+          ],
+          "w": 1378,
+          "h": 1881,
+          "lq": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADwAQCdASoGAAgAA4BaJZQCdAD0uFyycbAA/tH5juxLKmIO9gvhzFEFR71If+jgAAA="
+        }
+      },
+      {
+        "file": "Natsume Souseki.jpg",
+        "caption": "Sōseki in October 1912. National Diet Library.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Natsume_Souseki.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/54/Natsume_Souseki.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Natsume_Souseki.jpg",
+        "w": 1024,
+        "h": 1396,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Natsume_Souseki.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "Ogawa Kazumasa",
+        "local": {
+          "base": "assets/img/7cb7323ade335854",
+          "widths": [
+            480,
+            960,
+            1024
+          ],
+          "w": 1024,
+          "h": 1396,
+          "lq": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAACwAQCdASoGAAgAA4BaJaQAAp142sRgAP5ONTLd3QyTH14nQ5yCNRQDdAAAAA=="
+        }
+      },
+      {
+        "file": "Manuscripts of \"I Am a Cat\".jpg",
+        "caption": "A page of the manuscript of I Am a Cat. National Diet Library.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Manuscripts_of_%22I_Am_a_Cat%22.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/Manuscripts_of_%22I_Am_a_Cat%22.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Manuscripts_of_%22I_Am_a_Cat%22.jpg",
+        "w": 1724,
+        "h": 1289,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Manuscripts_of_%22I_Am_a_Cat%22.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "Unknown artist",
+        "credit": "Natsume Sōseki",
+        "local": {
+          "base": "assets/img/7eedc3a207efc58a",
+          "widths": [
+            480,
+            960,
+            1400
+          ],
+          "w": 1724,
+          "h": 1289,
+          "lq": "data:image/webp;base64,UklGRjAAAABXRUJQVlA4ICQAAADQAQCdASoIAAYAA4BaJZQCdAD0jID4AAD+8lLEO1tt5d9AAAA="
+        }
+      }
+    ],
+    "lifeText": [
+      {
+        "years": "1867–1888",
+        "text": "Sōseki was born Natsume Kinnosuke in Edo, the unplanned youngest of eight, and was given away twice: first to a couple who dealt in second-hand goods, then to the Shiobara family, who raised him as their own until he was nine. A maid whispered the truth about his parents to him one night, and he was formally restored to the Natsume family only in 1888."
+      },
+      {
+        "years": "1888–1903",
+        "text": "At school he became friends with [Masaoka Shiki](#/poet/masaoka-shiki), his lifelong companion in verse. After the Imperial University he taught English in Matsuyama, the town of [*Botchan*](https://en.wikipedia.org/wiki/Botchan), and in Kumamoto, married Nakane Kyōko in 1896, and in 1900 was sent to London, where two lonely years ended in a breakdown."
+      },
+      {
+        "years": "1903–1916",
+        "text": "Back in Tokyo, at Takahama Kyoshi’s suggestion, he wrote a comic story narrated by a cat. *I Am a Cat* ran in *Hototogisu* from 1905 and made him famous. In 1907 he left the university to write novels for the *Asahi Shimbun*, among them *Sanshirō*, *And Then* and *Kokoro*. He died in 1916 with *Light and Dark* unfinished, the next instalment number, 189, written on an otherwise blank page."
+      }
+    ],
+    "poem": {
+      "jp": "此の下に稲妻起る宵あらん",
+      "en": "Under this, on some evening, lightning will flash",
+      "note": "Written on the grave marker of his nameless cat, September 1908"
+    },
+    "cats": [
+      "The cat came first. In 1904 a small stray got into the house in Sendagi and refused to leave, and the family let it stay without ever giving it a name. A year later it was the narrator of [*I Am a Cat*](https://en.wikipedia.org/wiki/I_Am_a_Cat), the cat who has “as yet no name”.",
+      "When it died in September 1908, Sōseki sent his friends a formal death notice, buried it in the garden and wrote a haiku on its grave marker. The next year a short piece called “The Cat’s Grave” appeared among his *Spring Miscellany*."
+    ],
+    "asides": [
+      {
+        "title": "As yet no name",
+        "text": "The novel opens “I am a cat. As yet I have no name.” The real cat never got one either."
+      },
+      {
+        "title": "On the thousand-yen note",
+        "text": "His portrait was on the 1,000-yen banknote from 1984 to 2004."
+      },
+      {
+        "title": "Kept for science",
+        "text": "His brain and stomach were donated to the medical school of Tokyo Imperial University."
+      },
+      {
+        "title": "A novel a year",
+        "text": "From 1907 until his death he published roughly a novel a year, serialised in the Asahi."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1867",
+        "kind": "life",
+        "text": "Born Natsume Kinnosuke in Edo, 9 February"
+      },
+      {
+        "year": "1870",
+        "kind": "life",
+        "text": "Adopted by the Shiobara family"
+      },
+      {
+        "year": "1876",
+        "kind": "life",
+        "text": "Returns to the Natsume household"
+      },
+      {
+        "year": "1889",
+        "kind": "work",
+        "text": "Befriends Masaoka Shiki"
+      },
+      {
+        "year": "1895",
+        "kind": "life",
+        "text": "Teaches in Matsuyama",
+        "link": {
+          "url": "https://en.wikipedia.org/wiki/Botchan",
+          "label": "The comic novel that came out of it"
+        }
+      },
+      {
+        "year": "1896",
+        "kind": "life",
+        "text": "Marries Nakane Kyōko; teaches in Kumamoto"
+      },
+      {
+        "year": "1900",
+        "kind": "life",
+        "text": "Sent to study in London"
+      },
+      {
+        "year": "1903",
+        "kind": "life",
+        "text": "Returns to Tokyo"
+      },
+      {
+        "year": "1904",
+        "kind": "life",
+        "text": "A stray kitten moves in"
+      },
+      {
+        "year": "1905",
+        "kind": "work",
+        "text": "I Am a Cat begins in Hototogisu",
+        "link": {
+          "url": "https://en.wikipedia.org/wiki/I_Am_a_Cat",
+          "label": "Narrated by the stray"
+        }
+      },
+      {
+        "year": "1907",
+        "kind": "work",
+        "text": "Leaves the university to write for the Asahi"
+      },
+      {
+        "year": "1908",
+        "kind": "life",
+        "text": "The cat dies; Sōseki writes its epitaph"
+      },
+      {
+        "year": "1909",
+        "kind": "work",
+        "text": "Spring Miscellany, with “The Cat’s Grave”",
+        "link": {
+          "url": "https://ja.wikipedia.org/wiki/%E6%B0%B8%E6%97%A5%E5%B0%8F%E5%93%81",
+          "label": "Twenty-four short pieces, one for the cat",
+          "lang": "ja"
+        }
+      },
+      {
+        "year": "1914",
+        "kind": "work",
+        "text": "Kokoro"
+      },
+      {
+        "year": "1916",
+        "kind": "life",
+        "text": "Dies in Tokyo on 9 December"
+      },
+      {
+        "year": "1984",
+        "kind": "after",
+        "text": "Appears on the 1,000-yen note"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Natsume_S%C5%8Dseki",
+      "https://ja.wikipedia.org/wiki/%E5%A4%8F%E7%9B%AE%E6%BC%B1%E7%9F%B3"
+    ]
+  },
+  {
+    "slug": "matsuse-seisei",
+    "author": "Matsuse Seisei",
+    "name": "Matsuse Seisei",
+    "jp": "松瀬青々",
+    "life": "1869–1937",
+    "headings": {
+      "cats": "Matsuse Seisei and cats",
+      "timeline": "Osaka’s answer to Hototogisu"
+    },
+    "images": [],
+    "lifeText": [
+      {
+        "years": "1869–1937",
+        "text": "Matsuse Seisei was born in Osaka, the son of a charcoal merchant, and worked at a bank while he wrote haiku. In 1898 Masaoka Shiki wrote that “in Osaka there is Seisei”. He worked briefly on *Hototogisu* in Tokyo, then went back to Osaka, joined the *Asahi* newspaper, and in 1901 founded his own magazine, which became *Kenchō*, making him the leading haiku master of the Kansai, independent of Kyoshi. He died in 1937."
+      }
+    ],
+    "cats": [
+      "His two cat poems are spring miniatures: a kitten licking a violet, and a tomcat in love hit with a thread spool."
+    ],
+    "asides": [
+      {
+        "title": "The first modern collection",
+        "text": "His Tsumaki of 1904 is counted as the earliest personal haiku collection published in its author’s lifetime in the modern era."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1869",
+        "kind": "life",
+        "text": "Born in Osaka on 15 May"
+      },
+      {
+        "year": "1898",
+        "kind": "work",
+        "text": "Praised by Shiki; joins Hototogisu in Tokyo"
+      },
+      {
+        "year": "1901",
+        "kind": "work",
+        "text": "Founds the magazine Takarabune"
+      },
+      {
+        "year": "1904",
+        "kind": "work",
+        "text": "Publishes Tsumaki"
+      },
+      {
+        "year": "1915",
+        "kind": "work",
+        "text": "Renames his magazine Kenchō"
+      },
+      {
+        "year": "1937",
+        "kind": "life",
+        "text": "Dies on 9 January"
+      }
+    ],
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E6%9D%BE%E7%80%AC%E9%9D%92%E3%80%85"
+    ]
+  },
+  {
+    "slug": "terada-torahiko",
+    "author": "Terada Torahiko",
+    "name": "Terada Torahiko",
+    "jp": "寺田寅彦",
+    "life": "1878–1935",
+    "headings": {
+      "cats": "Terada Torahiko and cats",
+      "timeline": "Physics, essays and Sōseki"
+    },
+    "images": [
+      {
+        "file": "Terada Torahiko in 1935.jpg",
+        "caption": "Terada Torahiko in 1935, the year of his death.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Terada_Torahiko_in_1935.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/34/Terada_Torahiko_in_1935.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Terada_Torahiko_in_1935.jpg",
+        "w": 120,
+        "h": 179,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Terada_Torahiko_in_1935.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "Unknown artist",
+        "local": {
+          "base": "assets/img/c332b4f6b24f89d1",
+          "widths": [
+            120
+          ],
+          "w": 120,
+          "h": 179,
+          "lq": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAACwAQCdASoFAAgAA4BaJaQAAppr+S0AAM4/7V/FcWd/ZcDGwfgqu9UDNN4sAAAA"
+        }
+      }
+    ],
+    "lifeText": [
+      {
+        "years": "1878–1903",
+        "text": "Terada Torahiko was born in Tokyo and grew up in Kōchi, a sickly boy given a microscope by his father. At the Fifth Higher School in Kumamoto he met two teachers who shaped his life, the physicist Tamaru Takurō and the English teacher [Natsume Sōseki](#/poet/natsume-soseki), and with Sōseki he founded a haiku circle in 1898. His first wife died young in 1902."
+      },
+      {
+        "years": "1903–1935",
+        "text": "He became one of Japan’s best-known physicists, working on subjects from the acoustics of the shakuhachi to earthquakes and the shapes of cracks, and at the same time a much-loved essayist under the name Yoshimura Fuyuhiko. He died on the last day of 1935."
+      }
+    ],
+    "cats": [
+      "Torahiko’s cats sit in a scientist’s winter: whiskers coming close to his face on a freezing night, a cat that will not answer however he talks to it, and a grave nobody can name among cat grass, foxtail and grass with no name at all."
+    ],
+    "asides": [
+      {
+        "title": "A doctorate in bamboo flute",
+        "text": "His doctorate, in 1908, was an acoustic study of the shakuhachi."
+      },
+      {
+        "title": "Taught by Sōseki",
+        "text": "He met Sōseki as his English teacher in Kumamoto and called him his teacher for life."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1878",
+        "kind": "life",
+        "text": "Born in Tokyo on 28 November"
+      },
+      {
+        "year": "1896",
+        "kind": "life",
+        "text": "Enters the Fifth Higher School in Kumamoto; meets Sōseki"
+      },
+      {
+        "year": "1898",
+        "kind": "work",
+        "text": "Founds the Shimei Ginsha haiku circle with Sōseki"
+      },
+      {
+        "year": "1908",
+        "kind": "work",
+        "text": "Doctorate on the acoustics of the shakuhachi"
+      },
+      {
+        "year": "1909",
+        "kind": "life",
+        "text": "Studies in Berlin"
+      },
+      {
+        "year": "1923",
+        "kind": "work",
+        "text": "Essay collection Fuyuhiko-shū"
+      },
+      {
+        "year": "1935",
+        "kind": "life",
+        "text": "Dies on 31 December"
+      }
+    ],
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E5%AF%BA%E7%94%B0%E5%AF%85%E5%BD%A6",
+      "https://en.wikipedia.org/wiki/Torahiko_Terada"
+    ]
+  },
+  {
+    "slug": "taneda-santoka",
+    "author": "Taneda Santōka",
+    "name": "Taneda Santōka",
+    "jp": "種田山頭火",
+    "life": "1882–1940",
+    "headings": {
+      "cats": "Strays met on the road",
+      "timeline": "Twelve thousand verses on foot"
+    },
+    "images": [
+      {
+        "file": "Taneda Santoka, year unknown.jpg",
+        "caption": "Taneda Santōka, photograph, date unknown.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Taneda_Santoka%2C_year_unknown.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Taneda_Santoka%2C_year_unknown.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Taneda_Santoka,_year_unknown.jpg",
+        "w": 1979,
+        "h": 2921,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Taneda_Santoka,_year_unknown.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "Unknown photographer",
+        "local": {
+          "base": "assets/img/c2d4b26b92b27e2b",
+          "widths": [
+            480,
+            960,
+            1400
+          ],
+          "w": 1920,
+          "h": 2834,
+          "lq": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAACwAQCdASoFAAgAA4BaJaQAAp2VnngAAPwpfHA916rnlV0e/+kG0uXSAAA="
+        }
+      }
+    ],
+    "lifeText": [
+      {
+        "years": "1882–1925",
+        "text": "Taneda Santōka was born Taneda Shōichi, eldest son of a landowning family near Hōfu in Yamaguchi. When he was ten his mother, worn down by his father’s philandering, threw herself into the family well. The family fortune went, a sake brewery he ran failed, and drink did the rest. He became a follower of Ogiwara Seisensui’s free-verse haiku magazine *Sōun*."
+      },
+      {
+        "years": "1925–1940",
+        "text": "In 1925 he was ordained as a Zen monk in Kumamoto and spent most of his remaining years walking western Japan as a mendicant, begging for rice, drinking whatever it bought and writing more than twelve thousand verses. He burned his diaries from before 1930; the ones that survive are full of inns, rain and animals. He died in Matsuyama in 1940."
+      }
+    ],
+    "cats": [
+      "Santōka’s diaries are full of cats met on the road, almost all of them strays: a hungry cat crying when he has nothing to give, kittens dumped by the roadside, a white one and a black one, a cat that rubs against him at dusk and doesn’t want him to leave. At the pilgrims’ inns the cat cries when the cow does, and a tired traveller finds the cat has got into the foot warmer first."
+    ],
+    "asides": [
+      {
+        "title": "The name",
+        "text": "Santōka, “fire on the mountain top”, is one of the thirty divination names of the sexagenary cycle. It was not his own birth year’s; he wrote that he simply liked the look and meaning of it."
+      },
+      {
+        "title": "Up in smoke",
+        "text": "He burned his diaries from before 1930. The later ones, published after his death, are where most of these cat poems come from."
+      },
+      {
+        "title": "A wasted life, he said",
+        "text": "Late in life he wrote that his had been a life of waste upon waste, with drink poured into it constantly, and the poems born from that."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1882",
+        "kind": "life",
+        "text": "Born near Hōfu, Yamaguchi, on 3 December"
+      },
+      {
+        "year": "1892",
+        "kind": "life",
+        "text": "His mother drowns herself in the family well"
+      },
+      {
+        "year": "1913",
+        "kind": "work",
+        "text": "His verse first appears in Sōun"
+      },
+      {
+        "year": "1925",
+        "kind": "life",
+        "text": "Ordained as a Zen monk in Kumamoto"
+      },
+      {
+        "year": "1930",
+        "kind": "work",
+        "text": "Begins the travel diary Gyōkotsu-ki"
+      },
+      {
+        "year": "1940",
+        "kind": "life",
+        "text": "Dies in Matsuyama on 11 October"
+      }
+    ],
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E7%A8%AE%E7%94%B0%E5%B1%B1%E9%A0%AD%E7%81%AB",
+      "https://en.wikipedia.org/wiki/Sant%C5%8Dka_Taneda"
+    ],
+    "poem": {
+      "jp": "分け入つても分け入つても青い山",
+      "en": "I push on in, and on in: still green mountains",
+      "note": "1926, on his first long pilgrimage on foot, in Kyushu"
+    }
+  },
+  {
+    "slug": "hasegawa-reiyoshi",
+    "author": "Hasegawa Reiyoshi",
+    "name": "Hasegawa Reiyoshi",
+    "jp": "長谷川零余子",
+    "life": "1886–1928",
+    "headings": {
+      "cats": "Hasegawa Reiyoshi and cats",
+      "timeline": "Pharmacist and editor"
+    },
+    "images": [
+      {
+        "file": "Hasegawa Reiyoshi.jpg",
+        "caption": "Hasegawa Reiyoshi, photograph.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Hasegawa_Reiyoshi.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/61/Hasegawa_Reiyoshi.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Hasegawa_Reiyoshi.jpg",
+        "w": 750,
+        "h": 1000,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Hasegawa_Reiyoshi.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "Unknown artist",
+        "local": {
+          "base": "assets/img/a63ab83b8df050f5",
+          "widths": [
+            480,
+            750
+          ],
+          "w": 750,
+          "h": 1000,
+          "lq": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAACwAQCdASoGAAgAA4BaJaQAApzrCoYgAPksVT8XO+YLvDiVOrhm7co/BNyxAAAA"
+        }
+      }
+    ],
+    "lifeText": [
+      {
+        "years": "1886–1928",
+        "text": "Hasegawa Reiyoshi was born Tomita Kaizō in Gunma, the son of a policeman. He went to Tokyo as a shop boy and typesetter, sent haiku to newspapers, and caught the eye of Kawahigashi Hekigotō. He married the poet Hasegawa Kanajo in 1909 and took her family name, qualified as a pharmacist, and worked on the editing of *Hototogisu* at Takahama Kyoshi’s request. In 1921 he founded his own magazine, *Kareno*. He died of typhoid at forty-two."
+      }
+    ],
+    "cats": [
+      "Reiyoshi’s cats are watched without sentiment: a sick cat, not dead yet, staring at him in the autumn wind; kittens dying one by one in a basket; a kitten whose mother has gone; then, more kindly, a cat asleep on the tatami by young bamboo and someone feeding the neighbourhood cats on an autumn night."
+    ],
+    "asides": [
+      {
+        "title": "Two poets, one name",
+        "text": "He took the surname of his wife, the haiku poet Hasegawa Kanajo, when they married."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1886",
+        "kind": "life",
+        "text": "Born in Gunma on 20 August"
+      },
+      {
+        "year": "1909",
+        "kind": "life",
+        "text": "Marries Hasegawa Kanajo"
+      },
+      {
+        "year": "1912",
+        "kind": "life",
+        "text": "Qualifies as a pharmacist"
+      },
+      {
+        "year": "1921",
+        "kind": "work",
+        "text": "Founds the magazine Kareno"
+      },
+      {
+        "year": "1924",
+        "kind": "work",
+        "text": "Haiku collection Zassō"
+      },
+      {
+        "year": "1928",
+        "kind": "life",
+        "text": "Dies in Tokyo on 27 July"
+      }
+    ],
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E9%95%B7%E8%B0%B7%E5%B7%9D%E9%9B%B6%E4%BD%99%E5%AD%90"
+    ]
+  },
+  {
+    "slug": "akutagawa-ryunosuke",
+    "author": "Akutagawa Ryūnosuke",
+    "name": "Akutagawa Ryūnosuke",
+    "jp": "芥川龍之介",
+    "life": "1892–1927",
+    "headings": {
+      "cats": "A puddle drunk by a cat",
+      "timeline": "Thirty-five years"
+    },
+    "images": [],
+    "lifeText": [
+      {
+        "years": "1892–1927",
+        "text": "Akutagawa Ryūnosuke was born in Tokyo and raised by his mother’s family, the Akutagawas. While still a student of English literature at Tokyo Imperial University he published “Rashōmon” (1915) and “The Nose” (1916), which [Natsume Sōseki](#/poet/natsume-soseki) praised, and he became the leading short-story writer of his generation. He also wrote haiku under the name Gaki, “hungry ghost”. He took his own life in 1927, at thirty-five."
+      }
+    ],
+    "cats": [
+      "His cat haiku are quick and sly: heat shimmer over a puddle being drunk by a cat; the fire in a courting tomcat’s heart as he crosses the puddles; and a wish to offer New Year rice-cake blossoms to a cat from the Imado kilns."
+    ],
+    "asides": [
+      {
+        "title": "Hungry ghost",
+        "text": "His haiku name, Gaki, means a hungry ghost of Buddhist hell."
+      },
+      {
+        "title": "A prize in his name",
+        "text": "Japan’s best-known literary award for new writers, the Akutagawa Prize, was founded in his memory in 1935."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1892",
+        "kind": "life",
+        "text": "Born in Tokyo on 1 March"
+      },
+      {
+        "year": "1915",
+        "kind": "work",
+        "text": "Rashōmon"
+      },
+      {
+        "year": "1916",
+        "kind": "work",
+        "text": "The Nose, praised by Sōseki"
+      },
+      {
+        "year": "1927",
+        "kind": "life",
+        "text": "Dies on 24 July"
+      },
+      {
+        "year": "1935",
+        "kind": "after",
+        "text": "The Akutagawa Prize is founded"
+      }
+    ],
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E8%8A%A5%E5%B7%9D%E9%BE%8D%E4%B9%8B%E4%BB%8B",
+      "https://en.wikipedia.org/wiki/Ry%C5%ABnosuke_Akutagawa"
+    ],
+    "poem": {
+      "jp": "水洟や鼻の先だけ暮れのこる",
+      "en": "A runny nose: only the tip of my nose still catches the last light of day",
+      "note": "A winter dusk, and a joke at his own expense"
+    }
+  },
+  {
+    "slug": "tomita-moppo",
+    "author": "Tomita Moppo",
+    "name": "Tomita Moppo",
+    "jp": "富田木歩",
+    "life": "1897–1923",
+    "headings": {
+      "cats": "Tomita Moppo and cats",
+      "timeline": "Twenty-six years in Mukōjima"
+    },
+    "images": [],
+    "lifeText": [
+      {
+        "years": "1897–1923",
+        "text": "Tomita Moppo was born in Mukōjima, Tokyo, into a once-prosperous family reduced to running a small eel shop. A fever in his first year left both his legs paralysed. He never went to school; he learned to read from picture cards and from Iwaya Sazanami’s children’s magazine, and took the name Moppo, “wooden steps”, from the wooden legs he made himself in the hope of walking. Disabled, poor, tubercular and unschooled, he was hailed as the Takuboku of Taishō haiku. He died at twenty-six in the fires after the Great Kantō Earthquake."
+      }
+    ],
+    "cats": [
+      "Moppo saw the world from the floor of a small house, and his cats are close up: a cat retching on the grass it has eaten, a cat near its time who wants people near, his own cat doing its business among the millet flowers, a stray sniffing at a stone, another peering through a hole in the paper screen."
+    ],
+    "asides": [
+      {
+        "title": "Wooden steps",
+        "text": "His pen name means “wooden walking”, after the wooden legs he built for himself."
+      },
+      {
+        "title": "Taught by Sazanami",
+        "text": "He first learned what haiku were from the poems of Iwaya Sazanami, the children’s writer whose magazine taught him to read."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1897",
+        "kind": "life",
+        "text": "Born in Mukōjima, Tokyo, on 14 April"
+      },
+      {
+        "year": "1898",
+        "kind": "life",
+        "text": "A fever paralyses both legs"
+      },
+      {
+        "year": "1923",
+        "kind": "life",
+        "text": "Dies in the Great Kantō Earthquake, 1 September"
+      }
+    ],
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E5%AF%8C%E7%94%B0%E6%9C%A8%E6%AD%A9"
+    ]
+  },
+  {
+    "slug": "kawabata-bosha",
+    "author": "Kawabata Bōsha",
+    "name": "Kawabata Bōsha",
+    "jp": "川端茅舎",
+    "life": "1897–1941",
+    "headings": {
+      "cats": "Cats and butterflies on the hazy road",
+      "timeline": "Painter’s eye, invalid’s room"
+    },
+    "images": [
+      {
+        "file": "Kawabata Bosha.jpg",
+        "caption": "Kawabata Bōsha in the garden of his house, around 1937–38.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Kawabata_Bosha.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/52/Kawabata_Bosha.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Kawabata_Bosha.jpg",
+        "w": 1140,
+        "h": 1520,
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Kawabata_Bosha.jpg",
+        "rights_status": "public-domain",
+        "image_credit": "川端茅舎",
+        "local": {
+          "base": "assets/img/00e36b29999fd877",
+          "widths": [
+            480,
+            960,
+            1140
+          ],
+          "w": 1140,
+          "h": 1520,
+          "lq": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADQAQCdASoGAAgAA4BaJaQAAp3REzjkAAD+zve+/cB6qYS1Px12CvB9yJnoAAAA"
+        }
+      }
+    ],
+    "lifeText": [
+      {
+        "years": "1897–1941",
+        "text": "Kawabata Bōsha was born in Tokyo and raised with his half-brother, the painter Kawabata Ryūshi. He trained as a painter himself under Kishida Ryūsei and had a still life accepted for exhibition, but spinal tuberculosis and lung disease ended that path. He turned fully to haiku, became one of Takahama Kyoshi’s favourite pupils in *Hototogisu*, and wrote with a painter’s exactness until his death at forty-three."
+      }
+    ],
+    "cats": [
+      "His cats in love are painted in soft light: cats and butterflies travelling the same hazy spring road, and a tomcat crooning at the moon."
+    ],
+    "asides": [
+      {
+        "title": "A brother who named his grave",
+        "text": "His Buddhist death name was chosen by his half-brother Ryūshi."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1897",
+        "kind": "life",
+        "text": "Born in Tokyo on 17 August"
+      },
+      {
+        "year": "c. 1914",
+        "kind": "work",
+        "text": "Begins writing haiku as Bōsha"
+      },
+      {
+        "year": "1934",
+        "kind": "work",
+        "text": "Becomes a member of the Hototogisu group"
+      },
+      {
+        "year": "1941",
+        "kind": "life",
+        "text": "Dies in Tokyo on 17 July"
+      }
+    ],
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E5%B7%9D%E7%AB%AF%E8%8C%85%E8%88%8D",
+      "https://en.wikipedia.org/wiki/Kawabata_B%C5%8Dsha"
+    ],
+    "poem": {
+      "jp": "露の玉蟻たぢたぢとなりにけり",
+      "en": "A bead of dew: the ant stumbles back, unsure",
+      "note": "Dew seen at an ant’s scale"
+    }
+  }
+]
