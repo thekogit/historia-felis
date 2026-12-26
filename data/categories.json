@@ -565,7 +565,7 @@
   },
   {
     "id": "mov-dutch-golden-age",
-    "name": "Dutch Golden Age Prints",
+    "name": "Dutch Golden Age & London Prints",
     "level": "movement",
     "parent_id": "era-baroque",
     "start_year": 1600,
@@ -573,7 +573,7 @@
     "color": "#593c28",
     "color_name": "Raw Umber",
     "title_artwork_id": "cornelis-visscher-the-large-cat-1657",
-    "introduction": "Cornelis Visscher's Large Cat, dozing on a ledge while a mouse creeps out behind it, is the best-known cat in Dutch printmaking. Rembrandt slipped a cat into his etched Holy Family, and Amsterdam publishers kept the presses busy with cat concerts, proverbs and fable prints in etching and mezzotint."
+    "introduction": "Cornelis Visscher's Large Cat, dozing on a ledge while a mouse creeps out behind it, is the best-known cat in Dutch printmaking. Rembrandt slipped a cat into his etched Holy Family, and Amsterdam publishers kept the presses busy with cat concerts, proverbs and fable prints in etching and mezzotint. In London, Wenceslaus Hollar etched a cat among the mice for John Ogilby's Aesop."
   },
   {
     "id": "mov-dutch-still-life",
